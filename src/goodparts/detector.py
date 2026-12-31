@@ -33,6 +33,7 @@ BACKBONES = {
     "wrn50-448": Backbone("wide_resnet50_2.tv_in1k", 448, (2, 3)),
     "resnet18": Backbone("resnet18.a1_in1k", 224, (2, 3)),
     "dinov2-s": Backbone("vit_small_patch14_dinov2.lvd142m", 448, (5, 8), vit=True),
+    "dinov2-s-last": Backbone("vit_small_patch14_dinov2.lvd142m", 448, (11,), vit=True),
 }
 
 

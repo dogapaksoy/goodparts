@@ -11,7 +11,17 @@ import random
 from dataclasses import dataclass
 from pathlib import Path
 
-PCBS = ("pcb1", "pcb2", "pcb3", "pcb4")
+PCBS = ("pcb1", "pcb2", "pcb3", "pcb4")  # used for development
+HELD_OUT = (
+    "candle",
+    "capsules",
+    "cashew",
+    "chewinggum",
+    "fryum",
+    "macaroni1",
+    "macaroni2",
+    "pipe_fryum",
+)
 
 
 @dataclass(frozen=True)
