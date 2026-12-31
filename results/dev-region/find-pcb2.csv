@@ -1,0 +1,1161 @@
+setup,part,role,condition,image,defect,score
+plain,pcb2,calibration,clean,Normal/0108,0,0.1416
+plain,pcb2,calibration,clean,Normal/0537,0,0.0936
+plain,pcb2,calibration,clean,Normal/0055,0,0.09405
+plain,pcb2,calibration,clean,Normal/0866,0,0.08872
+plain,pcb2,calibration,clean,Normal/0963,0,0.10012
+plain,pcb2,calibration,clean,Normal/0398,0,0.10626
+plain,pcb2,calibration,clean,Normal/0137,0,0.0923
+plain,pcb2,calibration,clean,Normal/0754,0,0.10994
+plain,pcb2,calibration,clean,Normal/0700,0,0.10879
+plain,pcb2,calibration,clean,Normal/0702,0,0.11316
+plain,pcb2,calibration,clean,Normal/0663,0,0.09865
+plain,pcb2,calibration,clean,Normal/0695,0,0.1136
+plain,pcb2,calibration,clean,Normal/0882,0,0.09095
+plain,pcb2,calibration,clean,Normal/0061,0,0.10818
+plain,pcb2,calibration,clean,Normal/0072,0,0.11094
+plain,pcb2,calibration,clean,Normal/0632,0,0.10122
+plain,pcb2,calibration,clean,Normal/0587,0,0.08954
+plain,pcb2,calibration,clean,Normal/0039,0,0.10897
+plain,pcb2,calibration,clean,Normal/0487,0,0.10817
+plain,pcb2,calibration,clean,Normal/0985,0,0.09113
+plain,pcb2,calibration,clean,Normal/0045,0,0.10877
+plain,pcb2,calibration,clean,Normal/0149,0,0.11547
+plain,pcb2,calibration,clean,Normal/0586,0,0.10799
+plain,pcb2,calibration,clean,Normal/0857,0,0.0861
+plain,pcb2,calibration,clean,Normal/0284,0,0.11383
+plain,pcb2,calibration,clean,Normal/0782,0,0.10304
+plain,pcb2,calibration,clean,Normal/0065,0,0.10626
+plain,pcb2,calibration,clean,Normal/0883,0,0.1258
+plain,pcb2,calibration,clean,Normal/0988,0,0.12575
+plain,pcb2,calibration,clean,Normal/0023,0,0.09045
+plain,pcb2,calibration,clean,Normal/0876,0,0.08781
+plain,pcb2,calibration,clean,Normal/0517,0,0.1146
+plain,pcb2,calibration,clean,Normal/0062,0,0.10017
+plain,pcb2,calibration,clean,Normal/0982,0,0.20503
+plain,pcb2,calibration,clean,Normal/0605,0,0.11078
+plain,pcb2,calibration,clean,Normal/0382,0,0.09859
+plain,pcb2,calibration,clean,Normal/0265,0,0.1103
+plain,pcb2,calibration,clean,Normal/0408,0,0.09963
+plain,pcb2,calibration,clean,Normal/0198,0,0.08864
+plain,pcb2,calibration,clean,Normal/0851,0,0.08275
+varied,pcb2,calibration,clean,Normal/0108,0,0.14811
+varied,pcb2,calibration,clean,Normal/0537,0,0.10013
+varied,pcb2,calibration,clean,Normal/0055,0,0.09891
+varied,pcb2,calibration,clean,Normal/0866,0,0.0933
+varied,pcb2,calibration,clean,Normal/0963,0,0.1035
+varied,pcb2,calibration,clean,Normal/0398,0,0.114
+varied,pcb2,calibration,clean,Normal/0137,0,0.09559
+varied,pcb2,calibration,clean,Normal/0754,0,0.11137
+varied,pcb2,calibration,clean,Normal/0700,0,0.1102
+varied,pcb2,calibration,clean,Normal/0702,0,0.11136
+varied,pcb2,calibration,clean,Normal/0663,0,0.10764
+varied,pcb2,calibration,clean,Normal/0695,0,0.12646
+varied,pcb2,calibration,clean,Normal/0882,0,0.09265
+varied,pcb2,calibration,clean,Normal/0061,0,0.11278
+varied,pcb2,calibration,clean,Normal/0072,0,0.11352
+varied,pcb2,calibration,clean,Normal/0632,0,0.10065
+varied,pcb2,calibration,clean,Normal/0587,0,0.09039
+varied,pcb2,calibration,clean,Normal/0039,0,0.10638
+varied,pcb2,calibration,clean,Normal/0487,0,0.11109
+varied,pcb2,calibration,clean,Normal/0985,0,0.09509
+varied,pcb2,calibration,clean,Normal/0045,0,0.10994
+varied,pcb2,calibration,clean,Normal/0149,0,0.11753
+varied,pcb2,calibration,clean,Normal/0586,0,0.10873
+varied,pcb2,calibration,clean,Normal/0857,0,0.08672
+varied,pcb2,calibration,clean,Normal/0284,0,0.11743
+varied,pcb2,calibration,clean,Normal/0782,0,0.10969
+varied,pcb2,calibration,clean,Normal/0065,0,0.10816
+varied,pcb2,calibration,clean,Normal/0883,0,0.12456
+varied,pcb2,calibration,clean,Normal/0988,0,0.1286
+varied,pcb2,calibration,clean,Normal/0023,0,0.09894
+varied,pcb2,calibration,clean,Normal/0876,0,0.09039
+varied,pcb2,calibration,clean,Normal/0517,0,0.11917
+varied,pcb2,calibration,clean,Normal/0062,0,0.10274
+varied,pcb2,calibration,clean,Normal/0982,0,0.20393
+varied,pcb2,calibration,clean,Normal/0605,0,0.11349
+varied,pcb2,calibration,clean,Normal/0382,0,0.10001
+varied,pcb2,calibration,clean,Normal/0265,0,0.11663
+varied,pcb2,calibration,clean,Normal/0408,0,0.10317
+varied,pcb2,calibration,clean,Normal/0198,0,0.09106
+varied,pcb2,calibration,clean,Normal/0851,0,0.08628
+varied,pcb2,calibration,setup darker,Normal/0108,0,0.1471
+varied,pcb2,calibration,setup darker,Normal/0537,0,0.09885
+varied,pcb2,calibration,setup darker,Normal/0055,0,0.09929
+varied,pcb2,calibration,setup darker,Normal/0866,0,0.09106
+varied,pcb2,calibration,setup darker,Normal/0963,0,0.10458
+varied,pcb2,calibration,setup darker,Normal/0398,0,0.11346
+varied,pcb2,calibration,setup darker,Normal/0137,0,0.09667
+varied,pcb2,calibration,setup darker,Normal/0754,0,0.11127
+varied,pcb2,calibration,setup darker,Normal/0700,0,0.10977
+varied,pcb2,calibration,setup darker,Normal/0702,0,0.10122
+varied,pcb2,calibration,setup darker,Normal/0663,0,0.10707
+varied,pcb2,calibration,setup darker,Normal/0695,0,0.12756
+varied,pcb2,calibration,setup darker,Normal/0882,0,0.08952
+varied,pcb2,calibration,setup darker,Normal/0061,0,0.11265
+varied,pcb2,calibration,setup darker,Normal/0072,0,0.11102
+varied,pcb2,calibration,setup darker,Normal/0632,0,0.10214
+varied,pcb2,calibration,setup darker,Normal/0587,0,0.09118
+varied,pcb2,calibration,setup darker,Normal/0039,0,0.09954
+varied,pcb2,calibration,setup darker,Normal/0487,0,0.1099
+varied,pcb2,calibration,setup darker,Normal/0985,0,0.09587
+varied,pcb2,calibration,setup darker,Normal/0045,0,0.10978
+varied,pcb2,calibration,setup darker,Normal/0149,0,0.1161
+varied,pcb2,calibration,setup darker,Normal/0586,0,0.10678
+varied,pcb2,calibration,setup darker,Normal/0857,0,0.08777
+varied,pcb2,calibration,setup darker,Normal/0284,0,0.1187
+varied,pcb2,calibration,setup darker,Normal/0782,0,0.10773
+varied,pcb2,calibration,setup darker,Normal/0065,0,0.10856
+varied,pcb2,calibration,setup darker,Normal/0883,0,0.12647
+varied,pcb2,calibration,setup darker,Normal/0988,0,0.12697
+varied,pcb2,calibration,setup darker,Normal/0023,0,0.09285
+varied,pcb2,calibration,setup darker,Normal/0876,0,0.09109
+varied,pcb2,calibration,setup darker,Normal/0517,0,0.12366
+varied,pcb2,calibration,setup darker,Normal/0062,0,0.10154
+varied,pcb2,calibration,setup darker,Normal/0982,0,0.11727
+varied,pcb2,calibration,setup darker,Normal/0605,0,0.11317
+varied,pcb2,calibration,setup darker,Normal/0382,0,0.10097
+varied,pcb2,calibration,setup darker,Normal/0265,0,0.1173
+varied,pcb2,calibration,setup darker,Normal/0408,0,0.09944
+varied,pcb2,calibration,setup darker,Normal/0198,0,0.09375
+varied,pcb2,calibration,setup darker,Normal/0851,0,0.08611
+varied,pcb2,calibration,setup brighter,Normal/0108,0,0.11021
+varied,pcb2,calibration,setup brighter,Normal/0537,0,0.10284
+varied,pcb2,calibration,setup brighter,Normal/0055,0,0.10123
+varied,pcb2,calibration,setup brighter,Normal/0866,0,0.10774
+varied,pcb2,calibration,setup brighter,Normal/0963,0,0.10659
+varied,pcb2,calibration,setup brighter,Normal/0398,0,0.10345
+varied,pcb2,calibration,setup brighter,Normal/0137,0,0.09779
+varied,pcb2,calibration,setup brighter,Normal/0754,0,0.10999
+varied,pcb2,calibration,setup brighter,Normal/0700,0,0.1096
+varied,pcb2,calibration,setup brighter,Normal/0702,0,0.10793
+varied,pcb2,calibration,setup brighter,Normal/0663,0,0.10914
+varied,pcb2,calibration,setup brighter,Normal/0695,0,0.11955
+varied,pcb2,calibration,setup brighter,Normal/0882,0,0.11566
+varied,pcb2,calibration,setup brighter,Normal/0061,0,0.11215
+varied,pcb2,calibration,setup brighter,Normal/0072,0,0.11329
+varied,pcb2,calibration,setup brighter,Normal/0632,0,0.10331
+varied,pcb2,calibration,setup brighter,Normal/0587,0,0.09304
+varied,pcb2,calibration,setup brighter,Normal/0039,0,0.10744
+varied,pcb2,calibration,setup brighter,Normal/0487,0,0.10443
+varied,pcb2,calibration,setup brighter,Normal/0985,0,0.09742
+varied,pcb2,calibration,setup brighter,Normal/0045,0,0.10994
+varied,pcb2,calibration,setup brighter,Normal/0149,0,0.12205
+varied,pcb2,calibration,setup brighter,Normal/0586,0,0.11307
+varied,pcb2,calibration,setup brighter,Normal/0857,0,0.09118
+varied,pcb2,calibration,setup brighter,Normal/0284,0,0.12101
+varied,pcb2,calibration,setup brighter,Normal/0782,0,0.11389
+varied,pcb2,calibration,setup brighter,Normal/0065,0,0.10935
+varied,pcb2,calibration,setup brighter,Normal/0883,0,0.16856
+varied,pcb2,calibration,setup brighter,Normal/0988,0,0.09713
+varied,pcb2,calibration,setup brighter,Normal/0023,0,0.09685
+varied,pcb2,calibration,setup brighter,Normal/0876,0,0.09015
+varied,pcb2,calibration,setup brighter,Normal/0517,0,0.12558
+varied,pcb2,calibration,setup brighter,Normal/0062,0,0.10445
+varied,pcb2,calibration,setup brighter,Normal/0982,0,0.23435
+varied,pcb2,calibration,setup brighter,Normal/0605,0,0.11817
+varied,pcb2,calibration,setup brighter,Normal/0382,0,0.09512
+varied,pcb2,calibration,setup brighter,Normal/0265,0,0.11887
+varied,pcb2,calibration,setup brighter,Normal/0408,0,0.10428
+varied,pcb2,calibration,setup brighter,Normal/0198,0,0.09175
+varied,pcb2,calibration,setup brighter,Normal/0851,0,0.10762
+varied,pcb2,calibration,setup defocus,Normal/0108,0,0.14793
+varied,pcb2,calibration,setup defocus,Normal/0537,0,0.10891
+varied,pcb2,calibration,setup defocus,Normal/0055,0,0.09964
+varied,pcb2,calibration,setup defocus,Normal/0866,0,0.09833
+varied,pcb2,calibration,setup defocus,Normal/0963,0,0.11167
+varied,pcb2,calibration,setup defocus,Normal/0398,0,0.11443
+varied,pcb2,calibration,setup defocus,Normal/0137,0,0.0996
+varied,pcb2,calibration,setup defocus,Normal/0754,0,0.10164
+varied,pcb2,calibration,setup defocus,Normal/0700,0,0.10868
+varied,pcb2,calibration,setup defocus,Normal/0702,0,0.09737
+varied,pcb2,calibration,setup defocus,Normal/0663,0,0.11372
+varied,pcb2,calibration,setup defocus,Normal/0695,0,0.11044
+varied,pcb2,calibration,setup defocus,Normal/0882,0,0.09533
+varied,pcb2,calibration,setup defocus,Normal/0061,0,0.11079
+varied,pcb2,calibration,setup defocus,Normal/0072,0,0.11609
+varied,pcb2,calibration,setup defocus,Normal/0632,0,0.10686
+varied,pcb2,calibration,setup defocus,Normal/0587,0,0.1031
+varied,pcb2,calibration,setup defocus,Normal/0039,0,0.10116
+varied,pcb2,calibration,setup defocus,Normal/0487,0,0.10863
+varied,pcb2,calibration,setup defocus,Normal/0985,0,0.09836
+varied,pcb2,calibration,setup defocus,Normal/0045,0,0.10173
+varied,pcb2,calibration,setup defocus,Normal/0149,0,0.1144
+varied,pcb2,calibration,setup defocus,Normal/0586,0,0.12042
+varied,pcb2,calibration,setup defocus,Normal/0857,0,0.08853
+varied,pcb2,calibration,setup defocus,Normal/0284,0,0.11689
+varied,pcb2,calibration,setup defocus,Normal/0782,0,0.10776
+varied,pcb2,calibration,setup defocus,Normal/0065,0,0.10523
+varied,pcb2,calibration,setup defocus,Normal/0883,0,0.12543
+varied,pcb2,calibration,setup defocus,Normal/0988,0,0.13083
+varied,pcb2,calibration,setup defocus,Normal/0023,0,0.0961
+varied,pcb2,calibration,setup defocus,Normal/0876,0,0.09481
+varied,pcb2,calibration,setup defocus,Normal/0517,0,0.11932
+varied,pcb2,calibration,setup defocus,Normal/0062,0,0.10606
+varied,pcb2,calibration,setup defocus,Normal/0982,0,0.20366
+varied,pcb2,calibration,setup defocus,Normal/0605,0,0.10347
+varied,pcb2,calibration,setup defocus,Normal/0382,0,0.09936
+varied,pcb2,calibration,setup defocus,Normal/0265,0,0.12406
+varied,pcb2,calibration,setup defocus,Normal/0408,0,0.09921
+varied,pcb2,calibration,setup defocus,Normal/0198,0,0.08995
+varied,pcb2,calibration,setup defocus,Normal/0851,0,0.08117
+plain,pcb2,test,clean,Normal/0107,0,0.10206
+plain,pcb2,test,clean,Normal/0303,0,0.10275
+plain,pcb2,test,clean,Normal/0214,0,0.11659
+plain,pcb2,test,clean,Normal/0659,0,0.1045
+plain,pcb2,test,clean,Normal/0725,0,0.12486
+plain,pcb2,test,clean,Normal/0654,0,0.09638
+plain,pcb2,test,clean,Normal/0525,0,0.09826
+plain,pcb2,test,clean,Normal/0685,0,0.10282
+plain,pcb2,test,clean,Normal/0417,0,0.09884
+plain,pcb2,test,clean,Normal/0968,0,0.11232
+plain,pcb2,test,clean,Normal/0215,0,0.12204
+plain,pcb2,test,clean,Normal/0694,0,0.1045
+plain,pcb2,test,clean,Normal/0026,0,0.10774
+plain,pcb2,test,clean,Normal/0402,0,0.11304
+plain,pcb2,test,clean,Normal/0016,0,0.10854
+plain,pcb2,test,clean,Normal/0674,0,0.1001
+plain,pcb2,test,clean,Normal/0804,0,0.10019
+plain,pcb2,test,clean,Normal/0800,0,0.10585
+plain,pcb2,test,clean,Normal/0013,0,0.11458
+plain,pcb2,test,clean,Normal/0457,0,0.09892
+plain,pcb2,test,clean,Normal/0811,0,0.09514
+plain,pcb2,test,clean,Normal/0261,0,0.09705
+plain,pcb2,test,clean,Normal/0779,0,0.08764
+plain,pcb2,test,clean,Normal/0024,0,0.09402
+plain,pcb2,test,clean,Normal/0796,0,0.09027
+plain,pcb2,test,clean,Normal/0479,0,0.12388
+plain,pcb2,test,clean,Normal/0569,0,0.10114
+plain,pcb2,test,clean,Normal/0187,0,0.11251
+plain,pcb2,test,clean,Normal/0545,0,0.09924
+plain,pcb2,test,clean,Normal/0168,0,0.10362
+plain,pcb2,test,clean,Anomaly/000,1,0.09394
+plain,pcb2,test,clean,Anomaly/003,1,0.10701
+plain,pcb2,test,clean,Anomaly/006,1,0.13851
+plain,pcb2,test,clean,Anomaly/010,1,0.1363
+plain,pcb2,test,clean,Anomaly/013,1,0.22036
+plain,pcb2,test,clean,Anomaly/017,1,0.12278
+plain,pcb2,test,clean,Anomaly/020,1,0.14285
+plain,pcb2,test,clean,Anomaly/023,1,0.15808
+plain,pcb2,test,clean,Anomaly/027,1,0.13694
+plain,pcb2,test,clean,Anomaly/030,1,0.1164
+plain,pcb2,test,clean,Anomaly/034,1,0.14229
+plain,pcb2,test,clean,Anomaly/037,1,0.13141
+plain,pcb2,test,clean,Anomaly/040,1,0.32464
+plain,pcb2,test,clean,Anomaly/044,1,0.19843
+plain,pcb2,test,clean,Anomaly/047,1,0.31134
+plain,pcb2,test,clean,Anomaly/051,1,0.1131
+plain,pcb2,test,clean,Anomaly/054,1,0.13187
+plain,pcb2,test,clean,Anomaly/058,1,0.12778
+plain,pcb2,test,clean,Anomaly/061,1,0.12851
+plain,pcb2,test,clean,Anomaly/064,1,0.14756
+plain,pcb2,test,clean,Anomaly/068,1,0.11588
+plain,pcb2,test,clean,Anomaly/071,1,0.16414
+plain,pcb2,test,clean,Anomaly/075,1,0.15588
+plain,pcb2,test,clean,Anomaly/078,1,0.12228
+plain,pcb2,test,clean,Anomaly/081,1,0.14701
+plain,pcb2,test,clean,Anomaly/085,1,0.16529
+plain,pcb2,test,clean,Anomaly/088,1,0.16662
+plain,pcb2,test,clean,Anomaly/092,1,0.1921
+plain,pcb2,test,clean,Anomaly/095,1,0.14952
+plain,pcb2,test,clean,Anomaly/099,1,0.22349
+varied,pcb2,test,clean,Normal/0107,0,0.10635
+varied,pcb2,test,clean,Normal/0303,0,0.10561
+varied,pcb2,test,clean,Normal/0214,0,0.12089
+varied,pcb2,test,clean,Normal/0659,0,0.10537
+varied,pcb2,test,clean,Normal/0725,0,0.12337
+varied,pcb2,test,clean,Normal/0654,0,0.10187
+varied,pcb2,test,clean,Normal/0525,0,0.11451
+varied,pcb2,test,clean,Normal/0685,0,0.1028
+varied,pcb2,test,clean,Normal/0417,0,0.09707
+varied,pcb2,test,clean,Normal/0968,0,0.11158
+varied,pcb2,test,clean,Normal/0215,0,0.12645
+varied,pcb2,test,clean,Normal/0694,0,0.11292
+varied,pcb2,test,clean,Normal/0026,0,0.11101
+varied,pcb2,test,clean,Normal/0402,0,0.11403
+varied,pcb2,test,clean,Normal/0016,0,0.1136
+varied,pcb2,test,clean,Normal/0674,0,0.09926
+varied,pcb2,test,clean,Normal/0804,0,0.10707
+varied,pcb2,test,clean,Normal/0800,0,0.11292
+varied,pcb2,test,clean,Normal/0013,0,0.11751
+varied,pcb2,test,clean,Normal/0457,0,0.10456
+varied,pcb2,test,clean,Normal/0811,0,0.09511
+varied,pcb2,test,clean,Normal/0261,0,0.0975
+varied,pcb2,test,clean,Normal/0779,0,0.08696
+varied,pcb2,test,clean,Normal/0024,0,0.09913
+varied,pcb2,test,clean,Normal/0796,0,0.09618
+varied,pcb2,test,clean,Normal/0479,0,0.12279
+varied,pcb2,test,clean,Normal/0569,0,0.11038
+varied,pcb2,test,clean,Normal/0187,0,0.11095
+varied,pcb2,test,clean,Normal/0545,0,0.10411
+varied,pcb2,test,clean,Normal/0168,0,0.11268
+varied,pcb2,test,clean,Anomaly/000,1,0.09889
+varied,pcb2,test,clean,Anomaly/003,1,0.11014
+varied,pcb2,test,clean,Anomaly/006,1,0.14414
+varied,pcb2,test,clean,Anomaly/010,1,0.14857
+varied,pcb2,test,clean,Anomaly/013,1,0.21807
+varied,pcb2,test,clean,Anomaly/017,1,0.12427
+varied,pcb2,test,clean,Anomaly/020,1,0.14566
+varied,pcb2,test,clean,Anomaly/023,1,0.15908
+varied,pcb2,test,clean,Anomaly/027,1,0.14614
+varied,pcb2,test,clean,Anomaly/030,1,0.12077
+varied,pcb2,test,clean,Anomaly/034,1,0.1478
+varied,pcb2,test,clean,Anomaly/037,1,0.1332
+varied,pcb2,test,clean,Anomaly/040,1,0.32722
+varied,pcb2,test,clean,Anomaly/044,1,0.19914
+varied,pcb2,test,clean,Anomaly/047,1,0.31072
+varied,pcb2,test,clean,Anomaly/051,1,0.11526
+varied,pcb2,test,clean,Anomaly/054,1,0.14148
+varied,pcb2,test,clean,Anomaly/058,1,0.13001
+varied,pcb2,test,clean,Anomaly/061,1,0.12801
+varied,pcb2,test,clean,Anomaly/064,1,0.14255
+varied,pcb2,test,clean,Anomaly/068,1,0.12615
+varied,pcb2,test,clean,Anomaly/071,1,0.16796
+varied,pcb2,test,clean,Anomaly/075,1,0.15496
+varied,pcb2,test,clean,Anomaly/078,1,0.12957
+varied,pcb2,test,clean,Anomaly/081,1,0.14578
+varied,pcb2,test,clean,Anomaly/085,1,0.16251
+varied,pcb2,test,clean,Anomaly/088,1,0.16633
+varied,pcb2,test,clean,Anomaly/092,1,0.1894
+varied,pcb2,test,clean,Anomaly/095,1,0.15358
+varied,pcb2,test,clean,Anomaly/099,1,0.22433
+plain,pcb2,test,darker,Normal/0107,0,0.10595
+plain,pcb2,test,darker,Normal/0303,0,0.10101
+plain,pcb2,test,darker,Normal/0214,0,0.11625
+plain,pcb2,test,darker,Normal/0659,0,0.1064
+plain,pcb2,test,darker,Normal/0725,0,0.12826
+plain,pcb2,test,darker,Normal/0654,0,0.09421
+plain,pcb2,test,darker,Normal/0525,0,0.0983
+plain,pcb2,test,darker,Normal/0685,0,0.1012
+plain,pcb2,test,darker,Normal/0417,0,0.09863
+plain,pcb2,test,darker,Normal/0968,0,0.10187
+plain,pcb2,test,darker,Normal/0215,0,0.12095
+plain,pcb2,test,darker,Normal/0694,0,0.10417
+plain,pcb2,test,darker,Normal/0026,0,0.10747
+plain,pcb2,test,darker,Normal/0402,0,0.11559
+plain,pcb2,test,darker,Normal/0016,0,0.11077
+plain,pcb2,test,darker,Normal/0674,0,0.09813
+plain,pcb2,test,darker,Normal/0804,0,0.11007
+plain,pcb2,test,darker,Normal/0800,0,0.08991
+plain,pcb2,test,darker,Normal/0013,0,0.11584
+plain,pcb2,test,darker,Normal/0457,0,0.10266
+plain,pcb2,test,darker,Normal/0811,0,0.09326
+plain,pcb2,test,darker,Normal/0261,0,0.09619
+plain,pcb2,test,darker,Normal/0779,0,0.087
+plain,pcb2,test,darker,Normal/0024,0,0.09105
+plain,pcb2,test,darker,Normal/0796,0,0.09437
+plain,pcb2,test,darker,Normal/0479,0,0.12281
+plain,pcb2,test,darker,Normal/0569,0,0.10401
+plain,pcb2,test,darker,Normal/0187,0,0.11252
+plain,pcb2,test,darker,Normal/0545,0,0.1014
+plain,pcb2,test,darker,Normal/0168,0,0.10368
+plain,pcb2,test,darker,Anomaly/000,1,0.09447
+plain,pcb2,test,darker,Anomaly/003,1,0.10654
+plain,pcb2,test,darker,Anomaly/006,1,0.14017
+plain,pcb2,test,darker,Anomaly/010,1,0.12302
+plain,pcb2,test,darker,Anomaly/013,1,0.21658
+plain,pcb2,test,darker,Anomaly/017,1,0.1245
+plain,pcb2,test,darker,Anomaly/020,1,0.14882
+plain,pcb2,test,darker,Anomaly/023,1,0.16099
+plain,pcb2,test,darker,Anomaly/027,1,0.13883
+plain,pcb2,test,darker,Anomaly/030,1,0.12017
+plain,pcb2,test,darker,Anomaly/034,1,0.147
+plain,pcb2,test,darker,Anomaly/037,1,0.13482
+plain,pcb2,test,darker,Anomaly/040,1,0.32567
+plain,pcb2,test,darker,Anomaly/044,1,0.20326
+plain,pcb2,test,darker,Anomaly/047,1,0.33395
+plain,pcb2,test,darker,Anomaly/051,1,0.117
+plain,pcb2,test,darker,Anomaly/054,1,0.1348
+plain,pcb2,test,darker,Anomaly/058,1,0.12872
+plain,pcb2,test,darker,Anomaly/061,1,0.12626
+plain,pcb2,test,darker,Anomaly/064,1,0.14806
+plain,pcb2,test,darker,Anomaly/068,1,0.11845
+plain,pcb2,test,darker,Anomaly/071,1,0.16689
+plain,pcb2,test,darker,Anomaly/075,1,0.15406
+plain,pcb2,test,darker,Anomaly/078,1,0.12381
+plain,pcb2,test,darker,Anomaly/081,1,0.14273
+plain,pcb2,test,darker,Anomaly/085,1,0.1675
+plain,pcb2,test,darker,Anomaly/088,1,0.15184
+plain,pcb2,test,darker,Anomaly/092,1,0.19163
+plain,pcb2,test,darker,Anomaly/095,1,0.15098
+plain,pcb2,test,darker,Anomaly/099,1,0.21812
+varied,pcb2,test,darker,Normal/0107,0,0.10988
+varied,pcb2,test,darker,Normal/0303,0,0.10171
+varied,pcb2,test,darker,Normal/0214,0,0.11837
+varied,pcb2,test,darker,Normal/0659,0,0.10537
+varied,pcb2,test,darker,Normal/0725,0,0.12593
+varied,pcb2,test,darker,Normal/0654,0,0.09901
+varied,pcb2,test,darker,Normal/0525,0,0.11201
+varied,pcb2,test,darker,Normal/0685,0,0.0996
+varied,pcb2,test,darker,Normal/0417,0,0.09712
+varied,pcb2,test,darker,Normal/0968,0,0.10222
+varied,pcb2,test,darker,Normal/0215,0,0.12664
+varied,pcb2,test,darker,Normal/0694,0,0.10808
+varied,pcb2,test,darker,Normal/0026,0,0.11243
+varied,pcb2,test,darker,Normal/0402,0,0.11583
+varied,pcb2,test,darker,Normal/0016,0,0.11346
+varied,pcb2,test,darker,Normal/0674,0,0.09973
+varied,pcb2,test,darker,Normal/0804,0,0.10962
+varied,pcb2,test,darker,Normal/0800,0,0.09773
+varied,pcb2,test,darker,Normal/0013,0,0.11549
+varied,pcb2,test,darker,Normal/0457,0,0.10719
+varied,pcb2,test,darker,Normal/0811,0,0.09039
+varied,pcb2,test,darker,Normal/0261,0,0.09827
+varied,pcb2,test,darker,Normal/0779,0,0.08841
+varied,pcb2,test,darker,Normal/0024,0,0.09979
+varied,pcb2,test,darker,Normal/0796,0,0.09465
+varied,pcb2,test,darker,Normal/0479,0,0.12144
+varied,pcb2,test,darker,Normal/0569,0,0.11333
+varied,pcb2,test,darker,Normal/0187,0,0.11076
+varied,pcb2,test,darker,Normal/0545,0,0.10584
+varied,pcb2,test,darker,Normal/0168,0,0.11337
+varied,pcb2,test,darker,Anomaly/000,1,0.09744
+varied,pcb2,test,darker,Anomaly/003,1,0.1089
+varied,pcb2,test,darker,Anomaly/006,1,0.1421
+varied,pcb2,test,darker,Anomaly/010,1,0.13589
+varied,pcb2,test,darker,Anomaly/013,1,0.21695
+varied,pcb2,test,darker,Anomaly/017,1,0.12789
+varied,pcb2,test,darker,Anomaly/020,1,0.1518
+varied,pcb2,test,darker,Anomaly/023,1,0.16331
+varied,pcb2,test,darker,Anomaly/027,1,0.14803
+varied,pcb2,test,darker,Anomaly/030,1,0.12116
+varied,pcb2,test,darker,Anomaly/034,1,0.15212
+varied,pcb2,test,darker,Anomaly/037,1,0.14119
+varied,pcb2,test,darker,Anomaly/040,1,0.33027
+varied,pcb2,test,darker,Anomaly/044,1,0.20491
+varied,pcb2,test,darker,Anomaly/047,1,0.33297
+varied,pcb2,test,darker,Anomaly/051,1,0.12175
+varied,pcb2,test,darker,Anomaly/054,1,0.13958
+varied,pcb2,test,darker,Anomaly/058,1,0.13079
+varied,pcb2,test,darker,Anomaly/061,1,0.12833
+varied,pcb2,test,darker,Anomaly/064,1,0.14259
+varied,pcb2,test,darker,Anomaly/068,1,0.12885
+varied,pcb2,test,darker,Anomaly/071,1,0.17033
+varied,pcb2,test,darker,Anomaly/075,1,0.1519
+varied,pcb2,test,darker,Anomaly/078,1,0.13119
+varied,pcb2,test,darker,Anomaly/081,1,0.14334
+varied,pcb2,test,darker,Anomaly/085,1,0.16278
+varied,pcb2,test,darker,Anomaly/088,1,0.15885
+varied,pcb2,test,darker,Anomaly/092,1,0.1892
+varied,pcb2,test,darker,Anomaly/095,1,0.15581
+varied,pcb2,test,darker,Anomaly/099,1,0.21881
+plain,pcb2,test,brighter,Normal/0107,0,0.10994
+plain,pcb2,test,brighter,Normal/0303,0,0.10619
+plain,pcb2,test,brighter,Normal/0214,0,0.13024
+plain,pcb2,test,brighter,Normal/0659,0,0.10164
+plain,pcb2,test,brighter,Normal/0725,0,0.13074
+plain,pcb2,test,brighter,Normal/0654,0,0.10408
+plain,pcb2,test,brighter,Normal/0525,0,0.11169
+plain,pcb2,test,brighter,Normal/0685,0,0.11083
+plain,pcb2,test,brighter,Normal/0417,0,0.10583
+plain,pcb2,test,brighter,Normal/0968,0,0.19069
+plain,pcb2,test,brighter,Normal/0215,0,0.12237
+plain,pcb2,test,brighter,Normal/0694,0,0.10975
+plain,pcb2,test,brighter,Normal/0026,0,0.11146
+plain,pcb2,test,brighter,Normal/0402,0,0.10527
+plain,pcb2,test,brighter,Normal/0016,0,0.11246
+plain,pcb2,test,brighter,Normal/0674,0,0.10184
+plain,pcb2,test,brighter,Normal/0804,0,0.09861
+plain,pcb2,test,brighter,Normal/0800,0,0.10301
+plain,pcb2,test,brighter,Normal/0013,0,0.12101
+plain,pcb2,test,brighter,Normal/0457,0,0.11008
+plain,pcb2,test,brighter,Normal/0811,0,0.11762
+plain,pcb2,test,brighter,Normal/0261,0,0.10944
+plain,pcb2,test,brighter,Normal/0779,0,0.08812
+plain,pcb2,test,brighter,Normal/0024,0,0.10257
+plain,pcb2,test,brighter,Normal/0796,0,0.123
+plain,pcb2,test,brighter,Normal/0479,0,0.13248
+plain,pcb2,test,brighter,Normal/0569,0,0.10638
+plain,pcb2,test,brighter,Normal/0187,0,0.1145
+plain,pcb2,test,brighter,Normal/0545,0,0.10793
+plain,pcb2,test,brighter,Normal/0168,0,0.10544
+plain,pcb2,test,brighter,Anomaly/000,1,0.10554
+plain,pcb2,test,brighter,Anomaly/003,1,0.11066
+plain,pcb2,test,brighter,Anomaly/006,1,0.13519
+plain,pcb2,test,brighter,Anomaly/010,1,0.22466
+plain,pcb2,test,brighter,Anomaly/013,1,0.2328
+plain,pcb2,test,brighter,Anomaly/017,1,0.12921
+plain,pcb2,test,brighter,Anomaly/020,1,0.28799
+plain,pcb2,test,brighter,Anomaly/023,1,0.16433
+plain,pcb2,test,brighter,Anomaly/027,1,0.14933
+plain,pcb2,test,brighter,Anomaly/030,1,0.24307
+plain,pcb2,test,brighter,Anomaly/034,1,0.15152
+plain,pcb2,test,brighter,Anomaly/037,1,0.16053
+plain,pcb2,test,brighter,Anomaly/040,1,0.34231
+plain,pcb2,test,brighter,Anomaly/044,1,0.28166
+plain,pcb2,test,brighter,Anomaly/047,1,0.3347
+plain,pcb2,test,brighter,Anomaly/051,1,0.17899
+plain,pcb2,test,brighter,Anomaly/054,1,0.13423
+plain,pcb2,test,brighter,Anomaly/058,1,0.13177
+plain,pcb2,test,brighter,Anomaly/061,1,0.15159
+plain,pcb2,test,brighter,Anomaly/064,1,0.15685
+plain,pcb2,test,brighter,Anomaly/068,1,0.24691
+plain,pcb2,test,brighter,Anomaly/071,1,0.27475
+plain,pcb2,test,brighter,Anomaly/075,1,0.28775
+plain,pcb2,test,brighter,Anomaly/078,1,0.14742
+plain,pcb2,test,brighter,Anomaly/081,1,0.15605
+plain,pcb2,test,brighter,Anomaly/085,1,0.16113
+plain,pcb2,test,brighter,Anomaly/088,1,0.1656
+plain,pcb2,test,brighter,Anomaly/092,1,0.20504
+plain,pcb2,test,brighter,Anomaly/095,1,0.16115
+plain,pcb2,test,brighter,Anomaly/099,1,0.21987
+varied,pcb2,test,brighter,Normal/0107,0,0.11355
+varied,pcb2,test,brighter,Normal/0303,0,0.10875
+varied,pcb2,test,brighter,Normal/0214,0,0.12978
+varied,pcb2,test,brighter,Normal/0659,0,0.10658
+varied,pcb2,test,brighter,Normal/0725,0,0.12679
+varied,pcb2,test,brighter,Normal/0654,0,0.10234
+varied,pcb2,test,brighter,Normal/0525,0,0.11314
+varied,pcb2,test,brighter,Normal/0685,0,0.10928
+varied,pcb2,test,brighter,Normal/0417,0,0.09998
+varied,pcb2,test,brighter,Normal/0968,0,0.18162
+varied,pcb2,test,brighter,Normal/0215,0,0.12625
+varied,pcb2,test,brighter,Normal/0694,0,0.10864
+varied,pcb2,test,brighter,Normal/0026,0,0.11172
+varied,pcb2,test,brighter,Normal/0402,0,0.10703
+varied,pcb2,test,brighter,Normal/0016,0,0.11039
+varied,pcb2,test,brighter,Normal/0674,0,0.10226
+varied,pcb2,test,brighter,Normal/0804,0,0.10048
+varied,pcb2,test,brighter,Normal/0800,0,0.11531
+varied,pcb2,test,brighter,Normal/0013,0,0.12137
+varied,pcb2,test,brighter,Normal/0457,0,0.1113
+varied,pcb2,test,brighter,Normal/0811,0,0.11665
+varied,pcb2,test,brighter,Normal/0261,0,0.10978
+varied,pcb2,test,brighter,Normal/0779,0,0.09118
+varied,pcb2,test,brighter,Normal/0024,0,0.09847
+varied,pcb2,test,brighter,Normal/0796,0,0.11634
+varied,pcb2,test,brighter,Normal/0479,0,0.12611
+varied,pcb2,test,brighter,Normal/0569,0,0.11352
+varied,pcb2,test,brighter,Normal/0187,0,0.11379
+varied,pcb2,test,brighter,Normal/0545,0,0.10497
+varied,pcb2,test,brighter,Normal/0168,0,0.10656
+varied,pcb2,test,brighter,Anomaly/000,1,0.09895
+varied,pcb2,test,brighter,Anomaly/003,1,0.11203
+varied,pcb2,test,brighter,Anomaly/006,1,0.13994
+varied,pcb2,test,brighter,Anomaly/010,1,0.22386
+varied,pcb2,test,brighter,Anomaly/013,1,0.23326
+varied,pcb2,test,brighter,Anomaly/017,1,0.1299
+varied,pcb2,test,brighter,Anomaly/020,1,0.2924
+varied,pcb2,test,brighter,Anomaly/023,1,0.16603
+varied,pcb2,test,brighter,Anomaly/027,1,0.15062
+varied,pcb2,test,brighter,Anomaly/030,1,0.23868
+varied,pcb2,test,brighter,Anomaly/034,1,0.15098
+varied,pcb2,test,brighter,Anomaly/037,1,0.16231
+varied,pcb2,test,brighter,Anomaly/040,1,0.34117
+varied,pcb2,test,brighter,Anomaly/044,1,0.28287
+varied,pcb2,test,brighter,Anomaly/047,1,0.33709
+varied,pcb2,test,brighter,Anomaly/051,1,0.1708
+varied,pcb2,test,brighter,Anomaly/054,1,0.12908
+varied,pcb2,test,brighter,Anomaly/058,1,0.12675
+varied,pcb2,test,brighter,Anomaly/061,1,0.14756
+varied,pcb2,test,brighter,Anomaly/064,1,0.15835
+varied,pcb2,test,brighter,Anomaly/068,1,0.24553
+varied,pcb2,test,brighter,Anomaly/071,1,0.273
+varied,pcb2,test,brighter,Anomaly/075,1,0.28672
+varied,pcb2,test,brighter,Anomaly/078,1,0.1484
+varied,pcb2,test,brighter,Anomaly/081,1,0.15861
+varied,pcb2,test,brighter,Anomaly/085,1,0.16419
+varied,pcb2,test,brighter,Anomaly/088,1,0.16871
+varied,pcb2,test,brighter,Anomaly/092,1,0.20413
+varied,pcb2,test,brighter,Anomaly/095,1,0.16223
+varied,pcb2,test,brighter,Anomaly/099,1,0.22313
+plain,pcb2,test,defocus,Normal/0107,0,0.12445
+plain,pcb2,test,defocus,Normal/0303,0,0.11649
+plain,pcb2,test,defocus,Normal/0214,0,0.12324
+plain,pcb2,test,defocus,Normal/0659,0,0.12181
+plain,pcb2,test,defocus,Normal/0725,0,0.12165
+plain,pcb2,test,defocus,Normal/0654,0,0.11798
+plain,pcb2,test,defocus,Normal/0525,0,0.11824
+plain,pcb2,test,defocus,Normal/0685,0,0.11208
+plain,pcb2,test,defocus,Normal/0417,0,0.11021
+plain,pcb2,test,defocus,Normal/0968,0,0.10411
+plain,pcb2,test,defocus,Normal/0215,0,0.12858
+plain,pcb2,test,defocus,Normal/0694,0,0.11555
+plain,pcb2,test,defocus,Normal/0026,0,0.12587
+plain,pcb2,test,defocus,Normal/0402,0,0.11921
+plain,pcb2,test,defocus,Normal/0016,0,0.11789
+plain,pcb2,test,defocus,Normal/0674,0,0.11269
+plain,pcb2,test,defocus,Normal/0804,0,0.11793
+plain,pcb2,test,defocus,Normal/0800,0,0.11734
+plain,pcb2,test,defocus,Normal/0013,0,0.12172
+plain,pcb2,test,defocus,Normal/0457,0,0.11614
+plain,pcb2,test,defocus,Normal/0811,0,0.10873
+plain,pcb2,test,defocus,Normal/0261,0,0.11926
+plain,pcb2,test,defocus,Normal/0779,0,0.12053
+plain,pcb2,test,defocus,Normal/0024,0,0.10863
+plain,pcb2,test,defocus,Normal/0796,0,0.09743
+plain,pcb2,test,defocus,Normal/0479,0,0.13865
+plain,pcb2,test,defocus,Normal/0569,0,0.11754
+plain,pcb2,test,defocus,Normal/0187,0,0.1156
+plain,pcb2,test,defocus,Normal/0545,0,0.13288
+plain,pcb2,test,defocus,Normal/0168,0,0.10839
+plain,pcb2,test,defocus,Anomaly/000,1,0.11364
+plain,pcb2,test,defocus,Anomaly/003,1,0.12119
+plain,pcb2,test,defocus,Anomaly/006,1,0.14636
+plain,pcb2,test,defocus,Anomaly/010,1,0.13393
+plain,pcb2,test,defocus,Anomaly/013,1,0.27225
+plain,pcb2,test,defocus,Anomaly/017,1,0.13463
+plain,pcb2,test,defocus,Anomaly/020,1,0.15733
+plain,pcb2,test,defocus,Anomaly/023,1,0.17622
+plain,pcb2,test,defocus,Anomaly/027,1,0.13147
+plain,pcb2,test,defocus,Anomaly/030,1,0.12763
+plain,pcb2,test,defocus,Anomaly/034,1,0.1439
+plain,pcb2,test,defocus,Anomaly/037,1,0.13429
+plain,pcb2,test,defocus,Anomaly/040,1,0.33691
+plain,pcb2,test,defocus,Anomaly/044,1,0.202
+plain,pcb2,test,defocus,Anomaly/047,1,0.35413
+plain,pcb2,test,defocus,Anomaly/051,1,0.11658
+plain,pcb2,test,defocus,Anomaly/054,1,0.13322
+plain,pcb2,test,defocus,Anomaly/058,1,0.12577
+plain,pcb2,test,defocus,Anomaly/061,1,0.1394
+plain,pcb2,test,defocus,Anomaly/064,1,0.15762
+plain,pcb2,test,defocus,Anomaly/068,1,0.12488
+plain,pcb2,test,defocus,Anomaly/071,1,0.16099
+plain,pcb2,test,defocus,Anomaly/075,1,0.16639
+plain,pcb2,test,defocus,Anomaly/078,1,0.12922
+plain,pcb2,test,defocus,Anomaly/081,1,0.16398
+plain,pcb2,test,defocus,Anomaly/085,1,0.17328
+plain,pcb2,test,defocus,Anomaly/088,1,0.16519
+plain,pcb2,test,defocus,Anomaly/092,1,0.17197
+plain,pcb2,test,defocus,Anomaly/095,1,0.17365
+plain,pcb2,test,defocus,Anomaly/099,1,0.22893
+varied,pcb2,test,defocus,Normal/0107,0,0.12198
+varied,pcb2,test,defocus,Normal/0303,0,0.10972
+varied,pcb2,test,defocus,Normal/0214,0,0.1229
+varied,pcb2,test,defocus,Normal/0659,0,0.11837
+varied,pcb2,test,defocus,Normal/0725,0,0.12054
+varied,pcb2,test,defocus,Normal/0654,0,0.11487
+varied,pcb2,test,defocus,Normal/0525,0,0.11988
+varied,pcb2,test,defocus,Normal/0685,0,0.11262
+varied,pcb2,test,defocus,Normal/0417,0,0.10018
+varied,pcb2,test,defocus,Normal/0968,0,0.10226
+varied,pcb2,test,defocus,Normal/0215,0,0.12531
+varied,pcb2,test,defocus,Normal/0694,0,0.11463
+varied,pcb2,test,defocus,Normal/0026,0,0.1196
+varied,pcb2,test,defocus,Normal/0402,0,0.11246
+varied,pcb2,test,defocus,Normal/0016,0,0.11144
+varied,pcb2,test,defocus,Normal/0674,0,0.11055
+varied,pcb2,test,defocus,Normal/0804,0,0.11665
+varied,pcb2,test,defocus,Normal/0800,0,0.12031
+varied,pcb2,test,defocus,Normal/0013,0,0.12136
+varied,pcb2,test,defocus,Normal/0457,0,0.11052
+varied,pcb2,test,defocus,Normal/0811,0,0.10875
+varied,pcb2,test,defocus,Normal/0261,0,0.11455
+varied,pcb2,test,defocus,Normal/0779,0,0.11303
+varied,pcb2,test,defocus,Normal/0024,0,0.10399
+varied,pcb2,test,defocus,Normal/0796,0,0.09882
+varied,pcb2,test,defocus,Normal/0479,0,0.13461
+varied,pcb2,test,defocus,Normal/0569,0,0.11277
+varied,pcb2,test,defocus,Normal/0187,0,0.11286
+varied,pcb2,test,defocus,Normal/0545,0,0.12663
+varied,pcb2,test,defocus,Normal/0168,0,0.11339
+varied,pcb2,test,defocus,Anomaly/000,1,0.10326
+varied,pcb2,test,defocus,Anomaly/003,1,0.11566
+varied,pcb2,test,defocus,Anomaly/006,1,0.14593
+varied,pcb2,test,defocus,Anomaly/010,1,0.13602
+varied,pcb2,test,defocus,Anomaly/013,1,0.27017
+varied,pcb2,test,defocus,Anomaly/017,1,0.13285
+varied,pcb2,test,defocus,Anomaly/020,1,0.15808
+varied,pcb2,test,defocus,Anomaly/023,1,0.17358
+varied,pcb2,test,defocus,Anomaly/027,1,0.13672
+varied,pcb2,test,defocus,Anomaly/030,1,0.12679
+varied,pcb2,test,defocus,Anomaly/034,1,0.14772
+varied,pcb2,test,defocus,Anomaly/037,1,0.13481
+varied,pcb2,test,defocus,Anomaly/040,1,0.33901
+varied,pcb2,test,defocus,Anomaly/044,1,0.19696
+varied,pcb2,test,defocus,Anomaly/047,1,0.35165
+varied,pcb2,test,defocus,Anomaly/051,1,0.11828
+varied,pcb2,test,defocus,Anomaly/054,1,0.13315
+varied,pcb2,test,defocus,Anomaly/058,1,0.12474
+varied,pcb2,test,defocus,Anomaly/061,1,0.13548
+varied,pcb2,test,defocus,Anomaly/064,1,0.15546
+varied,pcb2,test,defocus,Anomaly/068,1,0.135
+varied,pcb2,test,defocus,Anomaly/071,1,0.16318
+varied,pcb2,test,defocus,Anomaly/075,1,0.16034
+varied,pcb2,test,defocus,Anomaly/078,1,0.13166
+varied,pcb2,test,defocus,Anomaly/081,1,0.16419
+varied,pcb2,test,defocus,Anomaly/085,1,0.1752
+varied,pcb2,test,defocus,Anomaly/088,1,0.167
+varied,pcb2,test,defocus,Anomaly/092,1,0.17481
+varied,pcb2,test,defocus,Anomaly/095,1,0.17326
+varied,pcb2,test,defocus,Anomaly/099,1,0.23294
+plain,pcb2,test,camera moved,Normal/0107,0,0.10807
+plain,pcb2,test,camera moved,Normal/0303,0,0.10297
+plain,pcb2,test,camera moved,Normal/0214,0,0.11905
+plain,pcb2,test,camera moved,Normal/0659,0,0.09625
+plain,pcb2,test,camera moved,Normal/0725,0,0.12258
+plain,pcb2,test,camera moved,Normal/0654,0,0.11306
+plain,pcb2,test,camera moved,Normal/0525,0,0.09834
+plain,pcb2,test,camera moved,Normal/0685,0,0.10376
+plain,pcb2,test,camera moved,Normal/0417,0,0.09982
+plain,pcb2,test,camera moved,Normal/0968,0,0.10826
+plain,pcb2,test,camera moved,Normal/0215,0,0.12661
+plain,pcb2,test,camera moved,Normal/0694,0,0.10864
+plain,pcb2,test,camera moved,Normal/0026,0,0.10844
+plain,pcb2,test,camera moved,Normal/0402,0,0.1131
+plain,pcb2,test,camera moved,Normal/0016,0,0.1095
+plain,pcb2,test,camera moved,Normal/0674,0,0.0996
+plain,pcb2,test,camera moved,Normal/0804,0,0.11035
+plain,pcb2,test,camera moved,Normal/0800,0,0.10252
+plain,pcb2,test,camera moved,Normal/0013,0,0.11245
+plain,pcb2,test,camera moved,Normal/0457,0,0.1019
+plain,pcb2,test,camera moved,Normal/0811,0,0.09303
+plain,pcb2,test,camera moved,Normal/0261,0,0.09809
+plain,pcb2,test,camera moved,Normal/0779,0,0.08515
+plain,pcb2,test,camera moved,Normal/0024,0,0.09357
+plain,pcb2,test,camera moved,Normal/0796,0,0.09063
+plain,pcb2,test,camera moved,Normal/0479,0,0.1223
+plain,pcb2,test,camera moved,Normal/0569,0,0.10408
+plain,pcb2,test,camera moved,Normal/0187,0,0.11068
+plain,pcb2,test,camera moved,Normal/0545,0,0.09918
+plain,pcb2,test,camera moved,Normal/0168,0,0.09615
+plain,pcb2,test,camera moved,Anomaly/000,1,0.10343
+plain,pcb2,test,camera moved,Anomaly/003,1,0.10767
+plain,pcb2,test,camera moved,Anomaly/006,1,0.14021
+plain,pcb2,test,camera moved,Anomaly/010,1,0.13144
+plain,pcb2,test,camera moved,Anomaly/013,1,0.22279
+plain,pcb2,test,camera moved,Anomaly/017,1,0.12088
+plain,pcb2,test,camera moved,Anomaly/020,1,0.14163
+plain,pcb2,test,camera moved,Anomaly/023,1,0.15414
+plain,pcb2,test,camera moved,Anomaly/027,1,0.13754
+plain,pcb2,test,camera moved,Anomaly/030,1,0.11878
+plain,pcb2,test,camera moved,Anomaly/034,1,0.14375
+plain,pcb2,test,camera moved,Anomaly/037,1,0.13078
+plain,pcb2,test,camera moved,Anomaly/040,1,0.32419
+plain,pcb2,test,camera moved,Anomaly/044,1,0.19717
+plain,pcb2,test,camera moved,Anomaly/047,1,0.31041
+plain,pcb2,test,camera moved,Anomaly/051,1,0.11383
+plain,pcb2,test,camera moved,Anomaly/054,1,0.13167
+plain,pcb2,test,camera moved,Anomaly/058,1,0.12764
+plain,pcb2,test,camera moved,Anomaly/061,1,0.12796
+plain,pcb2,test,camera moved,Anomaly/064,1,0.14747
+plain,pcb2,test,camera moved,Anomaly/068,1,0.11217
+plain,pcb2,test,camera moved,Anomaly/071,1,0.15495
+plain,pcb2,test,camera moved,Anomaly/075,1,0.15819
+plain,pcb2,test,camera moved,Anomaly/078,1,0.12586
+plain,pcb2,test,camera moved,Anomaly/081,1,0.14349
+plain,pcb2,test,camera moved,Anomaly/085,1,0.15882
+plain,pcb2,test,camera moved,Anomaly/088,1,0.16722
+plain,pcb2,test,camera moved,Anomaly/092,1,0.19287
+plain,pcb2,test,camera moved,Anomaly/095,1,0.15167
+plain,pcb2,test,camera moved,Anomaly/099,1,0.22041
+varied,pcb2,test,camera moved,Normal/0107,0,0.11116
+varied,pcb2,test,camera moved,Normal/0303,0,0.10553
+varied,pcb2,test,camera moved,Normal/0214,0,0.12228
+varied,pcb2,test,camera moved,Normal/0659,0,0.10001
+varied,pcb2,test,camera moved,Normal/0725,0,0.12166
+varied,pcb2,test,camera moved,Normal/0654,0,0.11732
+varied,pcb2,test,camera moved,Normal/0525,0,0.11267
+varied,pcb2,test,camera moved,Normal/0685,0,0.10445
+varied,pcb2,test,camera moved,Normal/0417,0,0.09873
+varied,pcb2,test,camera moved,Normal/0968,0,0.10855
+varied,pcb2,test,camera moved,Normal/0215,0,0.13129
+varied,pcb2,test,camera moved,Normal/0694,0,0.11251
+varied,pcb2,test,camera moved,Normal/0026,0,0.11202
+varied,pcb2,test,camera moved,Normal/0402,0,0.11306
+varied,pcb2,test,camera moved,Normal/0016,0,0.11429
+varied,pcb2,test,camera moved,Normal/0674,0,0.09897
+varied,pcb2,test,camera moved,Normal/0804,0,0.11312
+varied,pcb2,test,camera moved,Normal/0800,0,0.11042
+varied,pcb2,test,camera moved,Normal/0013,0,0.11619
+varied,pcb2,test,camera moved,Normal/0457,0,0.10807
+varied,pcb2,test,camera moved,Normal/0811,0,0.09129
+varied,pcb2,test,camera moved,Normal/0261,0,0.10092
+varied,pcb2,test,camera moved,Normal/0779,0,0.08695
+varied,pcb2,test,camera moved,Normal/0024,0,0.09916
+varied,pcb2,test,camera moved,Normal/0796,0,0.09574
+varied,pcb2,test,camera moved,Normal/0479,0,0.12211
+varied,pcb2,test,camera moved,Normal/0569,0,0.1106
+varied,pcb2,test,camera moved,Normal/0187,0,0.11057
+varied,pcb2,test,camera moved,Normal/0545,0,0.10436
+varied,pcb2,test,camera moved,Normal/0168,0,0.10073
+varied,pcb2,test,camera moved,Anomaly/000,1,0.1073
+varied,pcb2,test,camera moved,Anomaly/003,1,0.10714
+varied,pcb2,test,camera moved,Anomaly/006,1,0.14396
+varied,pcb2,test,camera moved,Anomaly/010,1,0.14259
+varied,pcb2,test,camera moved,Anomaly/013,1,0.21995
+varied,pcb2,test,camera moved,Anomaly/017,1,0.12302
+varied,pcb2,test,camera moved,Anomaly/020,1,0.14731
+varied,pcb2,test,camera moved,Anomaly/023,1,0.15551
+varied,pcb2,test,camera moved,Anomaly/027,1,0.14835
+varied,pcb2,test,camera moved,Anomaly/030,1,0.127
+varied,pcb2,test,camera moved,Anomaly/034,1,0.14876
+varied,pcb2,test,camera moved,Anomaly/037,1,0.13261
+varied,pcb2,test,camera moved,Anomaly/040,1,0.32818
+varied,pcb2,test,camera moved,Anomaly/044,1,0.19886
+varied,pcb2,test,camera moved,Anomaly/047,1,0.30843
+varied,pcb2,test,camera moved,Anomaly/051,1,0.1182
+varied,pcb2,test,camera moved,Anomaly/054,1,0.14022
+varied,pcb2,test,camera moved,Anomaly/058,1,0.12731
+varied,pcb2,test,camera moved,Anomaly/061,1,0.12692
+varied,pcb2,test,camera moved,Anomaly/064,1,0.14284
+varied,pcb2,test,camera moved,Anomaly/068,1,0.12142
+varied,pcb2,test,camera moved,Anomaly/071,1,0.16176
+varied,pcb2,test,camera moved,Anomaly/075,1,0.15628
+varied,pcb2,test,camera moved,Anomaly/078,1,0.13133
+varied,pcb2,test,camera moved,Anomaly/081,1,0.1458
+varied,pcb2,test,camera moved,Anomaly/085,1,0.16276
+varied,pcb2,test,camera moved,Anomaly/088,1,0.17027
+varied,pcb2,test,camera moved,Anomaly/092,1,0.1905
+varied,pcb2,test,camera moved,Anomaly/095,1,0.15734
+varied,pcb2,test,camera moved,Anomaly/099,1,0.21713
+plain,pcb2,test,motion blur,Normal/0107,0,0.11687
+plain,pcb2,test,motion blur,Normal/0303,0,0.11135
+plain,pcb2,test,motion blur,Normal/0214,0,0.13166
+plain,pcb2,test,motion blur,Normal/0659,0,0.12107
+plain,pcb2,test,motion blur,Normal/0725,0,0.11546
+plain,pcb2,test,motion blur,Normal/0654,0,0.12786
+plain,pcb2,test,motion blur,Normal/0525,0,0.11441
+plain,pcb2,test,motion blur,Normal/0685,0,0.10428
+plain,pcb2,test,motion blur,Normal/0417,0,0.11711
+plain,pcb2,test,motion blur,Normal/0968,0,0.11944
+plain,pcb2,test,motion blur,Normal/0215,0,0.13238
+plain,pcb2,test,motion blur,Normal/0694,0,0.11787
+plain,pcb2,test,motion blur,Normal/0026,0,0.12344
+plain,pcb2,test,motion blur,Normal/0402,0,0.12704
+plain,pcb2,test,motion blur,Normal/0016,0,0.11842
+plain,pcb2,test,motion blur,Normal/0674,0,0.10934
+plain,pcb2,test,motion blur,Normal/0804,0,0.11638
+plain,pcb2,test,motion blur,Normal/0800,0,0.11338
+plain,pcb2,test,motion blur,Normal/0013,0,0.12555
+plain,pcb2,test,motion blur,Normal/0457,0,0.11411
+plain,pcb2,test,motion blur,Normal/0811,0,0.10702
+plain,pcb2,test,motion blur,Normal/0261,0,0.11954
+plain,pcb2,test,motion blur,Normal/0779,0,0.10271
+plain,pcb2,test,motion blur,Normal/0024,0,0.11238
+plain,pcb2,test,motion blur,Normal/0796,0,0.10889
+plain,pcb2,test,motion blur,Normal/0479,0,0.13891
+plain,pcb2,test,motion blur,Normal/0569,0,0.11556
+plain,pcb2,test,motion blur,Normal/0187,0,0.11917
+plain,pcb2,test,motion blur,Normal/0545,0,0.1221
+plain,pcb2,test,motion blur,Normal/0168,0,0.1103
+plain,pcb2,test,motion blur,Anomaly/000,1,0.10529
+plain,pcb2,test,motion blur,Anomaly/003,1,0.12435
+plain,pcb2,test,motion blur,Anomaly/006,1,0.14148
+plain,pcb2,test,motion blur,Anomaly/010,1,0.13981
+plain,pcb2,test,motion blur,Anomaly/013,1,0.22451
+plain,pcb2,test,motion blur,Anomaly/017,1,0.14628
+plain,pcb2,test,motion blur,Anomaly/020,1,0.1504
+plain,pcb2,test,motion blur,Anomaly/023,1,0.17439
+plain,pcb2,test,motion blur,Anomaly/027,1,0.13916
+plain,pcb2,test,motion blur,Anomaly/030,1,0.12424
+plain,pcb2,test,motion blur,Anomaly/034,1,0.14054
+plain,pcb2,test,motion blur,Anomaly/037,1,0.13236
+plain,pcb2,test,motion blur,Anomaly/040,1,0.34002
+plain,pcb2,test,motion blur,Anomaly/044,1,0.19748
+plain,pcb2,test,motion blur,Anomaly/047,1,0.35727
+plain,pcb2,test,motion blur,Anomaly/051,1,0.12206
+plain,pcb2,test,motion blur,Anomaly/054,1,0.13524
+plain,pcb2,test,motion blur,Anomaly/058,1,0.12651
+plain,pcb2,test,motion blur,Anomaly/061,1,0.13667
+plain,pcb2,test,motion blur,Anomaly/064,1,0.15804
+plain,pcb2,test,motion blur,Anomaly/068,1,0.11928
+plain,pcb2,test,motion blur,Anomaly/071,1,0.16846
+plain,pcb2,test,motion blur,Anomaly/075,1,0.16379
+plain,pcb2,test,motion blur,Anomaly/078,1,0.13023
+plain,pcb2,test,motion blur,Anomaly/081,1,0.16444
+plain,pcb2,test,motion blur,Anomaly/085,1,0.17198
+plain,pcb2,test,motion blur,Anomaly/088,1,0.17762
+plain,pcb2,test,motion blur,Anomaly/092,1,0.17327
+plain,pcb2,test,motion blur,Anomaly/095,1,0.18422
+plain,pcb2,test,motion blur,Anomaly/099,1,0.22908
+varied,pcb2,test,motion blur,Normal/0107,0,0.11444
+varied,pcb2,test,motion blur,Normal/0303,0,0.10864
+varied,pcb2,test,motion blur,Normal/0214,0,0.13329
+varied,pcb2,test,motion blur,Normal/0659,0,0.1185
+varied,pcb2,test,motion blur,Normal/0725,0,0.12055
+varied,pcb2,test,motion blur,Normal/0654,0,0.12259
+varied,pcb2,test,motion blur,Normal/0525,0,0.11978
+varied,pcb2,test,motion blur,Normal/0685,0,0.11108
+varied,pcb2,test,motion blur,Normal/0417,0,0.11355
+varied,pcb2,test,motion blur,Normal/0968,0,0.11959
+varied,pcb2,test,motion blur,Normal/0215,0,0.12771
+varied,pcb2,test,motion blur,Normal/0694,0,0.11697
+varied,pcb2,test,motion blur,Normal/0026,0,0.12221
+varied,pcb2,test,motion blur,Normal/0402,0,0.12225
+varied,pcb2,test,motion blur,Normal/0016,0,0.11892
+varied,pcb2,test,motion blur,Normal/0674,0,0.10948
+varied,pcb2,test,motion blur,Normal/0804,0,0.12063
+varied,pcb2,test,motion blur,Normal/0800,0,0.11932
+varied,pcb2,test,motion blur,Normal/0013,0,0.12354
+varied,pcb2,test,motion blur,Normal/0457,0,0.111
+varied,pcb2,test,motion blur,Normal/0811,0,0.10473
+varied,pcb2,test,motion blur,Normal/0261,0,0.11192
+varied,pcb2,test,motion blur,Normal/0779,0,0.1007
+varied,pcb2,test,motion blur,Normal/0024,0,0.11127
+varied,pcb2,test,motion blur,Normal/0796,0,0.11226
+varied,pcb2,test,motion blur,Normal/0479,0,0.13862
+varied,pcb2,test,motion blur,Normal/0569,0,0.11561
+varied,pcb2,test,motion blur,Normal/0187,0,0.12125
+varied,pcb2,test,motion blur,Normal/0545,0,0.12121
+varied,pcb2,test,motion blur,Normal/0168,0,0.11791
+varied,pcb2,test,motion blur,Anomaly/000,1,0.10469
+varied,pcb2,test,motion blur,Anomaly/003,1,0.12139
+varied,pcb2,test,motion blur,Anomaly/006,1,0.13961
+varied,pcb2,test,motion blur,Anomaly/010,1,0.14408
+varied,pcb2,test,motion blur,Anomaly/013,1,0.223
+varied,pcb2,test,motion blur,Anomaly/017,1,0.14652
+varied,pcb2,test,motion blur,Anomaly/020,1,0.1551
+varied,pcb2,test,motion blur,Anomaly/023,1,0.17219
+varied,pcb2,test,motion blur,Anomaly/027,1,0.14605
+varied,pcb2,test,motion blur,Anomaly/030,1,0.13178
+varied,pcb2,test,motion blur,Anomaly/034,1,0.14419
+varied,pcb2,test,motion blur,Anomaly/037,1,0.13536
+varied,pcb2,test,motion blur,Anomaly/040,1,0.34113
+varied,pcb2,test,motion blur,Anomaly/044,1,0.19652
+varied,pcb2,test,motion blur,Anomaly/047,1,0.35547
+varied,pcb2,test,motion blur,Anomaly/051,1,0.12563
+varied,pcb2,test,motion blur,Anomaly/054,1,0.13582
+varied,pcb2,test,motion blur,Anomaly/058,1,0.12888
+varied,pcb2,test,motion blur,Anomaly/061,1,0.13338
+varied,pcb2,test,motion blur,Anomaly/064,1,0.15439
+varied,pcb2,test,motion blur,Anomaly/068,1,0.12963
+varied,pcb2,test,motion blur,Anomaly/071,1,0.17169
+varied,pcb2,test,motion blur,Anomaly/075,1,0.16637
+varied,pcb2,test,motion blur,Anomaly/078,1,0.13508
+varied,pcb2,test,motion blur,Anomaly/081,1,0.1652
+varied,pcb2,test,motion blur,Anomaly/085,1,0.17144
+varied,pcb2,test,motion blur,Anomaly/088,1,0.17522
+varied,pcb2,test,motion blur,Anomaly/092,1,0.17439
+varied,pcb2,test,motion blur,Anomaly/095,1,0.18642
+varied,pcb2,test,motion blur,Anomaly/099,1,0.22981
+plain,pcb2,test,sensor noise,Normal/0107,0,0.10413
+plain,pcb2,test,sensor noise,Normal/0303,0,0.1039
+plain,pcb2,test,sensor noise,Normal/0214,0,0.12071
+plain,pcb2,test,sensor noise,Normal/0659,0,0.10815
+plain,pcb2,test,sensor noise,Normal/0725,0,0.12696
+plain,pcb2,test,sensor noise,Normal/0654,0,0.1026
+plain,pcb2,test,sensor noise,Normal/0525,0,0.09906
+plain,pcb2,test,sensor noise,Normal/0685,0,0.1046
+plain,pcb2,test,sensor noise,Normal/0417,0,0.0939
+plain,pcb2,test,sensor noise,Normal/0968,0,0.10755
+plain,pcb2,test,sensor noise,Normal/0215,0,0.12759
+plain,pcb2,test,sensor noise,Normal/0694,0,0.10201
+plain,pcb2,test,sensor noise,Normal/0026,0,0.10981
+plain,pcb2,test,sensor noise,Normal/0402,0,0.11222
+plain,pcb2,test,sensor noise,Normal/0016,0,0.10957
+plain,pcb2,test,sensor noise,Normal/0674,0,0.09852
+plain,pcb2,test,sensor noise,Normal/0804,0,0.08603
+plain,pcb2,test,sensor noise,Normal/0800,0,0.10374
+plain,pcb2,test,sensor noise,Normal/0013,0,0.10836
+plain,pcb2,test,sensor noise,Normal/0457,0,0.10207
+plain,pcb2,test,sensor noise,Normal/0811,0,0.09352
+plain,pcb2,test,sensor noise,Normal/0261,0,0.1008
+plain,pcb2,test,sensor noise,Normal/0779,0,0.08493
+plain,pcb2,test,sensor noise,Normal/0024,0,0.09446
+plain,pcb2,test,sensor noise,Normal/0796,0,0.09422
+plain,pcb2,test,sensor noise,Normal/0479,0,0.13284
+plain,pcb2,test,sensor noise,Normal/0569,0,0.10127
+plain,pcb2,test,sensor noise,Normal/0187,0,0.11196
+plain,pcb2,test,sensor noise,Normal/0545,0,0.09646
+plain,pcb2,test,sensor noise,Normal/0168,0,0.10023
+plain,pcb2,test,sensor noise,Anomaly/000,1,0.09418
+plain,pcb2,test,sensor noise,Anomaly/003,1,0.10281
+plain,pcb2,test,sensor noise,Anomaly/006,1,0.13751
+plain,pcb2,test,sensor noise,Anomaly/010,1,0.12639
+plain,pcb2,test,sensor noise,Anomaly/013,1,0.22493
+plain,pcb2,test,sensor noise,Anomaly/017,1,0.12237
+plain,pcb2,test,sensor noise,Anomaly/020,1,0.14854
+plain,pcb2,test,sensor noise,Anomaly/023,1,0.15475
+plain,pcb2,test,sensor noise,Anomaly/027,1,0.13645
+plain,pcb2,test,sensor noise,Anomaly/030,1,0.12016
+plain,pcb2,test,sensor noise,Anomaly/034,1,0.13981
+plain,pcb2,test,sensor noise,Anomaly/037,1,0.12915
+plain,pcb2,test,sensor noise,Anomaly/040,1,0.32642
+plain,pcb2,test,sensor noise,Anomaly/044,1,0.19215
+plain,pcb2,test,sensor noise,Anomaly/047,1,0.30676
+plain,pcb2,test,sensor noise,Anomaly/051,1,0.11262
+plain,pcb2,test,sensor noise,Anomaly/054,1,0.12836
+plain,pcb2,test,sensor noise,Anomaly/058,1,0.12693
+plain,pcb2,test,sensor noise,Anomaly/061,1,0.12972
+plain,pcb2,test,sensor noise,Anomaly/064,1,0.14409
+plain,pcb2,test,sensor noise,Anomaly/068,1,0.11728
+plain,pcb2,test,sensor noise,Anomaly/071,1,0.16091
+plain,pcb2,test,sensor noise,Anomaly/075,1,0.15282
+plain,pcb2,test,sensor noise,Anomaly/078,1,0.12147
+plain,pcb2,test,sensor noise,Anomaly/081,1,0.14029
+plain,pcb2,test,sensor noise,Anomaly/085,1,0.16434
+plain,pcb2,test,sensor noise,Anomaly/088,1,0.15263
+plain,pcb2,test,sensor noise,Anomaly/092,1,0.19375
+plain,pcb2,test,sensor noise,Anomaly/095,1,0.15497
+plain,pcb2,test,sensor noise,Anomaly/099,1,0.22182
+varied,pcb2,test,sensor noise,Normal/0107,0,0.10785
+varied,pcb2,test,sensor noise,Normal/0303,0,0.10496
+varied,pcb2,test,sensor noise,Normal/0214,0,0.12411
+varied,pcb2,test,sensor noise,Normal/0659,0,0.10706
+varied,pcb2,test,sensor noise,Normal/0725,0,0.12651
+varied,pcb2,test,sensor noise,Normal/0654,0,0.104
+varied,pcb2,test,sensor noise,Normal/0525,0,0.11448
+varied,pcb2,test,sensor noise,Normal/0685,0,0.1048
+varied,pcb2,test,sensor noise,Normal/0417,0,0.095
+varied,pcb2,test,sensor noise,Normal/0968,0,0.10513
+varied,pcb2,test,sensor noise,Normal/0215,0,0.12695
+varied,pcb2,test,sensor noise,Normal/0694,0,0.10498
+varied,pcb2,test,sensor noise,Normal/0026,0,0.11283
+varied,pcb2,test,sensor noise,Normal/0402,0,0.11036
+varied,pcb2,test,sensor noise,Normal/0016,0,0.11179
+varied,pcb2,test,sensor noise,Normal/0674,0,0.09827
+varied,pcb2,test,sensor noise,Normal/0804,0,0.08808
+varied,pcb2,test,sensor noise,Normal/0800,0,0.10973
+varied,pcb2,test,sensor noise,Normal/0013,0,0.11281
+varied,pcb2,test,sensor noise,Normal/0457,0,0.10731
+varied,pcb2,test,sensor noise,Normal/0811,0,0.09623
+varied,pcb2,test,sensor noise,Normal/0261,0,0.10215
+varied,pcb2,test,sensor noise,Normal/0779,0,0.08625
+varied,pcb2,test,sensor noise,Normal/0024,0,0.09687
+varied,pcb2,test,sensor noise,Normal/0796,0,0.09894
+varied,pcb2,test,sensor noise,Normal/0479,0,0.13131
+varied,pcb2,test,sensor noise,Normal/0569,0,0.10988
+varied,pcb2,test,sensor noise,Normal/0187,0,0.11396
+varied,pcb2,test,sensor noise,Normal/0545,0,0.10183
+varied,pcb2,test,sensor noise,Normal/0168,0,0.10913
+varied,pcb2,test,sensor noise,Anomaly/000,1,0.09955
+varied,pcb2,test,sensor noise,Anomaly/003,1,0.1031
+varied,pcb2,test,sensor noise,Anomaly/006,1,0.14457
+varied,pcb2,test,sensor noise,Anomaly/010,1,0.13798
+varied,pcb2,test,sensor noise,Anomaly/013,1,0.22038
+varied,pcb2,test,sensor noise,Anomaly/017,1,0.12382
+varied,pcb2,test,sensor noise,Anomaly/020,1,0.15723
+varied,pcb2,test,sensor noise,Anomaly/023,1,0.15602
+varied,pcb2,test,sensor noise,Anomaly/027,1,0.14717
+varied,pcb2,test,sensor noise,Anomaly/030,1,0.12091
+varied,pcb2,test,sensor noise,Anomaly/034,1,0.14615
+varied,pcb2,test,sensor noise,Anomaly/037,1,0.13159
+varied,pcb2,test,sensor noise,Anomaly/040,1,0.33107
+varied,pcb2,test,sensor noise,Anomaly/044,1,0.19177
+varied,pcb2,test,sensor noise,Anomaly/047,1,0.30738
+varied,pcb2,test,sensor noise,Anomaly/051,1,0.1146
+varied,pcb2,test,sensor noise,Anomaly/054,1,0.13678
+varied,pcb2,test,sensor noise,Anomaly/058,1,0.1256
+varied,pcb2,test,sensor noise,Anomaly/061,1,0.12856
+varied,pcb2,test,sensor noise,Anomaly/064,1,0.13996
+varied,pcb2,test,sensor noise,Anomaly/068,1,0.12433
+varied,pcb2,test,sensor noise,Anomaly/071,1,0.16527
+varied,pcb2,test,sensor noise,Anomaly/075,1,0.15106
+varied,pcb2,test,sensor noise,Anomaly/078,1,0.12709
+varied,pcb2,test,sensor noise,Anomaly/081,1,0.13978
+varied,pcb2,test,sensor noise,Anomaly/085,1,0.16475
+varied,pcb2,test,sensor noise,Anomaly/088,1,0.15581
+varied,pcb2,test,sensor noise,Anomaly/092,1,0.19124
+varied,pcb2,test,sensor noise,Anomaly/095,1,0.16304
+varied,pcb2,test,sensor noise,Anomaly/099,1,0.2233
+plain,pcb2,test,warm light,Normal/0107,0,0.10993
+plain,pcb2,test,warm light,Normal/0303,0,0.10773
+plain,pcb2,test,warm light,Normal/0214,0,0.11946
+plain,pcb2,test,warm light,Normal/0659,0,0.09956
+plain,pcb2,test,warm light,Normal/0725,0,0.13068
+plain,pcb2,test,warm light,Normal/0654,0,0.10527
+plain,pcb2,test,warm light,Normal/0525,0,0.11185
+plain,pcb2,test,warm light,Normal/0685,0,0.11268
+plain,pcb2,test,warm light,Normal/0417,0,0.10448
+plain,pcb2,test,warm light,Normal/0968,0,0.11705
+plain,pcb2,test,warm light,Normal/0215,0,0.11545
+plain,pcb2,test,warm light,Normal/0694,0,0.10938
+plain,pcb2,test,warm light,Normal/0026,0,0.11153
+plain,pcb2,test,warm light,Normal/0402,0,0.11443
+plain,pcb2,test,warm light,Normal/0016,0,0.11269
+plain,pcb2,test,warm light,Normal/0674,0,0.10047
+plain,pcb2,test,warm light,Normal/0804,0,0.08532
+plain,pcb2,test,warm light,Normal/0800,0,0.11021
+plain,pcb2,test,warm light,Normal/0013,0,0.11768
+plain,pcb2,test,warm light,Normal/0457,0,0.10607
+plain,pcb2,test,warm light,Normal/0811,0,0.09717
+plain,pcb2,test,warm light,Normal/0261,0,0.10671
+plain,pcb2,test,warm light,Normal/0779,0,0.09228
+plain,pcb2,test,warm light,Normal/0024,0,0.09613
+plain,pcb2,test,warm light,Normal/0796,0,0.10065
+plain,pcb2,test,warm light,Normal/0479,0,0.12552
+plain,pcb2,test,warm light,Normal/0569,0,0.1032
+plain,pcb2,test,warm light,Normal/0187,0,0.1158
+plain,pcb2,test,warm light,Normal/0545,0,0.10358
+plain,pcb2,test,warm light,Normal/0168,0,0.1001
+plain,pcb2,test,warm light,Anomaly/000,1,0.10524
+plain,pcb2,test,warm light,Anomaly/003,1,0.11202
+plain,pcb2,test,warm light,Anomaly/006,1,0.13962
+plain,pcb2,test,warm light,Anomaly/010,1,0.13175
+plain,pcb2,test,warm light,Anomaly/013,1,0.22731
+plain,pcb2,test,warm light,Anomaly/017,1,0.13281
+plain,pcb2,test,warm light,Anomaly/020,1,0.1516
+plain,pcb2,test,warm light,Anomaly/023,1,0.16698
+plain,pcb2,test,warm light,Anomaly/027,1,0.14626
+plain,pcb2,test,warm light,Anomaly/030,1,0.12822
+plain,pcb2,test,warm light,Anomaly/034,1,0.1458
+plain,pcb2,test,warm light,Anomaly/037,1,0.14062
+plain,pcb2,test,warm light,Anomaly/040,1,0.32905
+plain,pcb2,test,warm light,Anomaly/044,1,0.19708
+plain,pcb2,test,warm light,Anomaly/047,1,0.33918
+plain,pcb2,test,warm light,Anomaly/051,1,0.11806
+plain,pcb2,test,warm light,Anomaly/054,1,0.13744
+plain,pcb2,test,warm light,Anomaly/058,1,0.13326
+plain,pcb2,test,warm light,Anomaly/061,1,0.13352
+plain,pcb2,test,warm light,Anomaly/064,1,0.15293
+plain,pcb2,test,warm light,Anomaly/068,1,0.12011
+plain,pcb2,test,warm light,Anomaly/071,1,0.166
+plain,pcb2,test,warm light,Anomaly/075,1,0.15846
+plain,pcb2,test,warm light,Anomaly/078,1,0.12895
+plain,pcb2,test,warm light,Anomaly/081,1,0.15481
+plain,pcb2,test,warm light,Anomaly/085,1,0.16608
+plain,pcb2,test,warm light,Anomaly/088,1,0.16129
+plain,pcb2,test,warm light,Anomaly/092,1,0.20374
+plain,pcb2,test,warm light,Anomaly/095,1,0.15593
+plain,pcb2,test,warm light,Anomaly/099,1,0.22846
+varied,pcb2,test,warm light,Normal/0107,0,0.11166
+varied,pcb2,test,warm light,Normal/0303,0,0.11039
+varied,pcb2,test,warm light,Normal/0214,0,0.12075
+varied,pcb2,test,warm light,Normal/0659,0,0.10327
+varied,pcb2,test,warm light,Normal/0725,0,0.12883
+varied,pcb2,test,warm light,Normal/0654,0,0.10644
+varied,pcb2,test,warm light,Normal/0525,0,0.11983
+varied,pcb2,test,warm light,Normal/0685,0,0.1111
+varied,pcb2,test,warm light,Normal/0417,0,0.10298
+varied,pcb2,test,warm light,Normal/0968,0,0.11778
+varied,pcb2,test,warm light,Normal/0215,0,0.11981
+varied,pcb2,test,warm light,Normal/0694,0,0.11134
+varied,pcb2,test,warm light,Normal/0026,0,0.11615
+varied,pcb2,test,warm light,Normal/0402,0,0.11577
+varied,pcb2,test,warm light,Normal/0016,0,0.11691
+varied,pcb2,test,warm light,Normal/0674,0,0.10158
+varied,pcb2,test,warm light,Normal/0804,0,0.08727
+varied,pcb2,test,warm light,Normal/0800,0,0.11713
+varied,pcb2,test,warm light,Normal/0013,0,0.11882
+varied,pcb2,test,warm light,Normal/0457,0,0.11095
+varied,pcb2,test,warm light,Normal/0811,0,0.09724
+varied,pcb2,test,warm light,Normal/0261,0,0.10763
+varied,pcb2,test,warm light,Normal/0779,0,0.09368
+varied,pcb2,test,warm light,Normal/0024,0,0.09969
+varied,pcb2,test,warm light,Normal/0796,0,0.10081
+varied,pcb2,test,warm light,Normal/0479,0,0.12715
+varied,pcb2,test,warm light,Normal/0569,0,0.113
+varied,pcb2,test,warm light,Normal/0187,0,0.1176
+varied,pcb2,test,warm light,Normal/0545,0,0.10704
+varied,pcb2,test,warm light,Normal/0168,0,0.10325
+varied,pcb2,test,warm light,Anomaly/000,1,0.10407
+varied,pcb2,test,warm light,Anomaly/003,1,0.11512
+varied,pcb2,test,warm light,Anomaly/006,1,0.14411
+varied,pcb2,test,warm light,Anomaly/010,1,0.1421
+varied,pcb2,test,warm light,Anomaly/013,1,0.22516
+varied,pcb2,test,warm light,Anomaly/017,1,0.13582
+varied,pcb2,test,warm light,Anomaly/020,1,0.15946
+varied,pcb2,test,warm light,Anomaly/023,1,0.1679
+varied,pcb2,test,warm light,Anomaly/027,1,0.15459
+varied,pcb2,test,warm light,Anomaly/030,1,0.13709
+varied,pcb2,test,warm light,Anomaly/034,1,0.15044
+varied,pcb2,test,warm light,Anomaly/037,1,0.14393
+varied,pcb2,test,warm light,Anomaly/040,1,0.33388
+varied,pcb2,test,warm light,Anomaly/044,1,0.19565
+varied,pcb2,test,warm light,Anomaly/047,1,0.34044
+varied,pcb2,test,warm light,Anomaly/051,1,0.1189
+varied,pcb2,test,warm light,Anomaly/054,1,0.14408
+varied,pcb2,test,warm light,Anomaly/058,1,0.13265
+varied,pcb2,test,warm light,Anomaly/061,1,0.13302
+varied,pcb2,test,warm light,Anomaly/064,1,0.14777
+varied,pcb2,test,warm light,Anomaly/068,1,0.1307
+varied,pcb2,test,warm light,Anomaly/071,1,0.17162
+varied,pcb2,test,warm light,Anomaly/075,1,0.15803
+varied,pcb2,test,warm light,Anomaly/078,1,0.13608
+varied,pcb2,test,warm light,Anomaly/081,1,0.15357
+varied,pcb2,test,warm light,Anomaly/085,1,0.16955
+varied,pcb2,test,warm light,Anomaly/088,1,0.16644
+varied,pcb2,test,warm light,Anomaly/092,1,0.20201
+varied,pcb2,test,warm light,Anomaly/095,1,0.15934
+varied,pcb2,test,warm light,Anomaly/099,1,0.23148

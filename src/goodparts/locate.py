@@ -20,11 +20,10 @@ LIGHTNESS = (0.5, 0.25, 0.1, 1.0)  # how much lightness counts next to colour; f
 Box = tuple[tuple[float, float], tuple[float, float], float]
 
 
-def part_box(image: Image.Image, lightness: float = LIGHTNESS[0]) -> Box:
-    """(centre, size, angle) of the part in image pixels; the angle is within ±45°."""
-    scale = WORK / image.width
-    small = image.convert("RGB").resize((WORK, round(image.height * scale)))
-    lab = cv2.cvtColor(cv2.GaussianBlur(np.array(small), (5, 5), 0), cv2.COLOR_RGB2LAB)
+def _foreground(image: Image.Image, lightness: float, blur: int) -> np.ndarray:
+    """0/255 mask, ``WORK`` pixels wide, of what differs in colour from the image border."""
+    small = image.convert("RGB").resize((WORK, round(image.height * WORK / image.width)))
+    lab = cv2.cvtColor(cv2.GaussianBlur(np.array(small), (blur, blur), 0), cv2.COLOR_RGB2LAB)
     lab = lab.astype(np.float32)
     lab[..., 0] *= lightness
     e = max(4, WORK // 50)
@@ -32,7 +31,13 @@ def part_box(image: Image.Image, lightness: float = LIGHTNESS[0]) -> Box:
     border = np.concatenate([side.reshape(-1, 3) for side in sides])
     distance = np.linalg.norm(lab - np.median(border, axis=0), axis=2)
     distance = np.clip(distance * 2, 0, 255).astype(np.uint8)
-    _, mask = cv2.threshold(distance, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+    return cv2.threshold(distance, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)[1]
+
+
+def part_box(image: Image.Image, lightness: float = LIGHTNESS[0]) -> Box:
+    """(centre, size, angle) of the part in image pixels; the angle is within ±45°."""
+    scale = WORK / image.width
+    mask = _foreground(image, lightness, blur=5)
     closing, opening = (cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k)) for k in (25, 61))
     mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, closing)
     # drops dust and scratches, and pin rows, which would come and go with the light
@@ -72,6 +77,8 @@ class PartFinder:
     def __init__(self, good: Sequence[Image.Image]) -> None:
         w, h = np.median([part_box(im)[1] for im in good], axis=0)
         self.size = (float(w), float(h))
+        masks = [_foreground(self(im), LIGHTNESS[0], blur=3) for im in good]
+        self.presence = np.mean(masks, axis=0, dtype=np.float32) / 255
 
     def locate(self, image: Image.Image) -> tuple[Box, float]:
         """The box whose size fits best, and by what share its size is off."""
@@ -88,3 +95,13 @@ class PartFinder:
     def __call__(self, image: Image.Image) -> Image.Image:
         (centre, _, angle), _ = self.locate(image)
         return crop(image, (centre, self.size, angle))
+
+    def region(self, rows: int, columns: int, at_least: float = 0.1) -> np.ndarray:
+        """Which cells of a grid over the crop ever contain the part, pins included.
+
+        Everything else is table, where dust would otherwise look like a defect.
+        """
+        share = cv2.resize(self.presence, (columns, rows), interpolation=cv2.INTER_AREA)
+        cells = (share > at_least).astype(np.uint8)
+        outlines, _ = cv2.findContours(cells, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+        return cv2.drawContours(cells, outlines, -1, 1, cv2.FILLED).astype(bool)

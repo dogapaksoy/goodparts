@@ -19,7 +19,7 @@ from PIL import Image
 
 from goodparts.conditions import CONDITIONS, SETUP_VARIANTS
 from goodparts.data import PCBS, Item, load
-from goodparts.detector import Detector, Extractor
+from goodparts.detector import Detector, Extractor, grid_of, input_size
 from goodparts.features import extract
 from goodparts.locate import PartFinder
 
@@ -53,6 +53,11 @@ def run(
     test += spread([i for i in split.test if i.defect], per_class)
     finder = PartFinder([Image.open(i.image) for i in train]) if find else None
 
+    region = slice(None)
+    if finder:
+        size = input_size(finder(Image.open(train[0].image)), extractor.spec.size, 14)
+        region = torch.from_numpy(finder.region(*grid_of(size)).ravel())
+
     def features(items, name):
         change = {**CONDITIONS, **SETUP_VARIANTS}[name]
 
@@ -60,7 +65,8 @@ def run(
             im = change(im) if change else im
             return finder(im) if finder else im
 
-        return extract(extractor, items, cache, prepare, f"{name}-find{int(find)}")
+        f = extract(extractor, items, cache, prepare, f"{name}-find{int(find)}")
+        return f[:, region]
 
     known = {"plain": ["clean"], "varied": ["clean", *SETUP_VARIANTS]}
     seen = {n: features(train, n) for n in known["varied"]}

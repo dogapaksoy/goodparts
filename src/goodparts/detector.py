@@ -24,14 +24,15 @@ STD = torch.tensor([0.229, 0.224, 0.225]).view(3, 1, 1)
 class Backbone:
     model: str
     size: int
-    layers: tuple[int, ...] = ()  # feature stages of a CNN; empty for a ViT
+    layers: tuple[int, ...]  # feature stages of a CNN, or blocks of a ViT
+    vit: bool = False
 
 
 BACKBONES = {
     "wrn50": Backbone("wide_resnet50_2.tv_in1k", 224, (2, 3)),
     "wrn50-448": Backbone("wide_resnet50_2.tv_in1k", 448, (2, 3)),
     "resnet18": Backbone("resnet18.a1_in1k", 224, (2, 3)),
-    "dinov2-s": Backbone("vit_small_patch14_dinov2.lvd142m", 448),
+    "dinov2-s": Backbone("vit_small_patch14_dinov2.lvd142m", 448, (5, 8), vit=True),
 }
 
 
@@ -48,6 +49,11 @@ def input_size(image: Image.Image, side: int, step: int) -> tuple[int, int]:
     return tuple(max(1, round(side * r / step)) * step for r in (ratio, 1 / ratio))
 
 
+def grid_of(size: tuple[int, int], cell: int = 14) -> tuple[int, int]:
+    """(rows, columns) of the patch grid for a (width, height) input."""
+    return size[1] // cell, size[0] // cell
+
+
 class Extractor:
     """Images -> L2-normalised patch features of shape (n, h * w, d).
 
@@ -56,19 +62,28 @@ class Extractor:
 
     def __init__(self, name: str, keep_shape: bool = False) -> None:
         self.name, self.spec, self.keep_shape = name, BACKBONES[name], keep_shape
-        kw = {"features_only": True, "out_indices": self.spec.layers} if self.spec.layers else {
-            "img_size": self.spec.size, "dynamic_img_size": True
-        }  # fmt: skip
+        if self.spec.vit:
+            kw = {"img_size": self.spec.size, "dynamic_img_size": True}
+        else:
+            kw = {"features_only": True, "out_indices": self.spec.layers}
         self.net = timm.create_model(self.spec.model, pretrained=True, **kw).eval()
 
     @torch.inference_mode()
     def __call__(self, images: Sequence[Image.Image]) -> torch.Tensor:
         size = (self.spec.size,) * 2
         if self.keep_shape:
-            size = input_size(images[0], self.spec.size, 32 if self.spec.layers else 14)
+            size = input_size(images[0], self.spec.size, 14 if self.spec.vit else 32)
         x = torch.stack([to_tensor(im, size) for im in images])
-        if not self.spec.layers:
-            f = self.net.forward_features(x)[:, self.net.num_prefix_tokens :]
+        if self.spec.vit:
+            # middle blocks: the last one describes what a thing is more than its condition
+            blocks = self.net.forward_intermediates(
+                x,
+                indices=list(self.spec.layers),
+                norm=True,
+                output_fmt="NLC",
+                intermediates_only=True,
+            )
+            f = torch.cat([F.normalize(b, dim=-1) for b in blocks], dim=-1)
             return F.normalize(f, dim=-1)
         # local average pooling makes patch features robust to small shifts
         maps = [F.avg_pool2d(m, 3, 1, 1) for m in self.net(x)]
@@ -79,7 +94,7 @@ class Extractor:
 
 
 class Detector:
-    def __init__(self, bank_size: int = 60_000, top: float = 0.01, seed: int = 0) -> None:
+    def __init__(self, bank_size: int = 60_000, top: float = 0.05, seed: int = 0) -> None:
         self.bank_size, self.top, self.seed = bank_size, top, seed
         self.bank = torch.empty(0)
 

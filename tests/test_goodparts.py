@@ -75,3 +75,12 @@ def test_blur_is_noticed_and_darkness_is_not_mistaken_for_it():
     check = FocusCheck([photo])
     assert check.blurred(CONDITIONS["defocus"](photo))
     assert not check.blurred(CONDITIONS["darker"](photo))
+
+
+def test_region_covers_the_part_without_holes_and_ignores_the_table():
+    photo = Image.new("RGB", (1400, 1000), (60, 60, 60))
+    photo.paste((20, 80, 200), (400, 350, 1000, 700))
+    photo.paste((60, 60, 60), (650, 480, 750, 570))  # a chip as dark as the table
+    region = PartFinder([photo]).region(25, 40)
+    assert region[12, 20] and not region[0].any() and not region[:, 0].any()
+    assert 0.35 < region.mean() < 0.6

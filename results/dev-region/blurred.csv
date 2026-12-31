@@ -1,0 +1,1921 @@
+part,condition,image,defect,blurred
+pcb1,clean,Normal/0107,0,0
+pcb1,darker,Normal/0107,0,0
+pcb1,brighter,Normal/0107,0,0
+pcb1,defocus,Normal/0107,0,1
+pcb1,camera moved,Normal/0107,0,0
+pcb1,motion blur,Normal/0107,0,1
+pcb1,sensor noise,Normal/0107,0,0
+pcb1,warm light,Normal/0107,0,0
+pcb1,clean,Normal/0303,0,0
+pcb1,darker,Normal/0303,0,0
+pcb1,brighter,Normal/0303,0,0
+pcb1,defocus,Normal/0303,0,1
+pcb1,camera moved,Normal/0303,0,0
+pcb1,motion blur,Normal/0303,0,1
+pcb1,sensor noise,Normal/0303,0,0
+pcb1,warm light,Normal/0303,0,0
+pcb1,clean,Normal/0214,0,0
+pcb1,darker,Normal/0214,0,0
+pcb1,brighter,Normal/0214,0,0
+pcb1,defocus,Normal/0214,0,1
+pcb1,camera moved,Normal/0214,0,0
+pcb1,motion blur,Normal/0214,0,1
+pcb1,sensor noise,Normal/0214,0,0
+pcb1,warm light,Normal/0214,0,0
+pcb1,clean,Normal/0659,0,0
+pcb1,darker,Normal/0659,0,0
+pcb1,brighter,Normal/0659,0,0
+pcb1,defocus,Normal/0659,0,1
+pcb1,camera moved,Normal/0659,0,0
+pcb1,motion blur,Normal/0659,0,1
+pcb1,sensor noise,Normal/0659,0,0
+pcb1,warm light,Normal/0659,0,0
+pcb1,clean,Normal/0725,0,0
+pcb1,darker,Normal/0725,0,0
+pcb1,brighter,Normal/0725,0,0
+pcb1,defocus,Normal/0725,0,1
+pcb1,camera moved,Normal/0725,0,0
+pcb1,motion blur,Normal/0725,0,1
+pcb1,sensor noise,Normal/0725,0,0
+pcb1,warm light,Normal/0725,0,0
+pcb1,clean,Normal/0654,0,0
+pcb1,darker,Normal/0654,0,0
+pcb1,brighter,Normal/0654,0,0
+pcb1,defocus,Normal/0654,0,1
+pcb1,camera moved,Normal/0654,0,0
+pcb1,motion blur,Normal/0654,0,1
+pcb1,sensor noise,Normal/0654,0,0
+pcb1,warm light,Normal/0654,0,0
+pcb1,clean,Normal/0525,0,0
+pcb1,darker,Normal/0525,0,0
+pcb1,brighter,Normal/0525,0,0
+pcb1,defocus,Normal/0525,0,1
+pcb1,camera moved,Normal/0525,0,0
+pcb1,motion blur,Normal/0525,0,1
+pcb1,sensor noise,Normal/0525,0,0
+pcb1,warm light,Normal/0525,0,0
+pcb1,clean,Normal/0685,0,0
+pcb1,darker,Normal/0685,0,0
+pcb1,brighter,Normal/0685,0,0
+pcb1,defocus,Normal/0685,0,1
+pcb1,camera moved,Normal/0685,0,0
+pcb1,motion blur,Normal/0685,0,1
+pcb1,sensor noise,Normal/0685,0,0
+pcb1,warm light,Normal/0685,0,0
+pcb1,clean,Normal/0417,0,0
+pcb1,darker,Normal/0417,0,0
+pcb1,brighter,Normal/0417,0,0
+pcb1,defocus,Normal/0417,0,1
+pcb1,camera moved,Normal/0417,0,0
+pcb1,motion blur,Normal/0417,0,1
+pcb1,sensor noise,Normal/0417,0,0
+pcb1,warm light,Normal/0417,0,0
+pcb1,clean,Normal/0971,0,0
+pcb1,darker,Normal/0971,0,0
+pcb1,brighter,Normal/0971,0,0
+pcb1,defocus,Normal/0971,0,1
+pcb1,camera moved,Normal/0971,0,0
+pcb1,motion blur,Normal/0971,0,1
+pcb1,sensor noise,Normal/0971,0,0
+pcb1,warm light,Normal/0971,0,0
+pcb1,clean,Normal/0215,0,0
+pcb1,darker,Normal/0215,0,0
+pcb1,brighter,Normal/0215,0,0
+pcb1,defocus,Normal/0215,0,1
+pcb1,camera moved,Normal/0215,0,0
+pcb1,motion blur,Normal/0215,0,1
+pcb1,sensor noise,Normal/0215,0,0
+pcb1,warm light,Normal/0215,0,0
+pcb1,clean,Normal/0694,0,0
+pcb1,darker,Normal/0694,0,0
+pcb1,brighter,Normal/0694,0,0
+pcb1,defocus,Normal/0694,0,1
+pcb1,camera moved,Normal/0694,0,0
+pcb1,motion blur,Normal/0694,0,1
+pcb1,sensor noise,Normal/0694,0,0
+pcb1,warm light,Normal/0694,0,0
+pcb1,clean,Normal/0026,0,0
+pcb1,darker,Normal/0026,0,0
+pcb1,brighter,Normal/0026,0,0
+pcb1,defocus,Normal/0026,0,1
+pcb1,camera moved,Normal/0026,0,0
+pcb1,motion blur,Normal/0026,0,1
+pcb1,sensor noise,Normal/0026,0,0
+pcb1,warm light,Normal/0026,0,0
+pcb1,clean,Normal/0402,0,0
+pcb1,darker,Normal/0402,0,0
+pcb1,brighter,Normal/0402,0,0
+pcb1,defocus,Normal/0402,0,1
+pcb1,camera moved,Normal/0402,0,0
+pcb1,motion blur,Normal/0402,0,1
+pcb1,sensor noise,Normal/0402,0,0
+pcb1,warm light,Normal/0402,0,0
+pcb1,clean,Normal/0016,0,0
+pcb1,darker,Normal/0016,0,0
+pcb1,brighter,Normal/0016,0,0
+pcb1,defocus,Normal/0016,0,1
+pcb1,camera moved,Normal/0016,0,0
+pcb1,motion blur,Normal/0016,0,1
+pcb1,sensor noise,Normal/0016,0,0
+pcb1,warm light,Normal/0016,0,0
+pcb1,clean,Normal/0674,0,0
+pcb1,darker,Normal/0674,0,0
+pcb1,brighter,Normal/0674,0,0
+pcb1,defocus,Normal/0674,0,1
+pcb1,camera moved,Normal/0674,0,0
+pcb1,motion blur,Normal/0674,0,1
+pcb1,sensor noise,Normal/0674,0,0
+pcb1,warm light,Normal/0674,0,0
+pcb1,clean,Normal/0804,0,0
+pcb1,darker,Normal/0804,0,0
+pcb1,brighter,Normal/0804,0,0
+pcb1,defocus,Normal/0804,0,1
+pcb1,camera moved,Normal/0804,0,0
+pcb1,motion blur,Normal/0804,0,1
+pcb1,sensor noise,Normal/0804,0,0
+pcb1,warm light,Normal/0804,0,0
+pcb1,clean,Normal/0800,0,0
+pcb1,darker,Normal/0800,0,0
+pcb1,brighter,Normal/0800,0,0
+pcb1,defocus,Normal/0800,0,1
+pcb1,camera moved,Normal/0800,0,0
+pcb1,motion blur,Normal/0800,0,1
+pcb1,sensor noise,Normal/0800,0,0
+pcb1,warm light,Normal/0800,0,0
+pcb1,clean,Normal/0013,0,0
+pcb1,darker,Normal/0013,0,0
+pcb1,brighter,Normal/0013,0,0
+pcb1,defocus,Normal/0013,0,1
+pcb1,camera moved,Normal/0013,0,0
+pcb1,motion blur,Normal/0013,0,1
+pcb1,sensor noise,Normal/0013,0,0
+pcb1,warm light,Normal/0013,0,0
+pcb1,clean,Normal/0457,0,0
+pcb1,darker,Normal/0457,0,0
+pcb1,brighter,Normal/0457,0,0
+pcb1,defocus,Normal/0457,0,1
+pcb1,camera moved,Normal/0457,0,0
+pcb1,motion blur,Normal/0457,0,1
+pcb1,sensor noise,Normal/0457,0,0
+pcb1,warm light,Normal/0457,0,0
+pcb1,clean,Normal/0811,0,0
+pcb1,darker,Normal/0811,0,0
+pcb1,brighter,Normal/0811,0,0
+pcb1,defocus,Normal/0811,0,1
+pcb1,camera moved,Normal/0811,0,0
+pcb1,motion blur,Normal/0811,0,1
+pcb1,sensor noise,Normal/0811,0,0
+pcb1,warm light,Normal/0811,0,0
+pcb1,clean,Normal/0261,0,0
+pcb1,darker,Normal/0261,0,0
+pcb1,brighter,Normal/0261,0,0
+pcb1,defocus,Normal/0261,0,1
+pcb1,camera moved,Normal/0261,0,0
+pcb1,motion blur,Normal/0261,0,1
+pcb1,sensor noise,Normal/0261,0,0
+pcb1,warm light,Normal/0261,0,0
+pcb1,clean,Normal/0779,0,0
+pcb1,darker,Normal/0779,0,0
+pcb1,brighter,Normal/0779,0,0
+pcb1,defocus,Normal/0779,0,1
+pcb1,camera moved,Normal/0779,0,0
+pcb1,motion blur,Normal/0779,0,1
+pcb1,sensor noise,Normal/0779,0,0
+pcb1,warm light,Normal/0779,0,0
+pcb1,clean,Normal/0024,0,0
+pcb1,darker,Normal/0024,0,0
+pcb1,brighter,Normal/0024,0,0
+pcb1,defocus,Normal/0024,0,1
+pcb1,camera moved,Normal/0024,0,0
+pcb1,motion blur,Normal/0024,0,1
+pcb1,sensor noise,Normal/0024,0,0
+pcb1,warm light,Normal/0024,0,0
+pcb1,clean,Normal/0796,0,0
+pcb1,darker,Normal/0796,0,0
+pcb1,brighter,Normal/0796,0,0
+pcb1,defocus,Normal/0796,0,1
+pcb1,camera moved,Normal/0796,0,0
+pcb1,motion blur,Normal/0796,0,1
+pcb1,sensor noise,Normal/0796,0,0
+pcb1,warm light,Normal/0796,0,0
+pcb1,clean,Normal/0479,0,0
+pcb1,darker,Normal/0479,0,0
+pcb1,brighter,Normal/0479,0,0
+pcb1,defocus,Normal/0479,0,1
+pcb1,camera moved,Normal/0479,0,0
+pcb1,motion blur,Normal/0479,0,1
+pcb1,sensor noise,Normal/0479,0,0
+pcb1,warm light,Normal/0479,0,0
+pcb1,clean,Normal/0569,0,0
+pcb1,darker,Normal/0569,0,0
+pcb1,brighter,Normal/0569,0,0
+pcb1,defocus,Normal/0569,0,1
+pcb1,camera moved,Normal/0569,0,0
+pcb1,motion blur,Normal/0569,0,1
+pcb1,sensor noise,Normal/0569,0,0
+pcb1,warm light,Normal/0569,0,0
+pcb1,clean,Normal/0187,0,0
+pcb1,darker,Normal/0187,0,0
+pcb1,brighter,Normal/0187,0,0
+pcb1,defocus,Normal/0187,0,1
+pcb1,camera moved,Normal/0187,0,0
+pcb1,motion blur,Normal/0187,0,1
+pcb1,sensor noise,Normal/0187,0,0
+pcb1,warm light,Normal/0187,0,0
+pcb1,clean,Normal/0545,0,0
+pcb1,darker,Normal/0545,0,0
+pcb1,brighter,Normal/0545,0,0
+pcb1,defocus,Normal/0545,0,1
+pcb1,camera moved,Normal/0545,0,0
+pcb1,motion blur,Normal/0545,0,1
+pcb1,sensor noise,Normal/0545,0,0
+pcb1,warm light,Normal/0545,0,0
+pcb1,clean,Normal/0168,0,0
+pcb1,darker,Normal/0168,0,0
+pcb1,brighter,Normal/0168,0,0
+pcb1,defocus,Normal/0168,0,1
+pcb1,camera moved,Normal/0168,0,0
+pcb1,motion blur,Normal/0168,0,1
+pcb1,sensor noise,Normal/0168,0,0
+pcb1,warm light,Normal/0168,0,0
+pcb1,clean,Anomaly/000,1,0
+pcb1,darker,Anomaly/000,1,0
+pcb1,brighter,Anomaly/000,1,0
+pcb1,defocus,Anomaly/000,1,1
+pcb1,camera moved,Anomaly/000,1,0
+pcb1,motion blur,Anomaly/000,1,1
+pcb1,sensor noise,Anomaly/000,1,0
+pcb1,warm light,Anomaly/000,1,0
+pcb1,clean,Anomaly/003,1,0
+pcb1,darker,Anomaly/003,1,0
+pcb1,brighter,Anomaly/003,1,0
+pcb1,defocus,Anomaly/003,1,1
+pcb1,camera moved,Anomaly/003,1,0
+pcb1,motion blur,Anomaly/003,1,1
+pcb1,sensor noise,Anomaly/003,1,0
+pcb1,warm light,Anomaly/003,1,0
+pcb1,clean,Anomaly/006,1,0
+pcb1,darker,Anomaly/006,1,0
+pcb1,brighter,Anomaly/006,1,0
+pcb1,defocus,Anomaly/006,1,1
+pcb1,camera moved,Anomaly/006,1,0
+pcb1,motion blur,Anomaly/006,1,1
+pcb1,sensor noise,Anomaly/006,1,0
+pcb1,warm light,Anomaly/006,1,0
+pcb1,clean,Anomaly/010,1,0
+pcb1,darker,Anomaly/010,1,0
+pcb1,brighter,Anomaly/010,1,0
+pcb1,defocus,Anomaly/010,1,1
+pcb1,camera moved,Anomaly/010,1,0
+pcb1,motion blur,Anomaly/010,1,1
+pcb1,sensor noise,Anomaly/010,1,0
+pcb1,warm light,Anomaly/010,1,0
+pcb1,clean,Anomaly/013,1,0
+pcb1,darker,Anomaly/013,1,0
+pcb1,brighter,Anomaly/013,1,0
+pcb1,defocus,Anomaly/013,1,1
+pcb1,camera moved,Anomaly/013,1,0
+pcb1,motion blur,Anomaly/013,1,1
+pcb1,sensor noise,Anomaly/013,1,0
+pcb1,warm light,Anomaly/013,1,0
+pcb1,clean,Anomaly/017,1,0
+pcb1,darker,Anomaly/017,1,0
+pcb1,brighter,Anomaly/017,1,0
+pcb1,defocus,Anomaly/017,1,1
+pcb1,camera moved,Anomaly/017,1,0
+pcb1,motion blur,Anomaly/017,1,1
+pcb1,sensor noise,Anomaly/017,1,0
+pcb1,warm light,Anomaly/017,1,0
+pcb1,clean,Anomaly/020,1,0
+pcb1,darker,Anomaly/020,1,0
+pcb1,brighter,Anomaly/020,1,0
+pcb1,defocus,Anomaly/020,1,1
+pcb1,camera moved,Anomaly/020,1,0
+pcb1,motion blur,Anomaly/020,1,1
+pcb1,sensor noise,Anomaly/020,1,0
+pcb1,warm light,Anomaly/020,1,0
+pcb1,clean,Anomaly/023,1,0
+pcb1,darker,Anomaly/023,1,0
+pcb1,brighter,Anomaly/023,1,0
+pcb1,defocus,Anomaly/023,1,1
+pcb1,camera moved,Anomaly/023,1,0
+pcb1,motion blur,Anomaly/023,1,1
+pcb1,sensor noise,Anomaly/023,1,0
+pcb1,warm light,Anomaly/023,1,0
+pcb1,clean,Anomaly/027,1,0
+pcb1,darker,Anomaly/027,1,0
+pcb1,brighter,Anomaly/027,1,0
+pcb1,defocus,Anomaly/027,1,1
+pcb1,camera moved,Anomaly/027,1,0
+pcb1,motion blur,Anomaly/027,1,1
+pcb1,sensor noise,Anomaly/027,1,0
+pcb1,warm light,Anomaly/027,1,0
+pcb1,clean,Anomaly/030,1,0
+pcb1,darker,Anomaly/030,1,0
+pcb1,brighter,Anomaly/030,1,0
+pcb1,defocus,Anomaly/030,1,1
+pcb1,camera moved,Anomaly/030,1,0
+pcb1,motion blur,Anomaly/030,1,1
+pcb1,sensor noise,Anomaly/030,1,0
+pcb1,warm light,Anomaly/030,1,0
+pcb1,clean,Anomaly/034,1,0
+pcb1,darker,Anomaly/034,1,0
+pcb1,brighter,Anomaly/034,1,0
+pcb1,defocus,Anomaly/034,1,1
+pcb1,camera moved,Anomaly/034,1,0
+pcb1,motion blur,Anomaly/034,1,1
+pcb1,sensor noise,Anomaly/034,1,0
+pcb1,warm light,Anomaly/034,1,0
+pcb1,clean,Anomaly/037,1,0
+pcb1,darker,Anomaly/037,1,0
+pcb1,brighter,Anomaly/037,1,0
+pcb1,defocus,Anomaly/037,1,1
+pcb1,camera moved,Anomaly/037,1,0
+pcb1,motion blur,Anomaly/037,1,1
+pcb1,sensor noise,Anomaly/037,1,0
+pcb1,warm light,Anomaly/037,1,0
+pcb1,clean,Anomaly/040,1,0
+pcb1,darker,Anomaly/040,1,0
+pcb1,brighter,Anomaly/040,1,0
+pcb1,defocus,Anomaly/040,1,1
+pcb1,camera moved,Anomaly/040,1,0
+pcb1,motion blur,Anomaly/040,1,1
+pcb1,sensor noise,Anomaly/040,1,0
+pcb1,warm light,Anomaly/040,1,0
+pcb1,clean,Anomaly/044,1,1
+pcb1,darker,Anomaly/044,1,1
+pcb1,brighter,Anomaly/044,1,0
+pcb1,defocus,Anomaly/044,1,1
+pcb1,camera moved,Anomaly/044,1,1
+pcb1,motion blur,Anomaly/044,1,1
+pcb1,sensor noise,Anomaly/044,1,0
+pcb1,warm light,Anomaly/044,1,1
+pcb1,clean,Anomaly/047,1,0
+pcb1,darker,Anomaly/047,1,0
+pcb1,brighter,Anomaly/047,1,0
+pcb1,defocus,Anomaly/047,1,1
+pcb1,camera moved,Anomaly/047,1,0
+pcb1,motion blur,Anomaly/047,1,1
+pcb1,sensor noise,Anomaly/047,1,0
+pcb1,warm light,Anomaly/047,1,0
+pcb1,clean,Anomaly/051,1,0
+pcb1,darker,Anomaly/051,1,0
+pcb1,brighter,Anomaly/051,1,0
+pcb1,defocus,Anomaly/051,1,1
+pcb1,camera moved,Anomaly/051,1,0
+pcb1,motion blur,Anomaly/051,1,1
+pcb1,sensor noise,Anomaly/051,1,0
+pcb1,warm light,Anomaly/051,1,0
+pcb1,clean,Anomaly/054,1,0
+pcb1,darker,Anomaly/054,1,0
+pcb1,brighter,Anomaly/054,1,0
+pcb1,defocus,Anomaly/054,1,1
+pcb1,camera moved,Anomaly/054,1,0
+pcb1,motion blur,Anomaly/054,1,1
+pcb1,sensor noise,Anomaly/054,1,0
+pcb1,warm light,Anomaly/054,1,0
+pcb1,clean,Anomaly/058,1,0
+pcb1,darker,Anomaly/058,1,0
+pcb1,brighter,Anomaly/058,1,0
+pcb1,defocus,Anomaly/058,1,1
+pcb1,camera moved,Anomaly/058,1,0
+pcb1,motion blur,Anomaly/058,1,1
+pcb1,sensor noise,Anomaly/058,1,0
+pcb1,warm light,Anomaly/058,1,0
+pcb1,clean,Anomaly/061,1,0
+pcb1,darker,Anomaly/061,1,0
+pcb1,brighter,Anomaly/061,1,0
+pcb1,defocus,Anomaly/061,1,1
+pcb1,camera moved,Anomaly/061,1,0
+pcb1,motion blur,Anomaly/061,1,1
+pcb1,sensor noise,Anomaly/061,1,0
+pcb1,warm light,Anomaly/061,1,0
+pcb1,clean,Anomaly/064,1,0
+pcb1,darker,Anomaly/064,1,0
+pcb1,brighter,Anomaly/064,1,0
+pcb1,defocus,Anomaly/064,1,1
+pcb1,camera moved,Anomaly/064,1,0
+pcb1,motion blur,Anomaly/064,1,1
+pcb1,sensor noise,Anomaly/064,1,0
+pcb1,warm light,Anomaly/064,1,0
+pcb1,clean,Anomaly/068,1,0
+pcb1,darker,Anomaly/068,1,0
+pcb1,brighter,Anomaly/068,1,0
+pcb1,defocus,Anomaly/068,1,1
+pcb1,camera moved,Anomaly/068,1,0
+pcb1,motion blur,Anomaly/068,1,1
+pcb1,sensor noise,Anomaly/068,1,0
+pcb1,warm light,Anomaly/068,1,0
+pcb1,clean,Anomaly/071,1,0
+pcb1,darker,Anomaly/071,1,0
+pcb1,brighter,Anomaly/071,1,0
+pcb1,defocus,Anomaly/071,1,1
+pcb1,camera moved,Anomaly/071,1,0
+pcb1,motion blur,Anomaly/071,1,1
+pcb1,sensor noise,Anomaly/071,1,0
+pcb1,warm light,Anomaly/071,1,0
+pcb1,clean,Anomaly/075,1,0
+pcb1,darker,Anomaly/075,1,0
+pcb1,brighter,Anomaly/075,1,0
+pcb1,defocus,Anomaly/075,1,1
+pcb1,camera moved,Anomaly/075,1,0
+pcb1,motion blur,Anomaly/075,1,1
+pcb1,sensor noise,Anomaly/075,1,0
+pcb1,warm light,Anomaly/075,1,0
+pcb1,clean,Anomaly/078,1,0
+pcb1,darker,Anomaly/078,1,0
+pcb1,brighter,Anomaly/078,1,0
+pcb1,defocus,Anomaly/078,1,1
+pcb1,camera moved,Anomaly/078,1,0
+pcb1,motion blur,Anomaly/078,1,1
+pcb1,sensor noise,Anomaly/078,1,0
+pcb1,warm light,Anomaly/078,1,0
+pcb1,clean,Anomaly/081,1,0
+pcb1,darker,Anomaly/081,1,0
+pcb1,brighter,Anomaly/081,1,0
+pcb1,defocus,Anomaly/081,1,1
+pcb1,camera moved,Anomaly/081,1,0
+pcb1,motion blur,Anomaly/081,1,1
+pcb1,sensor noise,Anomaly/081,1,0
+pcb1,warm light,Anomaly/081,1,0
+pcb1,clean,Anomaly/085,1,0
+pcb1,darker,Anomaly/085,1,0
+pcb1,brighter,Anomaly/085,1,0
+pcb1,defocus,Anomaly/085,1,1
+pcb1,camera moved,Anomaly/085,1,0
+pcb1,motion blur,Anomaly/085,1,1
+pcb1,sensor noise,Anomaly/085,1,0
+pcb1,warm light,Anomaly/085,1,0
+pcb1,clean,Anomaly/088,1,0
+pcb1,darker,Anomaly/088,1,0
+pcb1,brighter,Anomaly/088,1,0
+pcb1,defocus,Anomaly/088,1,1
+pcb1,camera moved,Anomaly/088,1,0
+pcb1,motion blur,Anomaly/088,1,1
+pcb1,sensor noise,Anomaly/088,1,0
+pcb1,warm light,Anomaly/088,1,0
+pcb1,clean,Anomaly/092,1,0
+pcb1,darker,Anomaly/092,1,0
+pcb1,brighter,Anomaly/092,1,0
+pcb1,defocus,Anomaly/092,1,1
+pcb1,camera moved,Anomaly/092,1,0
+pcb1,motion blur,Anomaly/092,1,1
+pcb1,sensor noise,Anomaly/092,1,0
+pcb1,warm light,Anomaly/092,1,0
+pcb1,clean,Anomaly/095,1,0
+pcb1,darker,Anomaly/095,1,0
+pcb1,brighter,Anomaly/095,1,0
+pcb1,defocus,Anomaly/095,1,1
+pcb1,camera moved,Anomaly/095,1,0
+pcb1,motion blur,Anomaly/095,1,1
+pcb1,sensor noise,Anomaly/095,1,0
+pcb1,warm light,Anomaly/095,1,0
+pcb1,clean,Anomaly/099,1,0
+pcb1,darker,Anomaly/099,1,0
+pcb1,brighter,Anomaly/099,1,0
+pcb1,defocus,Anomaly/099,1,1
+pcb1,camera moved,Anomaly/099,1,0
+pcb1,motion blur,Anomaly/099,1,1
+pcb1,sensor noise,Anomaly/099,1,0
+pcb1,warm light,Anomaly/099,1,0
+pcb2,clean,Normal/0107,0,0
+pcb2,darker,Normal/0107,0,0
+pcb2,brighter,Normal/0107,0,0
+pcb2,defocus,Normal/0107,0,1
+pcb2,camera moved,Normal/0107,0,0
+pcb2,motion blur,Normal/0107,0,1
+pcb2,sensor noise,Normal/0107,0,0
+pcb2,warm light,Normal/0107,0,0
+pcb2,clean,Normal/0303,0,0
+pcb2,darker,Normal/0303,0,0
+pcb2,brighter,Normal/0303,0,0
+pcb2,defocus,Normal/0303,0,1
+pcb2,camera moved,Normal/0303,0,0
+pcb2,motion blur,Normal/0303,0,1
+pcb2,sensor noise,Normal/0303,0,0
+pcb2,warm light,Normal/0303,0,0
+pcb2,clean,Normal/0214,0,0
+pcb2,darker,Normal/0214,0,0
+pcb2,brighter,Normal/0214,0,0
+pcb2,defocus,Normal/0214,0,1
+pcb2,camera moved,Normal/0214,0,0
+pcb2,motion blur,Normal/0214,0,1
+pcb2,sensor noise,Normal/0214,0,0
+pcb2,warm light,Normal/0214,0,0
+pcb2,clean,Normal/0659,0,0
+pcb2,darker,Normal/0659,0,0
+pcb2,brighter,Normal/0659,0,0
+pcb2,defocus,Normal/0659,0,1
+pcb2,camera moved,Normal/0659,0,0
+pcb2,motion blur,Normal/0659,0,1
+pcb2,sensor noise,Normal/0659,0,0
+pcb2,warm light,Normal/0659,0,0
+pcb2,clean,Normal/0725,0,0
+pcb2,darker,Normal/0725,0,0
+pcb2,brighter,Normal/0725,0,0
+pcb2,defocus,Normal/0725,0,1
+pcb2,camera moved,Normal/0725,0,0
+pcb2,motion blur,Normal/0725,0,1
+pcb2,sensor noise,Normal/0725,0,0
+pcb2,warm light,Normal/0725,0,0
+pcb2,clean,Normal/0654,0,0
+pcb2,darker,Normal/0654,0,0
+pcb2,brighter,Normal/0654,0,0
+pcb2,defocus,Normal/0654,0,1
+pcb2,camera moved,Normal/0654,0,0
+pcb2,motion blur,Normal/0654,0,1
+pcb2,sensor noise,Normal/0654,0,0
+pcb2,warm light,Normal/0654,0,0
+pcb2,clean,Normal/0525,0,0
+pcb2,darker,Normal/0525,0,0
+pcb2,brighter,Normal/0525,0,0
+pcb2,defocus,Normal/0525,0,1
+pcb2,camera moved,Normal/0525,0,0
+pcb2,motion blur,Normal/0525,0,1
+pcb2,sensor noise,Normal/0525,0,0
+pcb2,warm light,Normal/0525,0,0
+pcb2,clean,Normal/0685,0,0
+pcb2,darker,Normal/0685,0,0
+pcb2,brighter,Normal/0685,0,0
+pcb2,defocus,Normal/0685,0,1
+pcb2,camera moved,Normal/0685,0,0
+pcb2,motion blur,Normal/0685,0,1
+pcb2,sensor noise,Normal/0685,0,0
+pcb2,warm light,Normal/0685,0,0
+pcb2,clean,Normal/0417,0,0
+pcb2,darker,Normal/0417,0,0
+pcb2,brighter,Normal/0417,0,0
+pcb2,defocus,Normal/0417,0,1
+pcb2,camera moved,Normal/0417,0,0
+pcb2,motion blur,Normal/0417,0,1
+pcb2,sensor noise,Normal/0417,0,0
+pcb2,warm light,Normal/0417,0,0
+pcb2,clean,Normal/0968,0,0
+pcb2,darker,Normal/0968,0,0
+pcb2,brighter,Normal/0968,0,0
+pcb2,defocus,Normal/0968,0,1
+pcb2,camera moved,Normal/0968,0,0
+pcb2,motion blur,Normal/0968,0,1
+pcb2,sensor noise,Normal/0968,0,0
+pcb2,warm light,Normal/0968,0,0
+pcb2,clean,Normal/0215,0,0
+pcb2,darker,Normal/0215,0,0
+pcb2,brighter,Normal/0215,0,0
+pcb2,defocus,Normal/0215,0,1
+pcb2,camera moved,Normal/0215,0,0
+pcb2,motion blur,Normal/0215,0,1
+pcb2,sensor noise,Normal/0215,0,0
+pcb2,warm light,Normal/0215,0,0
+pcb2,clean,Normal/0694,0,0
+pcb2,darker,Normal/0694,0,0
+pcb2,brighter,Normal/0694,0,0
+pcb2,defocus,Normal/0694,0,1
+pcb2,camera moved,Normal/0694,0,0
+pcb2,motion blur,Normal/0694,0,1
+pcb2,sensor noise,Normal/0694,0,0
+pcb2,warm light,Normal/0694,0,0
+pcb2,clean,Normal/0026,0,0
+pcb2,darker,Normal/0026,0,0
+pcb2,brighter,Normal/0026,0,0
+pcb2,defocus,Normal/0026,0,1
+pcb2,camera moved,Normal/0026,0,0
+pcb2,motion blur,Normal/0026,0,1
+pcb2,sensor noise,Normal/0026,0,0
+pcb2,warm light,Normal/0026,0,0
+pcb2,clean,Normal/0402,0,0
+pcb2,darker,Normal/0402,0,0
+pcb2,brighter,Normal/0402,0,0
+pcb2,defocus,Normal/0402,0,1
+pcb2,camera moved,Normal/0402,0,0
+pcb2,motion blur,Normal/0402,0,1
+pcb2,sensor noise,Normal/0402,0,0
+pcb2,warm light,Normal/0402,0,0
+pcb2,clean,Normal/0016,0,0
+pcb2,darker,Normal/0016,0,0
+pcb2,brighter,Normal/0016,0,0
+pcb2,defocus,Normal/0016,0,1
+pcb2,camera moved,Normal/0016,0,0
+pcb2,motion blur,Normal/0016,0,1
+pcb2,sensor noise,Normal/0016,0,0
+pcb2,warm light,Normal/0016,0,0
+pcb2,clean,Normal/0674,0,0
+pcb2,darker,Normal/0674,0,0
+pcb2,brighter,Normal/0674,0,0
+pcb2,defocus,Normal/0674,0,1
+pcb2,camera moved,Normal/0674,0,0
+pcb2,motion blur,Normal/0674,0,1
+pcb2,sensor noise,Normal/0674,0,0
+pcb2,warm light,Normal/0674,0,0
+pcb2,clean,Normal/0804,0,0
+pcb2,darker,Normal/0804,0,0
+pcb2,brighter,Normal/0804,0,0
+pcb2,defocus,Normal/0804,0,1
+pcb2,camera moved,Normal/0804,0,0
+pcb2,motion blur,Normal/0804,0,1
+pcb2,sensor noise,Normal/0804,0,0
+pcb2,warm light,Normal/0804,0,0
+pcb2,clean,Normal/0800,0,0
+pcb2,darker,Normal/0800,0,0
+pcb2,brighter,Normal/0800,0,0
+pcb2,defocus,Normal/0800,0,1
+pcb2,camera moved,Normal/0800,0,0
+pcb2,motion blur,Normal/0800,0,1
+pcb2,sensor noise,Normal/0800,0,0
+pcb2,warm light,Normal/0800,0,0
+pcb2,clean,Normal/0013,0,0
+pcb2,darker,Normal/0013,0,0
+pcb2,brighter,Normal/0013,0,0
+pcb2,defocus,Normal/0013,0,1
+pcb2,camera moved,Normal/0013,0,0
+pcb2,motion blur,Normal/0013,0,1
+pcb2,sensor noise,Normal/0013,0,0
+pcb2,warm light,Normal/0013,0,0
+pcb2,clean,Normal/0457,0,0
+pcb2,darker,Normal/0457,0,0
+pcb2,brighter,Normal/0457,0,0
+pcb2,defocus,Normal/0457,0,1
+pcb2,camera moved,Normal/0457,0,0
+pcb2,motion blur,Normal/0457,0,1
+pcb2,sensor noise,Normal/0457,0,0
+pcb2,warm light,Normal/0457,0,0
+pcb2,clean,Normal/0811,0,0
+pcb2,darker,Normal/0811,0,0
+pcb2,brighter,Normal/0811,0,0
+pcb2,defocus,Normal/0811,0,1
+pcb2,camera moved,Normal/0811,0,0
+pcb2,motion blur,Normal/0811,0,1
+pcb2,sensor noise,Normal/0811,0,0
+pcb2,warm light,Normal/0811,0,0
+pcb2,clean,Normal/0261,0,0
+pcb2,darker,Normal/0261,0,0
+pcb2,brighter,Normal/0261,0,0
+pcb2,defocus,Normal/0261,0,1
+pcb2,camera moved,Normal/0261,0,0
+pcb2,motion blur,Normal/0261,0,1
+pcb2,sensor noise,Normal/0261,0,0
+pcb2,warm light,Normal/0261,0,0
+pcb2,clean,Normal/0779,0,0
+pcb2,darker,Normal/0779,0,0
+pcb2,brighter,Normal/0779,0,0
+pcb2,defocus,Normal/0779,0,1
+pcb2,camera moved,Normal/0779,0,0
+pcb2,motion blur,Normal/0779,0,1
+pcb2,sensor noise,Normal/0779,0,0
+pcb2,warm light,Normal/0779,0,0
+pcb2,clean,Normal/0024,0,0
+pcb2,darker,Normal/0024,0,0
+pcb2,brighter,Normal/0024,0,0
+pcb2,defocus,Normal/0024,0,1
+pcb2,camera moved,Normal/0024,0,0
+pcb2,motion blur,Normal/0024,0,1
+pcb2,sensor noise,Normal/0024,0,0
+pcb2,warm light,Normal/0024,0,0
+pcb2,clean,Normal/0796,0,0
+pcb2,darker,Normal/0796,0,0
+pcb2,brighter,Normal/0796,0,0
+pcb2,defocus,Normal/0796,0,1
+pcb2,camera moved,Normal/0796,0,0
+pcb2,motion blur,Normal/0796,0,1
+pcb2,sensor noise,Normal/0796,0,0
+pcb2,warm light,Normal/0796,0,0
+pcb2,clean,Normal/0479,0,0
+pcb2,darker,Normal/0479,0,0
+pcb2,brighter,Normal/0479,0,0
+pcb2,defocus,Normal/0479,0,1
+pcb2,camera moved,Normal/0479,0,0
+pcb2,motion blur,Normal/0479,0,1
+pcb2,sensor noise,Normal/0479,0,0
+pcb2,warm light,Normal/0479,0,0
+pcb2,clean,Normal/0569,0,0
+pcb2,darker,Normal/0569,0,0
+pcb2,brighter,Normal/0569,0,0
+pcb2,defocus,Normal/0569,0,1
+pcb2,camera moved,Normal/0569,0,0
+pcb2,motion blur,Normal/0569,0,1
+pcb2,sensor noise,Normal/0569,0,0
+pcb2,warm light,Normal/0569,0,0
+pcb2,clean,Normal/0187,0,0
+pcb2,darker,Normal/0187,0,0
+pcb2,brighter,Normal/0187,0,0
+pcb2,defocus,Normal/0187,0,1
+pcb2,camera moved,Normal/0187,0,0
+pcb2,motion blur,Normal/0187,0,1
+pcb2,sensor noise,Normal/0187,0,0
+pcb2,warm light,Normal/0187,0,0
+pcb2,clean,Normal/0545,0,0
+pcb2,darker,Normal/0545,0,0
+pcb2,brighter,Normal/0545,0,0
+pcb2,defocus,Normal/0545,0,1
+pcb2,camera moved,Normal/0545,0,0
+pcb2,motion blur,Normal/0545,0,1
+pcb2,sensor noise,Normal/0545,0,0
+pcb2,warm light,Normal/0545,0,0
+pcb2,clean,Normal/0168,0,0
+pcb2,darker,Normal/0168,0,0
+pcb2,brighter,Normal/0168,0,0
+pcb2,defocus,Normal/0168,0,1
+pcb2,camera moved,Normal/0168,0,0
+pcb2,motion blur,Normal/0168,0,1
+pcb2,sensor noise,Normal/0168,0,0
+pcb2,warm light,Normal/0168,0,0
+pcb2,clean,Anomaly/000,1,0
+pcb2,darker,Anomaly/000,1,0
+pcb2,brighter,Anomaly/000,1,0
+pcb2,defocus,Anomaly/000,1,1
+pcb2,camera moved,Anomaly/000,1,0
+pcb2,motion blur,Anomaly/000,1,1
+pcb2,sensor noise,Anomaly/000,1,0
+pcb2,warm light,Anomaly/000,1,0
+pcb2,clean,Anomaly/003,1,0
+pcb2,darker,Anomaly/003,1,0
+pcb2,brighter,Anomaly/003,1,0
+pcb2,defocus,Anomaly/003,1,1
+pcb2,camera moved,Anomaly/003,1,0
+pcb2,motion blur,Anomaly/003,1,1
+pcb2,sensor noise,Anomaly/003,1,0
+pcb2,warm light,Anomaly/003,1,0
+pcb2,clean,Anomaly/006,1,0
+pcb2,darker,Anomaly/006,1,0
+pcb2,brighter,Anomaly/006,1,0
+pcb2,defocus,Anomaly/006,1,1
+pcb2,camera moved,Anomaly/006,1,0
+pcb2,motion blur,Anomaly/006,1,1
+pcb2,sensor noise,Anomaly/006,1,0
+pcb2,warm light,Anomaly/006,1,0
+pcb2,clean,Anomaly/010,1,0
+pcb2,darker,Anomaly/010,1,0
+pcb2,brighter,Anomaly/010,1,0
+pcb2,defocus,Anomaly/010,1,1
+pcb2,camera moved,Anomaly/010,1,0
+pcb2,motion blur,Anomaly/010,1,1
+pcb2,sensor noise,Anomaly/010,1,0
+pcb2,warm light,Anomaly/010,1,0
+pcb2,clean,Anomaly/013,1,0
+pcb2,darker,Anomaly/013,1,0
+pcb2,brighter,Anomaly/013,1,0
+pcb2,defocus,Anomaly/013,1,1
+pcb2,camera moved,Anomaly/013,1,0
+pcb2,motion blur,Anomaly/013,1,1
+pcb2,sensor noise,Anomaly/013,1,0
+pcb2,warm light,Anomaly/013,1,0
+pcb2,clean,Anomaly/017,1,0
+pcb2,darker,Anomaly/017,1,0
+pcb2,brighter,Anomaly/017,1,0
+pcb2,defocus,Anomaly/017,1,1
+pcb2,camera moved,Anomaly/017,1,0
+pcb2,motion blur,Anomaly/017,1,1
+pcb2,sensor noise,Anomaly/017,1,0
+pcb2,warm light,Anomaly/017,1,0
+pcb2,clean,Anomaly/020,1,0
+pcb2,darker,Anomaly/020,1,0
+pcb2,brighter,Anomaly/020,1,0
+pcb2,defocus,Anomaly/020,1,1
+pcb2,camera moved,Anomaly/020,1,0
+pcb2,motion blur,Anomaly/020,1,1
+pcb2,sensor noise,Anomaly/020,1,0
+pcb2,warm light,Anomaly/020,1,0
+pcb2,clean,Anomaly/023,1,0
+pcb2,darker,Anomaly/023,1,0
+pcb2,brighter,Anomaly/023,1,0
+pcb2,defocus,Anomaly/023,1,1
+pcb2,camera moved,Anomaly/023,1,0
+pcb2,motion blur,Anomaly/023,1,1
+pcb2,sensor noise,Anomaly/023,1,0
+pcb2,warm light,Anomaly/023,1,0
+pcb2,clean,Anomaly/027,1,0
+pcb2,darker,Anomaly/027,1,0
+pcb2,brighter,Anomaly/027,1,0
+pcb2,defocus,Anomaly/027,1,1
+pcb2,camera moved,Anomaly/027,1,0
+pcb2,motion blur,Anomaly/027,1,1
+pcb2,sensor noise,Anomaly/027,1,0
+pcb2,warm light,Anomaly/027,1,0
+pcb2,clean,Anomaly/030,1,0
+pcb2,darker,Anomaly/030,1,0
+pcb2,brighter,Anomaly/030,1,0
+pcb2,defocus,Anomaly/030,1,1
+pcb2,camera moved,Anomaly/030,1,0
+pcb2,motion blur,Anomaly/030,1,1
+pcb2,sensor noise,Anomaly/030,1,0
+pcb2,warm light,Anomaly/030,1,0
+pcb2,clean,Anomaly/034,1,0
+pcb2,darker,Anomaly/034,1,0
+pcb2,brighter,Anomaly/034,1,0
+pcb2,defocus,Anomaly/034,1,1
+pcb2,camera moved,Anomaly/034,1,0
+pcb2,motion blur,Anomaly/034,1,1
+pcb2,sensor noise,Anomaly/034,1,0
+pcb2,warm light,Anomaly/034,1,0
+pcb2,clean,Anomaly/037,1,0
+pcb2,darker,Anomaly/037,1,0
+pcb2,brighter,Anomaly/037,1,0
+pcb2,defocus,Anomaly/037,1,1
+pcb2,camera moved,Anomaly/037,1,0
+pcb2,motion blur,Anomaly/037,1,1
+pcb2,sensor noise,Anomaly/037,1,0
+pcb2,warm light,Anomaly/037,1,0
+pcb2,clean,Anomaly/040,1,0
+pcb2,darker,Anomaly/040,1,0
+pcb2,brighter,Anomaly/040,1,0
+pcb2,defocus,Anomaly/040,1,1
+pcb2,camera moved,Anomaly/040,1,0
+pcb2,motion blur,Anomaly/040,1,1
+pcb2,sensor noise,Anomaly/040,1,0
+pcb2,warm light,Anomaly/040,1,0
+pcb2,clean,Anomaly/044,1,0
+pcb2,darker,Anomaly/044,1,0
+pcb2,brighter,Anomaly/044,1,0
+pcb2,defocus,Anomaly/044,1,1
+pcb2,camera moved,Anomaly/044,1,0
+pcb2,motion blur,Anomaly/044,1,1
+pcb2,sensor noise,Anomaly/044,1,0
+pcb2,warm light,Anomaly/044,1,0
+pcb2,clean,Anomaly/047,1,0
+pcb2,darker,Anomaly/047,1,0
+pcb2,brighter,Anomaly/047,1,0
+pcb2,defocus,Anomaly/047,1,1
+pcb2,camera moved,Anomaly/047,1,0
+pcb2,motion blur,Anomaly/047,1,1
+pcb2,sensor noise,Anomaly/047,1,0
+pcb2,warm light,Anomaly/047,1,0
+pcb2,clean,Anomaly/051,1,0
+pcb2,darker,Anomaly/051,1,0
+pcb2,brighter,Anomaly/051,1,0
+pcb2,defocus,Anomaly/051,1,1
+pcb2,camera moved,Anomaly/051,1,0
+pcb2,motion blur,Anomaly/051,1,1
+pcb2,sensor noise,Anomaly/051,1,0
+pcb2,warm light,Anomaly/051,1,0
+pcb2,clean,Anomaly/054,1,0
+pcb2,darker,Anomaly/054,1,0
+pcb2,brighter,Anomaly/054,1,0
+pcb2,defocus,Anomaly/054,1,1
+pcb2,camera moved,Anomaly/054,1,0
+pcb2,motion blur,Anomaly/054,1,1
+pcb2,sensor noise,Anomaly/054,1,0
+pcb2,warm light,Anomaly/054,1,0
+pcb2,clean,Anomaly/058,1,0
+pcb2,darker,Anomaly/058,1,0
+pcb2,brighter,Anomaly/058,1,0
+pcb2,defocus,Anomaly/058,1,1
+pcb2,camera moved,Anomaly/058,1,0
+pcb2,motion blur,Anomaly/058,1,1
+pcb2,sensor noise,Anomaly/058,1,0
+pcb2,warm light,Anomaly/058,1,0
+pcb2,clean,Anomaly/061,1,0
+pcb2,darker,Anomaly/061,1,0
+pcb2,brighter,Anomaly/061,1,0
+pcb2,defocus,Anomaly/061,1,1
+pcb2,camera moved,Anomaly/061,1,0
+pcb2,motion blur,Anomaly/061,1,1
+pcb2,sensor noise,Anomaly/061,1,0
+pcb2,warm light,Anomaly/061,1,0
+pcb2,clean,Anomaly/064,1,0
+pcb2,darker,Anomaly/064,1,0
+pcb2,brighter,Anomaly/064,1,0
+pcb2,defocus,Anomaly/064,1,1
+pcb2,camera moved,Anomaly/064,1,0
+pcb2,motion blur,Anomaly/064,1,1
+pcb2,sensor noise,Anomaly/064,1,0
+pcb2,warm light,Anomaly/064,1,0
+pcb2,clean,Anomaly/068,1,0
+pcb2,darker,Anomaly/068,1,0
+pcb2,brighter,Anomaly/068,1,0
+pcb2,defocus,Anomaly/068,1,1
+pcb2,camera moved,Anomaly/068,1,0
+pcb2,motion blur,Anomaly/068,1,1
+pcb2,sensor noise,Anomaly/068,1,0
+pcb2,warm light,Anomaly/068,1,0
+pcb2,clean,Anomaly/071,1,0
+pcb2,darker,Anomaly/071,1,0
+pcb2,brighter,Anomaly/071,1,0
+pcb2,defocus,Anomaly/071,1,1
+pcb2,camera moved,Anomaly/071,1,0
+pcb2,motion blur,Anomaly/071,1,1
+pcb2,sensor noise,Anomaly/071,1,0
+pcb2,warm light,Anomaly/071,1,0
+pcb2,clean,Anomaly/075,1,0
+pcb2,darker,Anomaly/075,1,0
+pcb2,brighter,Anomaly/075,1,0
+pcb2,defocus,Anomaly/075,1,1
+pcb2,camera moved,Anomaly/075,1,0
+pcb2,motion blur,Anomaly/075,1,1
+pcb2,sensor noise,Anomaly/075,1,0
+pcb2,warm light,Anomaly/075,1,0
+pcb2,clean,Anomaly/078,1,0
+pcb2,darker,Anomaly/078,1,0
+pcb2,brighter,Anomaly/078,1,0
+pcb2,defocus,Anomaly/078,1,1
+pcb2,camera moved,Anomaly/078,1,0
+pcb2,motion blur,Anomaly/078,1,1
+pcb2,sensor noise,Anomaly/078,1,0
+pcb2,warm light,Anomaly/078,1,0
+pcb2,clean,Anomaly/081,1,0
+pcb2,darker,Anomaly/081,1,0
+pcb2,brighter,Anomaly/081,1,0
+pcb2,defocus,Anomaly/081,1,1
+pcb2,camera moved,Anomaly/081,1,0
+pcb2,motion blur,Anomaly/081,1,1
+pcb2,sensor noise,Anomaly/081,1,0
+pcb2,warm light,Anomaly/081,1,0
+pcb2,clean,Anomaly/085,1,0
+pcb2,darker,Anomaly/085,1,0
+pcb2,brighter,Anomaly/085,1,0
+pcb2,defocus,Anomaly/085,1,1
+pcb2,camera moved,Anomaly/085,1,0
+pcb2,motion blur,Anomaly/085,1,1
+pcb2,sensor noise,Anomaly/085,1,0
+pcb2,warm light,Anomaly/085,1,0
+pcb2,clean,Anomaly/088,1,0
+pcb2,darker,Anomaly/088,1,0
+pcb2,brighter,Anomaly/088,1,0
+pcb2,defocus,Anomaly/088,1,1
+pcb2,camera moved,Anomaly/088,1,0
+pcb2,motion blur,Anomaly/088,1,1
+pcb2,sensor noise,Anomaly/088,1,0
+pcb2,warm light,Anomaly/088,1,0
+pcb2,clean,Anomaly/092,1,0
+pcb2,darker,Anomaly/092,1,0
+pcb2,brighter,Anomaly/092,1,0
+pcb2,defocus,Anomaly/092,1,1
+pcb2,camera moved,Anomaly/092,1,0
+pcb2,motion blur,Anomaly/092,1,1
+pcb2,sensor noise,Anomaly/092,1,0
+pcb2,warm light,Anomaly/092,1,0
+pcb2,clean,Anomaly/095,1,0
+pcb2,darker,Anomaly/095,1,0
+pcb2,brighter,Anomaly/095,1,0
+pcb2,defocus,Anomaly/095,1,1
+pcb2,camera moved,Anomaly/095,1,0
+pcb2,motion blur,Anomaly/095,1,1
+pcb2,sensor noise,Anomaly/095,1,0
+pcb2,warm light,Anomaly/095,1,0
+pcb2,clean,Anomaly/099,1,0
+pcb2,darker,Anomaly/099,1,0
+pcb2,brighter,Anomaly/099,1,0
+pcb2,defocus,Anomaly/099,1,1
+pcb2,camera moved,Anomaly/099,1,0
+pcb2,motion blur,Anomaly/099,1,1
+pcb2,sensor noise,Anomaly/099,1,0
+pcb2,warm light,Anomaly/099,1,0
+pcb3,clean,Normal/0107,0,0
+pcb3,darker,Normal/0107,0,0
+pcb3,brighter,Normal/0107,0,0
+pcb3,defocus,Normal/0107,0,1
+pcb3,camera moved,Normal/0107,0,0
+pcb3,motion blur,Normal/0107,0,1
+pcb3,sensor noise,Normal/0107,0,0
+pcb3,warm light,Normal/0107,0,0
+pcb3,clean,Normal/0303,0,0
+pcb3,darker,Normal/0303,0,0
+pcb3,brighter,Normal/0303,0,0
+pcb3,defocus,Normal/0303,0,1
+pcb3,camera moved,Normal/0303,0,0
+pcb3,motion blur,Normal/0303,0,0
+pcb3,sensor noise,Normal/0303,0,0
+pcb3,warm light,Normal/0303,0,0
+pcb3,clean,Normal/0214,0,0
+pcb3,darker,Normal/0214,0,0
+pcb3,brighter,Normal/0214,0,0
+pcb3,defocus,Normal/0214,0,1
+pcb3,camera moved,Normal/0214,0,0
+pcb3,motion blur,Normal/0214,0,1
+pcb3,sensor noise,Normal/0214,0,0
+pcb3,warm light,Normal/0214,0,0
+pcb3,clean,Normal/0659,0,0
+pcb3,darker,Normal/0659,0,0
+pcb3,brighter,Normal/0659,0,0
+pcb3,defocus,Normal/0659,0,1
+pcb3,camera moved,Normal/0659,0,0
+pcb3,motion blur,Normal/0659,0,0
+pcb3,sensor noise,Normal/0659,0,0
+pcb3,warm light,Normal/0659,0,0
+pcb3,clean,Normal/0725,0,0
+pcb3,darker,Normal/0725,0,0
+pcb3,brighter,Normal/0725,0,0
+pcb3,defocus,Normal/0725,0,1
+pcb3,camera moved,Normal/0725,0,0
+pcb3,motion blur,Normal/0725,0,0
+pcb3,sensor noise,Normal/0725,0,0
+pcb3,warm light,Normal/0725,0,0
+pcb3,clean,Normal/0654,0,0
+pcb3,darker,Normal/0654,0,0
+pcb3,brighter,Normal/0654,0,0
+pcb3,defocus,Normal/0654,0,1
+pcb3,camera moved,Normal/0654,0,0
+pcb3,motion blur,Normal/0654,0,0
+pcb3,sensor noise,Normal/0654,0,0
+pcb3,warm light,Normal/0654,0,0
+pcb3,clean,Normal/0525,0,0
+pcb3,darker,Normal/0525,0,0
+pcb3,brighter,Normal/0525,0,0
+pcb3,defocus,Normal/0525,0,1
+pcb3,camera moved,Normal/0525,0,0
+pcb3,motion blur,Normal/0525,0,0
+pcb3,sensor noise,Normal/0525,0,0
+pcb3,warm light,Normal/0525,0,0
+pcb3,clean,Normal/0320,0,0
+pcb3,darker,Normal/0320,0,0
+pcb3,brighter,Normal/0320,0,0
+pcb3,defocus,Normal/0320,0,1
+pcb3,camera moved,Normal/0320,0,0
+pcb3,motion blur,Normal/0320,0,1
+pcb3,sensor noise,Normal/0320,0,0
+pcb3,warm light,Normal/0320,0,0
+pcb3,clean,Normal/0417,0,0
+pcb3,darker,Normal/0417,0,0
+pcb3,brighter,Normal/0417,0,0
+pcb3,defocus,Normal/0417,0,1
+pcb3,camera moved,Normal/0417,0,0
+pcb3,motion blur,Normal/0417,0,0
+pcb3,sensor noise,Normal/0417,0,0
+pcb3,warm light,Normal/0417,0,0
+pcb3,clean,Normal/0730,0,0
+pcb3,darker,Normal/0730,0,0
+pcb3,brighter,Normal/0730,0,0
+pcb3,defocus,Normal/0730,0,1
+pcb3,camera moved,Normal/0730,0,0
+pcb3,motion blur,Normal/0730,0,0
+pcb3,sensor noise,Normal/0730,0,0
+pcb3,warm light,Normal/0730,0,0
+pcb3,clean,Normal/0215,0,0
+pcb3,darker,Normal/0215,0,0
+pcb3,brighter,Normal/0215,0,0
+pcb3,defocus,Normal/0215,0,1
+pcb3,camera moved,Normal/0215,0,0
+pcb3,motion blur,Normal/0215,0,1
+pcb3,sensor noise,Normal/0215,0,0
+pcb3,warm light,Normal/0215,0,0
+pcb3,clean,Normal/0694,0,0
+pcb3,darker,Normal/0694,0,0
+pcb3,brighter,Normal/0694,0,0
+pcb3,defocus,Normal/0694,0,1
+pcb3,camera moved,Normal/0694,0,0
+pcb3,motion blur,Normal/0694,0,0
+pcb3,sensor noise,Normal/0694,0,0
+pcb3,warm light,Normal/0694,0,0
+pcb3,clean,Normal/0844,0,0
+pcb3,darker,Normal/0844,0,0
+pcb3,brighter,Normal/0844,0,0
+pcb3,defocus,Normal/0844,0,1
+pcb3,camera moved,Normal/0844,0,0
+pcb3,motion blur,Normal/0844,0,0
+pcb3,sensor noise,Normal/0844,0,0
+pcb3,warm light,Normal/0844,0,0
+pcb3,clean,Normal/0402,0,0
+pcb3,darker,Normal/0402,0,0
+pcb3,brighter,Normal/0402,0,0
+pcb3,defocus,Normal/0402,0,1
+pcb3,camera moved,Normal/0402,0,0
+pcb3,motion blur,Normal/0402,0,1
+pcb3,sensor noise,Normal/0402,0,0
+pcb3,warm light,Normal/0402,0,0
+pcb3,clean,Normal/0046,0,0
+pcb3,darker,Normal/0046,0,0
+pcb3,brighter,Normal/0046,0,0
+pcb3,defocus,Normal/0046,0,1
+pcb3,camera moved,Normal/0046,0,0
+pcb3,motion blur,Normal/0046,0,0
+pcb3,sensor noise,Normal/0046,0,0
+pcb3,warm light,Normal/0046,0,0
+pcb3,clean,Normal/0674,0,0
+pcb3,darker,Normal/0674,0,0
+pcb3,brighter,Normal/0674,0,0
+pcb3,defocus,Normal/0674,0,1
+pcb3,camera moved,Normal/0674,0,0
+pcb3,motion blur,Normal/0674,0,0
+pcb3,sensor noise,Normal/0674,0,0
+pcb3,warm light,Normal/0674,0,0
+pcb3,clean,Normal/0333,0,0
+pcb3,darker,Normal/0333,0,0
+pcb3,brighter,Normal/0333,0,0
+pcb3,defocus,Normal/0333,0,1
+pcb3,camera moved,Normal/0333,0,0
+pcb3,motion blur,Normal/0333,0,0
+pcb3,sensor noise,Normal/0333,0,0
+pcb3,warm light,Normal/0333,0,0
+pcb3,clean,Normal/0800,0,0
+pcb3,darker,Normal/0800,0,0
+pcb3,brighter,Normal/0800,0,0
+pcb3,defocus,Normal/0800,0,1
+pcb3,camera moved,Normal/0800,0,0
+pcb3,motion blur,Normal/0800,0,0
+pcb3,sensor noise,Normal/0800,0,0
+pcb3,warm light,Normal/0800,0,0
+pcb3,clean,Normal/0297,0,0
+pcb3,darker,Normal/0297,0,0
+pcb3,brighter,Normal/0297,0,0
+pcb3,defocus,Normal/0297,0,1
+pcb3,camera moved,Normal/0297,0,0
+pcb3,motion blur,Normal/0297,0,1
+pcb3,sensor noise,Normal/0297,0,0
+pcb3,warm light,Normal/0297,0,0
+pcb3,clean,Normal/0520,0,0
+pcb3,darker,Normal/0520,0,0
+pcb3,brighter,Normal/0520,0,0
+pcb3,defocus,Normal/0520,0,1
+pcb3,camera moved,Normal/0520,0,0
+pcb3,motion blur,Normal/0520,0,0
+pcb3,sensor noise,Normal/0520,0,0
+pcb3,warm light,Normal/0520,0,0
+pcb3,clean,Normal/0811,0,0
+pcb3,darker,Normal/0811,0,0
+pcb3,brighter,Normal/0811,0,0
+pcb3,defocus,Normal/0811,0,1
+pcb3,camera moved,Normal/0811,0,0
+pcb3,motion blur,Normal/0811,0,1
+pcb3,sensor noise,Normal/0811,0,0
+pcb3,warm light,Normal/0811,0,0
+pcb3,clean,Normal/0784,0,0
+pcb3,darker,Normal/0784,0,0
+pcb3,brighter,Normal/0784,0,0
+pcb3,defocus,Normal/0784,0,1
+pcb3,camera moved,Normal/0784,0,0
+pcb3,motion blur,Normal/0784,0,1
+pcb3,sensor noise,Normal/0784,0,0
+pcb3,warm light,Normal/0784,0,0
+pcb3,clean,Normal/0286,0,0
+pcb3,darker,Normal/0286,0,0
+pcb3,brighter,Normal/0286,0,0
+pcb3,defocus,Normal/0286,0,1
+pcb3,camera moved,Normal/0286,0,0
+pcb3,motion blur,Normal/0286,0,1
+pcb3,sensor noise,Normal/0286,0,0
+pcb3,warm light,Normal/0286,0,0
+pcb3,clean,Normal/0024,0,0
+pcb3,darker,Normal/0024,0,0
+pcb3,brighter,Normal/0024,0,0
+pcb3,defocus,Normal/0024,0,1
+pcb3,camera moved,Normal/0024,0,0
+pcb3,motion blur,Normal/0024,0,0
+pcb3,sensor noise,Normal/0024,0,0
+pcb3,warm light,Normal/0024,0,0
+pcb3,clean,Normal/0796,0,0
+pcb3,darker,Normal/0796,0,0
+pcb3,brighter,Normal/0796,0,0
+pcb3,defocus,Normal/0796,0,1
+pcb3,camera moved,Normal/0796,0,0
+pcb3,motion blur,Normal/0796,0,0
+pcb3,sensor noise,Normal/0796,0,0
+pcb3,warm light,Normal/0796,0,0
+pcb3,clean,Normal/0479,0,0
+pcb3,darker,Normal/0479,0,0
+pcb3,brighter,Normal/0479,0,0
+pcb3,defocus,Normal/0479,0,1
+pcb3,camera moved,Normal/0479,0,0
+pcb3,motion blur,Normal/0479,0,0
+pcb3,sensor noise,Normal/0479,0,0
+pcb3,warm light,Normal/0479,0,0
+pcb3,clean,Normal/0569,0,0
+pcb3,darker,Normal/0569,0,0
+pcb3,brighter,Normal/0569,0,0
+pcb3,defocus,Normal/0569,0,1
+pcb3,camera moved,Normal/0569,0,0
+pcb3,motion blur,Normal/0569,0,0
+pcb3,sensor noise,Normal/0569,0,0
+pcb3,warm light,Normal/0569,0,0
+pcb3,clean,Normal/0187,0,0
+pcb3,darker,Normal/0187,0,0
+pcb3,brighter,Normal/0187,0,0
+pcb3,defocus,Normal/0187,0,1
+pcb3,camera moved,Normal/0187,0,0
+pcb3,motion blur,Normal/0187,0,1
+pcb3,sensor noise,Normal/0187,0,0
+pcb3,warm light,Normal/0187,0,0
+pcb3,clean,Normal/0545,0,0
+pcb3,darker,Normal/0545,0,0
+pcb3,brighter,Normal/0545,0,0
+pcb3,defocus,Normal/0545,0,1
+pcb3,camera moved,Normal/0545,0,0
+pcb3,motion blur,Normal/0545,0,0
+pcb3,sensor noise,Normal/0545,0,0
+pcb3,warm light,Normal/0545,0,0
+pcb3,clean,Normal/0168,0,0
+pcb3,darker,Normal/0168,0,0
+pcb3,brighter,Normal/0168,0,0
+pcb3,defocus,Normal/0168,0,1
+pcb3,camera moved,Normal/0168,0,0
+pcb3,motion blur,Normal/0168,0,1
+pcb3,sensor noise,Normal/0168,0,0
+pcb3,warm light,Normal/0168,0,0
+pcb3,clean,Anomaly/000,1,0
+pcb3,darker,Anomaly/000,1,0
+pcb3,brighter,Anomaly/000,1,0
+pcb3,defocus,Anomaly/000,1,1
+pcb3,camera moved,Anomaly/000,1,0
+pcb3,motion blur,Anomaly/000,1,0
+pcb3,sensor noise,Anomaly/000,1,0
+pcb3,warm light,Anomaly/000,1,0
+pcb3,clean,Anomaly/003,1,0
+pcb3,darker,Anomaly/003,1,0
+pcb3,brighter,Anomaly/003,1,0
+pcb3,defocus,Anomaly/003,1,1
+pcb3,camera moved,Anomaly/003,1,0
+pcb3,motion blur,Anomaly/003,1,0
+pcb3,sensor noise,Anomaly/003,1,0
+pcb3,warm light,Anomaly/003,1,0
+pcb3,clean,Anomaly/006,1,0
+pcb3,darker,Anomaly/006,1,0
+pcb3,brighter,Anomaly/006,1,0
+pcb3,defocus,Anomaly/006,1,1
+pcb3,camera moved,Anomaly/006,1,0
+pcb3,motion blur,Anomaly/006,1,0
+pcb3,sensor noise,Anomaly/006,1,0
+pcb3,warm light,Anomaly/006,1,0
+pcb3,clean,Anomaly/010,1,0
+pcb3,darker,Anomaly/010,1,0
+pcb3,brighter,Anomaly/010,1,0
+pcb3,defocus,Anomaly/010,1,1
+pcb3,camera moved,Anomaly/010,1,0
+pcb3,motion blur,Anomaly/010,1,0
+pcb3,sensor noise,Anomaly/010,1,0
+pcb3,warm light,Anomaly/010,1,0
+pcb3,clean,Anomaly/013,1,0
+pcb3,darker,Anomaly/013,1,0
+pcb3,brighter,Anomaly/013,1,0
+pcb3,defocus,Anomaly/013,1,1
+pcb3,camera moved,Anomaly/013,1,0
+pcb3,motion blur,Anomaly/013,1,1
+pcb3,sensor noise,Anomaly/013,1,0
+pcb3,warm light,Anomaly/013,1,0
+pcb3,clean,Anomaly/017,1,0
+pcb3,darker,Anomaly/017,1,0
+pcb3,brighter,Anomaly/017,1,0
+pcb3,defocus,Anomaly/017,1,1
+pcb3,camera moved,Anomaly/017,1,0
+pcb3,motion blur,Anomaly/017,1,1
+pcb3,sensor noise,Anomaly/017,1,0
+pcb3,warm light,Anomaly/017,1,0
+pcb3,clean,Anomaly/020,1,0
+pcb3,darker,Anomaly/020,1,0
+pcb3,brighter,Anomaly/020,1,0
+pcb3,defocus,Anomaly/020,1,1
+pcb3,camera moved,Anomaly/020,1,0
+pcb3,motion blur,Anomaly/020,1,0
+pcb3,sensor noise,Anomaly/020,1,0
+pcb3,warm light,Anomaly/020,1,0
+pcb3,clean,Anomaly/023,1,0
+pcb3,darker,Anomaly/023,1,0
+pcb3,brighter,Anomaly/023,1,0
+pcb3,defocus,Anomaly/023,1,1
+pcb3,camera moved,Anomaly/023,1,0
+pcb3,motion blur,Anomaly/023,1,0
+pcb3,sensor noise,Anomaly/023,1,0
+pcb3,warm light,Anomaly/023,1,0
+pcb3,clean,Anomaly/027,1,0
+pcb3,darker,Anomaly/027,1,0
+pcb3,brighter,Anomaly/027,1,0
+pcb3,defocus,Anomaly/027,1,1
+pcb3,camera moved,Anomaly/027,1,0
+pcb3,motion blur,Anomaly/027,1,0
+pcb3,sensor noise,Anomaly/027,1,0
+pcb3,warm light,Anomaly/027,1,0
+pcb3,clean,Anomaly/030,1,0
+pcb3,darker,Anomaly/030,1,0
+pcb3,brighter,Anomaly/030,1,0
+pcb3,defocus,Anomaly/030,1,1
+pcb3,camera moved,Anomaly/030,1,0
+pcb3,motion blur,Anomaly/030,1,0
+pcb3,sensor noise,Anomaly/030,1,0
+pcb3,warm light,Anomaly/030,1,0
+pcb3,clean,Anomaly/034,1,0
+pcb3,darker,Anomaly/034,1,0
+pcb3,brighter,Anomaly/034,1,0
+pcb3,defocus,Anomaly/034,1,1
+pcb3,camera moved,Anomaly/034,1,0
+pcb3,motion blur,Anomaly/034,1,0
+pcb3,sensor noise,Anomaly/034,1,0
+pcb3,warm light,Anomaly/034,1,0
+pcb3,clean,Anomaly/037,1,0
+pcb3,darker,Anomaly/037,1,0
+pcb3,brighter,Anomaly/037,1,0
+pcb3,defocus,Anomaly/037,1,1
+pcb3,camera moved,Anomaly/037,1,0
+pcb3,motion blur,Anomaly/037,1,0
+pcb3,sensor noise,Anomaly/037,1,0
+pcb3,warm light,Anomaly/037,1,0
+pcb3,clean,Anomaly/040,1,0
+pcb3,darker,Anomaly/040,1,0
+pcb3,brighter,Anomaly/040,1,0
+pcb3,defocus,Anomaly/040,1,1
+pcb3,camera moved,Anomaly/040,1,0
+pcb3,motion blur,Anomaly/040,1,1
+pcb3,sensor noise,Anomaly/040,1,0
+pcb3,warm light,Anomaly/040,1,0
+pcb3,clean,Anomaly/044,1,0
+pcb3,darker,Anomaly/044,1,0
+pcb3,brighter,Anomaly/044,1,0
+pcb3,defocus,Anomaly/044,1,1
+pcb3,camera moved,Anomaly/044,1,0
+pcb3,motion blur,Anomaly/044,1,0
+pcb3,sensor noise,Anomaly/044,1,0
+pcb3,warm light,Anomaly/044,1,0
+pcb3,clean,Anomaly/047,1,0
+pcb3,darker,Anomaly/047,1,0
+pcb3,brighter,Anomaly/047,1,0
+pcb3,defocus,Anomaly/047,1,1
+pcb3,camera moved,Anomaly/047,1,0
+pcb3,motion blur,Anomaly/047,1,0
+pcb3,sensor noise,Anomaly/047,1,0
+pcb3,warm light,Anomaly/047,1,0
+pcb3,clean,Anomaly/051,1,0
+pcb3,darker,Anomaly/051,1,0
+pcb3,brighter,Anomaly/051,1,0
+pcb3,defocus,Anomaly/051,1,1
+pcb3,camera moved,Anomaly/051,1,0
+pcb3,motion blur,Anomaly/051,1,0
+pcb3,sensor noise,Anomaly/051,1,0
+pcb3,warm light,Anomaly/051,1,0
+pcb3,clean,Anomaly/054,1,0
+pcb3,darker,Anomaly/054,1,0
+pcb3,brighter,Anomaly/054,1,0
+pcb3,defocus,Anomaly/054,1,1
+pcb3,camera moved,Anomaly/054,1,0
+pcb3,motion blur,Anomaly/054,1,0
+pcb3,sensor noise,Anomaly/054,1,0
+pcb3,warm light,Anomaly/054,1,0
+pcb3,clean,Anomaly/058,1,0
+pcb3,darker,Anomaly/058,1,0
+pcb3,brighter,Anomaly/058,1,0
+pcb3,defocus,Anomaly/058,1,1
+pcb3,camera moved,Anomaly/058,1,0
+pcb3,motion blur,Anomaly/058,1,0
+pcb3,sensor noise,Anomaly/058,1,0
+pcb3,warm light,Anomaly/058,1,0
+pcb3,clean,Anomaly/061,1,0
+pcb3,darker,Anomaly/061,1,0
+pcb3,brighter,Anomaly/061,1,0
+pcb3,defocus,Anomaly/061,1,1
+pcb3,camera moved,Anomaly/061,1,0
+pcb3,motion blur,Anomaly/061,1,0
+pcb3,sensor noise,Anomaly/061,1,0
+pcb3,warm light,Anomaly/061,1,0
+pcb3,clean,Anomaly/064,1,0
+pcb3,darker,Anomaly/064,1,0
+pcb3,brighter,Anomaly/064,1,0
+pcb3,defocus,Anomaly/064,1,1
+pcb3,camera moved,Anomaly/064,1,0
+pcb3,motion blur,Anomaly/064,1,0
+pcb3,sensor noise,Anomaly/064,1,0
+pcb3,warm light,Anomaly/064,1,0
+pcb3,clean,Anomaly/068,1,0
+pcb3,darker,Anomaly/068,1,0
+pcb3,brighter,Anomaly/068,1,0
+pcb3,defocus,Anomaly/068,1,1
+pcb3,camera moved,Anomaly/068,1,0
+pcb3,motion blur,Anomaly/068,1,0
+pcb3,sensor noise,Anomaly/068,1,0
+pcb3,warm light,Anomaly/068,1,0
+pcb3,clean,Anomaly/071,1,0
+pcb3,darker,Anomaly/071,1,0
+pcb3,brighter,Anomaly/071,1,0
+pcb3,defocus,Anomaly/071,1,1
+pcb3,camera moved,Anomaly/071,1,0
+pcb3,motion blur,Anomaly/071,1,0
+pcb3,sensor noise,Anomaly/071,1,0
+pcb3,warm light,Anomaly/071,1,0
+pcb3,clean,Anomaly/075,1,0
+pcb3,darker,Anomaly/075,1,0
+pcb3,brighter,Anomaly/075,1,0
+pcb3,defocus,Anomaly/075,1,1
+pcb3,camera moved,Anomaly/075,1,0
+pcb3,motion blur,Anomaly/075,1,1
+pcb3,sensor noise,Anomaly/075,1,0
+pcb3,warm light,Anomaly/075,1,0
+pcb3,clean,Anomaly/078,1,0
+pcb3,darker,Anomaly/078,1,0
+pcb3,brighter,Anomaly/078,1,0
+pcb3,defocus,Anomaly/078,1,1
+pcb3,camera moved,Anomaly/078,1,0
+pcb3,motion blur,Anomaly/078,1,1
+pcb3,sensor noise,Anomaly/078,1,0
+pcb3,warm light,Anomaly/078,1,0
+pcb3,clean,Anomaly/081,1,0
+pcb3,darker,Anomaly/081,1,0
+pcb3,brighter,Anomaly/081,1,0
+pcb3,defocus,Anomaly/081,1,1
+pcb3,camera moved,Anomaly/081,1,0
+pcb3,motion blur,Anomaly/081,1,0
+pcb3,sensor noise,Anomaly/081,1,0
+pcb3,warm light,Anomaly/081,1,0
+pcb3,clean,Anomaly/085,1,0
+pcb3,darker,Anomaly/085,1,0
+pcb3,brighter,Anomaly/085,1,0
+pcb3,defocus,Anomaly/085,1,1
+pcb3,camera moved,Anomaly/085,1,0
+pcb3,motion blur,Anomaly/085,1,0
+pcb3,sensor noise,Anomaly/085,1,0
+pcb3,warm light,Anomaly/085,1,0
+pcb3,clean,Anomaly/088,1,0
+pcb3,darker,Anomaly/088,1,0
+pcb3,brighter,Anomaly/088,1,0
+pcb3,defocus,Anomaly/088,1,1
+pcb3,camera moved,Anomaly/088,1,0
+pcb3,motion blur,Anomaly/088,1,0
+pcb3,sensor noise,Anomaly/088,1,0
+pcb3,warm light,Anomaly/088,1,0
+pcb3,clean,Anomaly/092,1,0
+pcb3,darker,Anomaly/092,1,0
+pcb3,brighter,Anomaly/092,1,0
+pcb3,defocus,Anomaly/092,1,1
+pcb3,camera moved,Anomaly/092,1,0
+pcb3,motion blur,Anomaly/092,1,0
+pcb3,sensor noise,Anomaly/092,1,0
+pcb3,warm light,Anomaly/092,1,0
+pcb3,clean,Anomaly/095,1,0
+pcb3,darker,Anomaly/095,1,0
+pcb3,brighter,Anomaly/095,1,0
+pcb3,defocus,Anomaly/095,1,1
+pcb3,camera moved,Anomaly/095,1,0
+pcb3,motion blur,Anomaly/095,1,0
+pcb3,sensor noise,Anomaly/095,1,0
+pcb3,warm light,Anomaly/095,1,0
+pcb3,clean,Anomaly/099,1,0
+pcb3,darker,Anomaly/099,1,0
+pcb3,brighter,Anomaly/099,1,0
+pcb3,defocus,Anomaly/099,1,1
+pcb3,camera moved,Anomaly/099,1,0
+pcb3,motion blur,Anomaly/099,1,1
+pcb3,sensor noise,Anomaly/099,1,0
+pcb3,warm light,Anomaly/099,1,0
+pcb4,clean,Normal/0107,0,0
+pcb4,darker,Normal/0107,0,0
+pcb4,brighter,Normal/0107,0,0
+pcb4,defocus,Normal/0107,0,1
+pcb4,camera moved,Normal/0107,0,0
+pcb4,motion blur,Normal/0107,0,1
+pcb4,sensor noise,Normal/0107,0,0
+pcb4,warm light,Normal/0107,0,0
+pcb4,clean,Normal/0303,0,0
+pcb4,darker,Normal/0303,0,0
+pcb4,brighter,Normal/0303,0,0
+pcb4,defocus,Normal/0303,0,1
+pcb4,camera moved,Normal/0303,0,0
+pcb4,motion blur,Normal/0303,0,0
+pcb4,sensor noise,Normal/0303,0,0
+pcb4,warm light,Normal/0303,0,0
+pcb4,clean,Normal/0214,0,0
+pcb4,darker,Normal/0214,0,0
+pcb4,brighter,Normal/0214,0,0
+pcb4,defocus,Normal/0214,0,1
+pcb4,camera moved,Normal/0214,0,0
+pcb4,motion blur,Normal/0214,0,0
+pcb4,sensor noise,Normal/0214,0,0
+pcb4,warm light,Normal/0214,0,0
+pcb4,clean,Normal/0659,0,0
+pcb4,darker,Normal/0659,0,0
+pcb4,brighter,Normal/0659,0,0
+pcb4,defocus,Normal/0659,0,1
+pcb4,camera moved,Normal/0659,0,0
+pcb4,motion blur,Normal/0659,0,0
+pcb4,sensor noise,Normal/0659,0,0
+pcb4,warm light,Normal/0659,0,0
+pcb4,clean,Normal/0725,0,0
+pcb4,darker,Normal/0725,0,0
+pcb4,brighter,Normal/0725,0,0
+pcb4,defocus,Normal/0725,0,1
+pcb4,camera moved,Normal/0725,0,0
+pcb4,motion blur,Normal/0725,0,0
+pcb4,sensor noise,Normal/0725,0,0
+pcb4,warm light,Normal/0725,0,0
+pcb4,clean,Normal/0654,0,0
+pcb4,darker,Normal/0654,0,0
+pcb4,brighter,Normal/0654,0,0
+pcb4,defocus,Normal/0654,0,1
+pcb4,camera moved,Normal/0654,0,0
+pcb4,motion blur,Normal/0654,0,0
+pcb4,sensor noise,Normal/0654,0,0
+pcb4,warm light,Normal/0654,0,0
+pcb4,clean,Normal/0525,0,0
+pcb4,darker,Normal/0525,0,0
+pcb4,brighter,Normal/0525,0,0
+pcb4,defocus,Normal/0525,0,1
+pcb4,camera moved,Normal/0525,0,0
+pcb4,motion blur,Normal/0525,0,0
+pcb4,sensor noise,Normal/0525,0,0
+pcb4,warm light,Normal/0525,0,0
+pcb4,clean,Normal/0320,0,0
+pcb4,darker,Normal/0320,0,0
+pcb4,brighter,Normal/0320,0,0
+pcb4,defocus,Normal/0320,0,1
+pcb4,camera moved,Normal/0320,0,0
+pcb4,motion blur,Normal/0320,0,1
+pcb4,sensor noise,Normal/0320,0,0
+pcb4,warm light,Normal/0320,0,0
+pcb4,clean,Normal/0417,0,0
+pcb4,darker,Normal/0417,0,0
+pcb4,brighter,Normal/0417,0,0
+pcb4,defocus,Normal/0417,0,1
+pcb4,camera moved,Normal/0417,0,0
+pcb4,motion blur,Normal/0417,0,0
+pcb4,sensor noise,Normal/0417,0,0
+pcb4,warm light,Normal/0417,0,0
+pcb4,clean,Normal/0730,0,0
+pcb4,darker,Normal/0730,0,0
+pcb4,brighter,Normal/0730,0,0
+pcb4,defocus,Normal/0730,0,1
+pcb4,camera moved,Normal/0730,0,0
+pcb4,motion blur,Normal/0730,0,0
+pcb4,sensor noise,Normal/0730,0,0
+pcb4,warm light,Normal/0730,0,0
+pcb4,clean,Normal/0215,0,0
+pcb4,darker,Normal/0215,0,0
+pcb4,brighter,Normal/0215,0,0
+pcb4,defocus,Normal/0215,0,1
+pcb4,camera moved,Normal/0215,0,0
+pcb4,motion blur,Normal/0215,0,1
+pcb4,sensor noise,Normal/0215,0,0
+pcb4,warm light,Normal/0215,0,0
+pcb4,clean,Normal/0694,0,0
+pcb4,darker,Normal/0694,0,0
+pcb4,brighter,Normal/0694,0,0
+pcb4,defocus,Normal/0694,0,1
+pcb4,camera moved,Normal/0694,0,0
+pcb4,motion blur,Normal/0694,0,1
+pcb4,sensor noise,Normal/0694,0,0
+pcb4,warm light,Normal/0694,0,0
+pcb4,clean,Normal/0844,0,0
+pcb4,darker,Normal/0844,0,0
+pcb4,brighter,Normal/0844,0,0
+pcb4,defocus,Normal/0844,0,1
+pcb4,camera moved,Normal/0844,0,0
+pcb4,motion blur,Normal/0844,0,0
+pcb4,sensor noise,Normal/0844,0,0
+pcb4,warm light,Normal/0844,0,0
+pcb4,clean,Normal/0402,0,0
+pcb4,darker,Normal/0402,0,0
+pcb4,brighter,Normal/0402,0,0
+pcb4,defocus,Normal/0402,0,1
+pcb4,camera moved,Normal/0402,0,0
+pcb4,motion blur,Normal/0402,0,0
+pcb4,sensor noise,Normal/0402,0,0
+pcb4,warm light,Normal/0402,0,0
+pcb4,clean,Normal/0046,0,0
+pcb4,darker,Normal/0046,0,0
+pcb4,brighter,Normal/0046,0,0
+pcb4,defocus,Normal/0046,0,1
+pcb4,camera moved,Normal/0046,0,0
+pcb4,motion blur,Normal/0046,0,1
+pcb4,sensor noise,Normal/0046,0,0
+pcb4,warm light,Normal/0046,0,0
+pcb4,clean,Normal/0674,0,0
+pcb4,darker,Normal/0674,0,0
+pcb4,brighter,Normal/0674,0,0
+pcb4,defocus,Normal/0674,0,1
+pcb4,camera moved,Normal/0674,0,0
+pcb4,motion blur,Normal/0674,0,0
+pcb4,sensor noise,Normal/0674,0,0
+pcb4,warm light,Normal/0674,0,0
+pcb4,clean,Normal/0333,0,0
+pcb4,darker,Normal/0333,0,0
+pcb4,brighter,Normal/0333,0,0
+pcb4,defocus,Normal/0333,0,1
+pcb4,camera moved,Normal/0333,0,0
+pcb4,motion blur,Normal/0333,0,0
+pcb4,sensor noise,Normal/0333,0,0
+pcb4,warm light,Normal/0333,0,0
+pcb4,clean,Normal/0800,0,0
+pcb4,darker,Normal/0800,0,0
+pcb4,brighter,Normal/0800,0,0
+pcb4,defocus,Normal/0800,0,1
+pcb4,camera moved,Normal/0800,0,0
+pcb4,motion blur,Normal/0800,0,0
+pcb4,sensor noise,Normal/0800,0,0
+pcb4,warm light,Normal/0800,0,0
+pcb4,clean,Normal/0297,0,0
+pcb4,darker,Normal/0297,0,0
+pcb4,brighter,Normal/0297,0,0
+pcb4,defocus,Normal/0297,0,1
+pcb4,camera moved,Normal/0297,0,0
+pcb4,motion blur,Normal/0297,0,1
+pcb4,sensor noise,Normal/0297,0,0
+pcb4,warm light,Normal/0297,0,0
+pcb4,clean,Normal/0520,0,0
+pcb4,darker,Normal/0520,0,0
+pcb4,brighter,Normal/0520,0,0
+pcb4,defocus,Normal/0520,0,1
+pcb4,camera moved,Normal/0520,0,0
+pcb4,motion blur,Normal/0520,0,0
+pcb4,sensor noise,Normal/0520,0,0
+pcb4,warm light,Normal/0520,0,0
+pcb4,clean,Normal/0811,0,0
+pcb4,darker,Normal/0811,0,0
+pcb4,brighter,Normal/0811,0,0
+pcb4,defocus,Normal/0811,0,1
+pcb4,camera moved,Normal/0811,0,0
+pcb4,motion blur,Normal/0811,0,0
+pcb4,sensor noise,Normal/0811,0,0
+pcb4,warm light,Normal/0811,0,0
+pcb4,clean,Normal/0784,0,0
+pcb4,darker,Normal/0784,0,0
+pcb4,brighter,Normal/0784,0,0
+pcb4,defocus,Normal/0784,0,1
+pcb4,camera moved,Normal/0784,0,0
+pcb4,motion blur,Normal/0784,0,0
+pcb4,sensor noise,Normal/0784,0,0
+pcb4,warm light,Normal/0784,0,0
+pcb4,clean,Normal/0286,0,0
+pcb4,darker,Normal/0286,0,0
+pcb4,brighter,Normal/0286,0,0
+pcb4,defocus,Normal/0286,0,1
+pcb4,camera moved,Normal/0286,0,0
+pcb4,motion blur,Normal/0286,0,0
+pcb4,sensor noise,Normal/0286,0,0
+pcb4,warm light,Normal/0286,0,0
+pcb4,clean,Normal/0024,0,0
+pcb4,darker,Normal/0024,0,0
+pcb4,brighter,Normal/0024,0,0
+pcb4,defocus,Normal/0024,0,1
+pcb4,camera moved,Normal/0024,0,0
+pcb4,motion blur,Normal/0024,0,1
+pcb4,sensor noise,Normal/0024,0,0
+pcb4,warm light,Normal/0024,0,0
+pcb4,clean,Normal/0796,0,0
+pcb4,darker,Normal/0796,0,0
+pcb4,brighter,Normal/0796,0,0
+pcb4,defocus,Normal/0796,0,1
+pcb4,camera moved,Normal/0796,0,0
+pcb4,motion blur,Normal/0796,0,0
+pcb4,sensor noise,Normal/0796,0,0
+pcb4,warm light,Normal/0796,0,0
+pcb4,clean,Normal/0479,0,0
+pcb4,darker,Normal/0479,0,0
+pcb4,brighter,Normal/0479,0,0
+pcb4,defocus,Normal/0479,0,1
+pcb4,camera moved,Normal/0479,0,0
+pcb4,motion blur,Normal/0479,0,0
+pcb4,sensor noise,Normal/0479,0,0
+pcb4,warm light,Normal/0479,0,0
+pcb4,clean,Normal/0569,0,0
+pcb4,darker,Normal/0569,0,0
+pcb4,brighter,Normal/0569,0,0
+pcb4,defocus,Normal/0569,0,1
+pcb4,camera moved,Normal/0569,0,0
+pcb4,motion blur,Normal/0569,0,0
+pcb4,sensor noise,Normal/0569,0,0
+pcb4,warm light,Normal/0569,0,0
+pcb4,clean,Normal/0187,0,0
+pcb4,darker,Normal/0187,0,0
+pcb4,brighter,Normal/0187,0,0
+pcb4,defocus,Normal/0187,0,1
+pcb4,camera moved,Normal/0187,0,0
+pcb4,motion blur,Normal/0187,0,1
+pcb4,sensor noise,Normal/0187,0,0
+pcb4,warm light,Normal/0187,0,0
+pcb4,clean,Normal/0545,0,0
+pcb4,darker,Normal/0545,0,0
+pcb4,brighter,Normal/0545,0,0
+pcb4,defocus,Normal/0545,0,1
+pcb4,camera moved,Normal/0545,0,0
+pcb4,motion blur,Normal/0545,0,0
+pcb4,sensor noise,Normal/0545,0,0
+pcb4,warm light,Normal/0545,0,0
+pcb4,clean,Normal/0168,0,0
+pcb4,darker,Normal/0168,0,0
+pcb4,brighter,Normal/0168,0,0
+pcb4,defocus,Normal/0168,0,1
+pcb4,camera moved,Normal/0168,0,0
+pcb4,motion blur,Normal/0168,0,0
+pcb4,sensor noise,Normal/0168,0,0
+pcb4,warm light,Normal/0168,0,0
+pcb4,clean,Anomaly/000,1,0
+pcb4,darker,Anomaly/000,1,0
+pcb4,brighter,Anomaly/000,1,0
+pcb4,defocus,Anomaly/000,1,1
+pcb4,camera moved,Anomaly/000,1,0
+pcb4,motion blur,Anomaly/000,1,0
+pcb4,sensor noise,Anomaly/000,1,0
+pcb4,warm light,Anomaly/000,1,0
+pcb4,clean,Anomaly/003,1,0
+pcb4,darker,Anomaly/003,1,0
+pcb4,brighter,Anomaly/003,1,0
+pcb4,defocus,Anomaly/003,1,1
+pcb4,camera moved,Anomaly/003,1,0
+pcb4,motion blur,Anomaly/003,1,0
+pcb4,sensor noise,Anomaly/003,1,0
+pcb4,warm light,Anomaly/003,1,0
+pcb4,clean,Anomaly/006,1,0
+pcb4,darker,Anomaly/006,1,0
+pcb4,brighter,Anomaly/006,1,0
+pcb4,defocus,Anomaly/006,1,1
+pcb4,camera moved,Anomaly/006,1,0
+pcb4,motion blur,Anomaly/006,1,0
+pcb4,sensor noise,Anomaly/006,1,0
+pcb4,warm light,Anomaly/006,1,0
+pcb4,clean,Anomaly/010,1,0
+pcb4,darker,Anomaly/010,1,0
+pcb4,brighter,Anomaly/010,1,0
+pcb4,defocus,Anomaly/010,1,1
+pcb4,camera moved,Anomaly/010,1,0
+pcb4,motion blur,Anomaly/010,1,0
+pcb4,sensor noise,Anomaly/010,1,0
+pcb4,warm light,Anomaly/010,1,0
+pcb4,clean,Anomaly/013,1,0
+pcb4,darker,Anomaly/013,1,0
+pcb4,brighter,Anomaly/013,1,0
+pcb4,defocus,Anomaly/013,1,1
+pcb4,camera moved,Anomaly/013,1,0
+pcb4,motion blur,Anomaly/013,1,0
+pcb4,sensor noise,Anomaly/013,1,0
+pcb4,warm light,Anomaly/013,1,0
+pcb4,clean,Anomaly/017,1,0
+pcb4,darker,Anomaly/017,1,0
+pcb4,brighter,Anomaly/017,1,0
+pcb4,defocus,Anomaly/017,1,1
+pcb4,camera moved,Anomaly/017,1,0
+pcb4,motion blur,Anomaly/017,1,0
+pcb4,sensor noise,Anomaly/017,1,0
+pcb4,warm light,Anomaly/017,1,0
+pcb4,clean,Anomaly/020,1,0
+pcb4,darker,Anomaly/020,1,0
+pcb4,brighter,Anomaly/020,1,0
+pcb4,defocus,Anomaly/020,1,1
+pcb4,camera moved,Anomaly/020,1,0
+pcb4,motion blur,Anomaly/020,1,0
+pcb4,sensor noise,Anomaly/020,1,0
+pcb4,warm light,Anomaly/020,1,0
+pcb4,clean,Anomaly/023,1,0
+pcb4,darker,Anomaly/023,1,0
+pcb4,brighter,Anomaly/023,1,0
+pcb4,defocus,Anomaly/023,1,1
+pcb4,camera moved,Anomaly/023,1,0
+pcb4,motion blur,Anomaly/023,1,0
+pcb4,sensor noise,Anomaly/023,1,0
+pcb4,warm light,Anomaly/023,1,0
+pcb4,clean,Anomaly/027,1,0
+pcb4,darker,Anomaly/027,1,0
+pcb4,brighter,Anomaly/027,1,0
+pcb4,defocus,Anomaly/027,1,1
+pcb4,camera moved,Anomaly/027,1,0
+pcb4,motion blur,Anomaly/027,1,0
+pcb4,sensor noise,Anomaly/027,1,0
+pcb4,warm light,Anomaly/027,1,0
+pcb4,clean,Anomaly/030,1,0
+pcb4,darker,Anomaly/030,1,0
+pcb4,brighter,Anomaly/030,1,0
+pcb4,defocus,Anomaly/030,1,1
+pcb4,camera moved,Anomaly/030,1,0
+pcb4,motion blur,Anomaly/030,1,0
+pcb4,sensor noise,Anomaly/030,1,0
+pcb4,warm light,Anomaly/030,1,0
+pcb4,clean,Anomaly/034,1,0
+pcb4,darker,Anomaly/034,1,0
+pcb4,brighter,Anomaly/034,1,0
+pcb4,defocus,Anomaly/034,1,1
+pcb4,camera moved,Anomaly/034,1,0
+pcb4,motion blur,Anomaly/034,1,0
+pcb4,sensor noise,Anomaly/034,1,0
+pcb4,warm light,Anomaly/034,1,0
+pcb4,clean,Anomaly/037,1,0
+pcb4,darker,Anomaly/037,1,0
+pcb4,brighter,Anomaly/037,1,0
+pcb4,defocus,Anomaly/037,1,1
+pcb4,camera moved,Anomaly/037,1,0
+pcb4,motion blur,Anomaly/037,1,0
+pcb4,sensor noise,Anomaly/037,1,0
+pcb4,warm light,Anomaly/037,1,0
+pcb4,clean,Anomaly/040,1,0
+pcb4,darker,Anomaly/040,1,0
+pcb4,brighter,Anomaly/040,1,0
+pcb4,defocus,Anomaly/040,1,1
+pcb4,camera moved,Anomaly/040,1,0
+pcb4,motion blur,Anomaly/040,1,0
+pcb4,sensor noise,Anomaly/040,1,0
+pcb4,warm light,Anomaly/040,1,0
+pcb4,clean,Anomaly/044,1,0
+pcb4,darker,Anomaly/044,1,0
+pcb4,brighter,Anomaly/044,1,0
+pcb4,defocus,Anomaly/044,1,1
+pcb4,camera moved,Anomaly/044,1,0
+pcb4,motion blur,Anomaly/044,1,0
+pcb4,sensor noise,Anomaly/044,1,0
+pcb4,warm light,Anomaly/044,1,0
+pcb4,clean,Anomaly/047,1,0
+pcb4,darker,Anomaly/047,1,0
+pcb4,brighter,Anomaly/047,1,0
+pcb4,defocus,Anomaly/047,1,1
+pcb4,camera moved,Anomaly/047,1,0
+pcb4,motion blur,Anomaly/047,1,0
+pcb4,sensor noise,Anomaly/047,1,0
+pcb4,warm light,Anomaly/047,1,0
+pcb4,clean,Anomaly/051,1,0
+pcb4,darker,Anomaly/051,1,0
+pcb4,brighter,Anomaly/051,1,0
+pcb4,defocus,Anomaly/051,1,1
+pcb4,camera moved,Anomaly/051,1,0
+pcb4,motion blur,Anomaly/051,1,0
+pcb4,sensor noise,Anomaly/051,1,0
+pcb4,warm light,Anomaly/051,1,0
+pcb4,clean,Anomaly/054,1,0
+pcb4,darker,Anomaly/054,1,0
+pcb4,brighter,Anomaly/054,1,0
+pcb4,defocus,Anomaly/054,1,1
+pcb4,camera moved,Anomaly/054,1,0
+pcb4,motion blur,Anomaly/054,1,0
+pcb4,sensor noise,Anomaly/054,1,0
+pcb4,warm light,Anomaly/054,1,0
+pcb4,clean,Anomaly/058,1,0
+pcb4,darker,Anomaly/058,1,0
+pcb4,brighter,Anomaly/058,1,0
+pcb4,defocus,Anomaly/058,1,1
+pcb4,camera moved,Anomaly/058,1,0
+pcb4,motion blur,Anomaly/058,1,0
+pcb4,sensor noise,Anomaly/058,1,0
+pcb4,warm light,Anomaly/058,1,0
+pcb4,clean,Anomaly/061,1,0
+pcb4,darker,Anomaly/061,1,0
+pcb4,brighter,Anomaly/061,1,0
+pcb4,defocus,Anomaly/061,1,1
+pcb4,camera moved,Anomaly/061,1,0
+pcb4,motion blur,Anomaly/061,1,0
+pcb4,sensor noise,Anomaly/061,1,0
+pcb4,warm light,Anomaly/061,1,0
+pcb4,clean,Anomaly/064,1,0
+pcb4,darker,Anomaly/064,1,0
+pcb4,brighter,Anomaly/064,1,0
+pcb4,defocus,Anomaly/064,1,1
+pcb4,camera moved,Anomaly/064,1,0
+pcb4,motion blur,Anomaly/064,1,0
+pcb4,sensor noise,Anomaly/064,1,0
+pcb4,warm light,Anomaly/064,1,0
+pcb4,clean,Anomaly/068,1,0
+pcb4,darker,Anomaly/068,1,0
+pcb4,brighter,Anomaly/068,1,0
+pcb4,defocus,Anomaly/068,1,1
+pcb4,camera moved,Anomaly/068,1,0
+pcb4,motion blur,Anomaly/068,1,0
+pcb4,sensor noise,Anomaly/068,1,0
+pcb4,warm light,Anomaly/068,1,0
+pcb4,clean,Anomaly/071,1,0
+pcb4,darker,Anomaly/071,1,0
+pcb4,brighter,Anomaly/071,1,0
+pcb4,defocus,Anomaly/071,1,1
+pcb4,camera moved,Anomaly/071,1,0
+pcb4,motion blur,Anomaly/071,1,0
+pcb4,sensor noise,Anomaly/071,1,0
+pcb4,warm light,Anomaly/071,1,0
+pcb4,clean,Anomaly/075,1,0
+pcb4,darker,Anomaly/075,1,0
+pcb4,brighter,Anomaly/075,1,0
+pcb4,defocus,Anomaly/075,1,1
+pcb4,camera moved,Anomaly/075,1,0
+pcb4,motion blur,Anomaly/075,1,0
+pcb4,sensor noise,Anomaly/075,1,0
+pcb4,warm light,Anomaly/075,1,0
+pcb4,clean,Anomaly/078,1,0
+pcb4,darker,Anomaly/078,1,0
+pcb4,brighter,Anomaly/078,1,0
+pcb4,defocus,Anomaly/078,1,1
+pcb4,camera moved,Anomaly/078,1,0
+pcb4,motion blur,Anomaly/078,1,0
+pcb4,sensor noise,Anomaly/078,1,0
+pcb4,warm light,Anomaly/078,1,0
+pcb4,clean,Anomaly/081,1,0
+pcb4,darker,Anomaly/081,1,0
+pcb4,brighter,Anomaly/081,1,0
+pcb4,defocus,Anomaly/081,1,1
+pcb4,camera moved,Anomaly/081,1,0
+pcb4,motion blur,Anomaly/081,1,0
+pcb4,sensor noise,Anomaly/081,1,0
+pcb4,warm light,Anomaly/081,1,0
+pcb4,clean,Anomaly/085,1,0
+pcb4,darker,Anomaly/085,1,0
+pcb4,brighter,Anomaly/085,1,0
+pcb4,defocus,Anomaly/085,1,1
+pcb4,camera moved,Anomaly/085,1,0
+pcb4,motion blur,Anomaly/085,1,0
+pcb4,sensor noise,Anomaly/085,1,0
+pcb4,warm light,Anomaly/085,1,0
+pcb4,clean,Anomaly/088,1,0
+pcb4,darker,Anomaly/088,1,0
+pcb4,brighter,Anomaly/088,1,0
+pcb4,defocus,Anomaly/088,1,1
+pcb4,camera moved,Anomaly/088,1,0
+pcb4,motion blur,Anomaly/088,1,0
+pcb4,sensor noise,Anomaly/088,1,0
+pcb4,warm light,Anomaly/088,1,0
+pcb4,clean,Anomaly/092,1,0
+pcb4,darker,Anomaly/092,1,0
+pcb4,brighter,Anomaly/092,1,0
+pcb4,defocus,Anomaly/092,1,1
+pcb4,camera moved,Anomaly/092,1,0
+pcb4,motion blur,Anomaly/092,1,0
+pcb4,sensor noise,Anomaly/092,1,0
+pcb4,warm light,Anomaly/092,1,0
+pcb4,clean,Anomaly/095,1,0
+pcb4,darker,Anomaly/095,1,0
+pcb4,brighter,Anomaly/095,1,0
+pcb4,defocus,Anomaly/095,1,1
+pcb4,camera moved,Anomaly/095,1,0
+pcb4,motion blur,Anomaly/095,1,0
+pcb4,sensor noise,Anomaly/095,1,0
+pcb4,warm light,Anomaly/095,1,0
+pcb4,clean,Anomaly/099,1,0
+pcb4,darker,Anomaly/099,1,0
+pcb4,brighter,Anomaly/099,1,0
+pcb4,defocus,Anomaly/099,1,1
+pcb4,camera moved,Anomaly/099,1,0
+pcb4,motion blur,Anomaly/099,1,0
+pcb4,sensor noise,Anomaly/099,1,0
+pcb4,warm light,Anomaly/099,1,0
