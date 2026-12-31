@@ -4,15 +4,17 @@ from PIL import Image
 
 from goodparts.conditions import CONDITIONS
 from goodparts.data import load
-from goodparts.detector import Detector
+from goodparts.detector import Detector, input_size
+from goodparts.focus import FocusCheck
+from goodparts.locate import PartFinder, part_box
+from goodparts.report import summary
 
 
 def test_conditions_keep_size_and_add_no_artificial_border():
     for size in [(1562, 960), (1070, 1404)]:
         white = Image.new("RGB", size, "white")
-        moved = CONDITIONS["camera moved"](white)
-        assert moved.size == size
-        assert np.array(moved).min() > 250
+        assert np.array(CONDITIONS["camera moved"](white)).min() > 250
+        assert all(f(white).size == size for f in CONDITIONS.values() if f)
 
 
 def test_patch_unlike_any_good_patch_raises_the_score():
@@ -32,3 +34,44 @@ def test_calibration_images_are_good_and_disjoint_from_training(tmp_path):
     assert (len(s.train), len(s.calibration), len(s.test)) == (8, 2, 1)
     assert not {i.image for i in s.train} & {i.image for i in s.calibration}
     assert s.test[0].defect and s.test[0].mask.name == "x.png"
+
+
+def test_moved_part_is_straightened_and_cropped():
+    photo = Image.new("RGB", (1400, 1000), (60, 60, 60))
+    photo.paste((20, 80, 200), (400, 350, 1000, 700))
+    centre, size, angle = part_box(photo)
+    assert abs(angle) < 1 and abs(size[0] - 600) < 20 and abs(size[1] - 350) < 20
+    moved = photo.rotate(5, fillcolor=(60, 60, 60))
+    (cx, cy), size, angle = part_box(moved)
+    assert 4 < abs(angle) < 6 and abs(size[0] - 600) < 20
+    before, after = (
+        np.array(PartFinder([photo])(im).resize((200, 120)), int) for im in (photo, moved)
+    )
+    assert abs(before - after).mean() < 6
+
+
+def test_threshold_uses_good_calibration_parts_only():
+    rows = [
+        {"part": "p", "role": "calibration", "condition": "clean", "defect": 0, "score": s / 100}
+        for s in range(100)
+    ]
+    rows += [
+        {"part": "p", "role": "test", "condition": "clean", "defect": d, "score": s}
+        for d, s in [(0, 0.1), (0, 0.99), (1, 0.98), (1, 0.2)]
+    ]
+    (row,) = summary(rows)
+    assert row["false_alarms"] == 0.5 and row["caught"] == 0.5
+
+
+def test_input_keeps_proportions_at_equal_cost():
+    w, h = input_size(Image.new("RGB", (1300, 900)), 448, 14)
+    assert w % 14 == h % 14 == 0
+    assert abs(w / h - 13 / 9) < 0.08 and abs(w * h / 448**2 - 1) < 0.06
+
+
+def test_blur_is_noticed_and_darkness_is_not_mistaken_for_it():
+    noise = np.random.default_rng(0).integers(0, 255, (75, 100, 3), np.uint8)
+    photo = Image.fromarray(noise).resize((1200, 900), Image.Resampling.NEAREST)
+    check = FocusCheck([photo])
+    assert check.blurred(CONDITIONS["defocus"](photo))
+    assert not check.blurred(CONDITIONS["darker"](photo))

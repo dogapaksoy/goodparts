@@ -35,25 +35,38 @@ BACKBONES = {
 }
 
 
-def to_tensor(image: Image.Image, size: int) -> torch.Tensor:
-    image = image.convert("RGB").resize((size, size), Image.Resampling.BICUBIC)
+def to_tensor(image: Image.Image, size: tuple[int, int]) -> torch.Tensor:
+    """``size`` is (width, height)."""
+    image = image.convert("RGB").resize(size, Image.Resampling.BICUBIC)
     x = torch.from_numpy(np.array(image)).permute(2, 0, 1).float() / 255
     return (x - MEAN) / STD
 
 
-class Extractor:
-    """Images -> L2-normalised patch features of shape (n, h * w, d)."""
+def input_size(image: Image.Image, side: int, step: int) -> tuple[int, int]:
+    """Multiples of ``step`` with the image's proportions and the area of ``side`` squared."""
+    ratio = (image.width / image.height) ** 0.5
+    return tuple(max(1, round(side * r / step)) * step for r in (ratio, 1 / ratio))
 
-    def __init__(self, name: str) -> None:
-        self.name, self.spec = name, BACKBONES[name]
+
+class Extractor:
+    """Images -> L2-normalised patch features of shape (n, h * w, d).
+
+    With ``keep_shape`` images keep their proportions instead of being squeezed square.
+    """
+
+    def __init__(self, name: str, keep_shape: bool = False) -> None:
+        self.name, self.spec, self.keep_shape = name, BACKBONES[name], keep_shape
         kw = {"features_only": True, "out_indices": self.spec.layers} if self.spec.layers else {
-            "img_size": self.spec.size
+            "img_size": self.spec.size, "dynamic_img_size": True
         }  # fmt: skip
         self.net = timm.create_model(self.spec.model, pretrained=True, **kw).eval()
 
     @torch.inference_mode()
     def __call__(self, images: Sequence[Image.Image]) -> torch.Tensor:
-        x = torch.stack([to_tensor(im, self.spec.size) for im in images])
+        size = (self.spec.size,) * 2
+        if self.keep_shape:
+            size = input_size(images[0], self.spec.size, 32 if self.spec.layers else 14)
+        x = torch.stack([to_tensor(im, size) for im in images])
         if not self.spec.layers:
             f = self.net.forward_features(x)[:, self.net.num_prefix_tokens :]
             return F.normalize(f, dim=-1)
