@@ -1,0 +1,21 @@
+part|condition|auroc|false_alarms|caught|n_good|n_defect
+pcb1|clean|0.960|1|22|30|30
+pcb1|darker|0.960|2|20|30|30
+pcb1|brighter|0.880|9|25|30|30
+pcb1|defocus|0.919|8|29|30|30
+pcb1|camera moved|0.906|11|27|30|30
+pcb2|clean|0.822|0|6|30|30
+pcb2|darker|0.841|0|7|30|30
+pcb2|brighter|0.862|0|9|30|30
+pcb2|defocus|0.772|1|8|30|30
+pcb2|camera moved|0.721|2|12|30|30
+pcb3|clean|0.966|3|24|30|30
+pcb3|darker|0.958|2|24|30|30
+pcb3|brighter|0.964|3|26|30|30
+pcb3|defocus|0.836|26|30|30|30
+pcb3|camera moved|0.642|19|27|30|30
+pcb4|clean|0.942|3|28|30|30
+pcb4|darker|0.942|3|29|30|30
+pcb4|brighter|0.943|3|28|30|30
+pcb4|defocus|0.867|6|29|30|30
+pcb4|camera moved|0.934|6|29|30|30
