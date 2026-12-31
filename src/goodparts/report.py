@@ -82,6 +82,46 @@ def review(rows: list[dict], share: float, false_rejects: float = 0.01) -> dict:
     }
 
 
+def per_part(rows: list[dict], condition: str = "clean", false_alarms: float = 0.05) -> list[dict]:
+    """One line per product. Refused photos are neither false alarms nor caught defects."""
+    out = []
+    for p in sorted({r["part"] for r in rows}):
+        limit = threshold(rows, p, false_alarms)
+        rs = [r for r in rows if (r["part"], r["role"], r["condition"]) == (p, "test", condition)]
+        flagged = [r["score"] > limit and not int(r.get("refused") or 0) for r in rs]
+        by = {d: [f for f, r in zip(flagged, rs, strict=True) if r["defect"] == d] for d in (0, 1)}
+        out.append(
+            {
+                "part": p,
+                "auroc": float(roc_auc_score([r["defect"] for r in rs], [r["score"] for r in rs])),
+                "false_alarms": float(np.mean(by[0])),
+                "caught": float(np.mean(by[1])),
+                "refused": float(np.mean([int(r.get("refused") or 0) for r in rs])),
+            }
+        )
+    return out
+
+
+def mean_interval(
+    rows: list[dict], key: str, condition: str = "clean", draws: int = 1000, seed: int = 0
+) -> tuple[float, float, float]:
+    """Mean over products with a 95% bootstrap interval over photos (calibration included)."""
+    rng = np.random.default_rng(seed)
+    groups: dict[tuple, list[dict]] = {}
+    for r in rows:
+        if r["role"] == "calibration" or r["condition"] == condition:
+            groups.setdefault((r["part"], r["role"], r["condition"], r["defect"]), []).append(r)
+
+    def value(rs):
+        return float(np.mean([t[key] for t in per_part(rs, condition)]))
+
+    samples = [
+        value([g[i] for g in groups.values() for i in rng.integers(0, len(g), len(g))])
+        for _ in range(draws)
+    ]
+    return value(rows), *(float(q) for q in np.quantile(samples, [0.025, 0.975]))
+
+
 def markdown(table: list[dict]) -> str:
     lines = ["| condition | AUROC | false alarms | defects caught |", "|---|---|---|---|"]
     lines += [

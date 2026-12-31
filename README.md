@@ -1,13 +1,43 @@
 # goodparts
 
-**Finds defective parts after seeing only good ones, and keeps working when the light or the
-camera position changes after setup. When a photo is too blurred to judge, it says so.**
+**Finds defective parts after seeing only good ones, and measures what happens when the light,
+focus or camera position changes after setup.** Photos too blurred to judge are refused.
 
 Work in progress. Four circuit boards from [VisA](https://github.com/amazon-science/spot-diff)
-(CC BY 4.0) are used for development. The other eight products have not been looked at yet and
-are kept for the final test.
+(CC BY 4.0) were used for development, the other eight products once, for the final test.
 
-## Where it stands
+## Final test: eight products never looked at before
+
+The [protocol](results/final/PROTOCOL.md) was committed before the run, and nothing was changed
+afterwards. Baseline → this system, all official test photos, 50 good photos for setup:
+
+| product | AUROC | false alarms | defects caught |
+|---|---|---|---|
+| candle | 0.94 → **0.97** | 8% → 6% | 66% → 87% |
+| cashew | 0.97 → **0.99** | 2% → 2% | 77% → 85% |
+| chewinggum | 0.98 → **0.99** | 6% → 6% | 96% → 95% |
+| macaroni1 | 0.85 → **0.87** | 4% → 4% | 30% → 31% |
+| pipe_fryum | 0.98 → **0.99** | 8% → 8% | 92% → 100% |
+| capsules | **0.94** → 0.85 | 2% → 5% | 56% → 41% |
+| fryum | **0.95** → 0.89 | 16% → 4% | 95% → 60% |
+| macaroni2 | **0.79** → 0.59 | 15% → 10% | 51% → 14% |
+| **mean** | **0.93** → 0.89 | 8% → 6% | 70% → 64% |
+
+**On average it does not beat plain PatchCore.** It gains on five products and loses more on
+three. Those three are the ones where the part cannot be found: capsules and macaroni lie
+loosely, and the fryum fills the photo and touches its border, so the crop cuts pieces off.
+
+**This could have been known at setup, without a single defect.** On those three products
+94–100% of the *good* photos have a part of "unusual" size; on the five others 0–2%
+([diagnosis](results/final/diagnosis.md)). The next step is a setup check that falls back to
+whole photos and says so. It was found by looking at this test, so it has to prove itself on
+other data.
+
+Under changed conditions (means over the eight products): after a camera shift false alarms
+are 27% → 12%, in brighter light 16% → 11%; 88% of out-of-focus and 83% of motion-blurred
+photos are refused, against 1% of normal ones. [All tables](results/final/report.md).
+
+## Development boards
 
 Setup uses 50 photos of good parts per board; the threshold is set on 40 other good parts.
 Each row is 120 good and 120 defective test photos. "Before" compares whole photos with a bank

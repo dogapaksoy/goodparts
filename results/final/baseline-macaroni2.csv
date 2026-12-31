@@ -1,0 +1,961 @@
+setup,part,role,condition,image,defect,score,refused
+plain,macaroni2,calibration,clean,Normal/0838,0,0.11292,0
+plain,macaroni2,calibration,clean,Normal/0721,0,0.13619,0
+plain,macaroni2,calibration,clean,Normal/0592,0,0.14069,0
+plain,macaroni2,calibration,clean,Normal/0349,0,0.12083,0
+plain,macaroni2,calibration,clean,Normal/0115,0,0.16656,0
+plain,macaroni2,calibration,clean,Normal/0846,0,0.14968,0
+plain,macaroni2,calibration,clean,Normal/0273,0,0.11669,0
+plain,macaroni2,calibration,clean,Normal/0702,0,0.12666,0
+plain,macaroni2,calibration,clean,Normal/0145,0,0.11442,0
+plain,macaroni2,calibration,clean,Normal/0641,0,0.12487,0
+plain,macaroni2,calibration,clean,Normal/0984,0,0.10801,0
+plain,macaroni2,calibration,clean,Normal/0794,0,0.13664,0
+plain,macaroni2,calibration,clean,Normal/0073,0,0.10784,0
+plain,macaroni2,calibration,clean,Normal/0109,0,0.13855,0
+plain,macaroni2,calibration,clean,Normal/0240,0,0.15231,0
+plain,macaroni2,calibration,clean,Normal/0511,0,0.11284,0
+plain,macaroni2,calibration,clean,Normal/0925,0,0.10466,0
+plain,macaroni2,calibration,clean,Normal/0307,0,0.12758,0
+plain,macaroni2,calibration,clean,Normal/0009,0,0.12832,0
+plain,macaroni2,calibration,clean,Normal/0304,0,0.15238,0
+plain,macaroni2,calibration,clean,Normal/0853,0,0.13994,0
+plain,macaroni2,calibration,clean,Normal/0551,0,0.11874,0
+plain,macaroni2,calibration,clean,Normal/0863,0,0.11873,0
+plain,macaroni2,calibration,clean,Normal/0158,0,0.13,0
+plain,macaroni2,calibration,clean,Normal/0947,0,0.12029,0
+plain,macaroni2,calibration,clean,Normal/0817,0,0.15457,0
+plain,macaroni2,calibration,clean,Normal/0870,0,0.10976,0
+plain,macaroni2,calibration,clean,Normal/0207,0,0.12272,0
+plain,macaroni2,calibration,clean,Normal/0626,0,0.12737,0
+plain,macaroni2,calibration,clean,Normal/0904,0,0.13199,0
+plain,macaroni2,calibration,clean,Normal/0047,0,0.11562,0
+plain,macaroni2,calibration,clean,Normal/0538,0,0.10354,0
+plain,macaroni2,calibration,clean,Normal/0673,0,0.11724,0
+plain,macaroni2,calibration,clean,Normal/0433,0,0.12355,0
+plain,macaroni2,calibration,clean,Normal/0436,0,0.13137,0
+plain,macaroni2,calibration,clean,Normal/0482,0,0.12649,0
+plain,macaroni2,calibration,clean,Normal/0616,0,0.10399,0
+plain,macaroni2,calibration,clean,Normal/0444,0,0.1295,0
+plain,macaroni2,calibration,clean,Normal/0329,0,0.11527,0
+plain,macaroni2,calibration,clean,Normal/0650,0,0.13228,0
+varied,macaroni2,calibration,clean,Normal/0838,0,0.129,0
+varied,macaroni2,calibration,clean,Normal/0721,0,0.14279,0
+varied,macaroni2,calibration,clean,Normal/0592,0,0.1456,0
+varied,macaroni2,calibration,clean,Normal/0349,0,0.12639,0
+varied,macaroni2,calibration,clean,Normal/0115,0,0.1772,0
+varied,macaroni2,calibration,clean,Normal/0846,0,0.14842,0
+varied,macaroni2,calibration,clean,Normal/0273,0,0.11785,0
+varied,macaroni2,calibration,clean,Normal/0702,0,0.13836,0
+varied,macaroni2,calibration,clean,Normal/0145,0,0.11401,0
+varied,macaroni2,calibration,clean,Normal/0641,0,0.12893,0
+varied,macaroni2,calibration,clean,Normal/0984,0,0.12232,0
+varied,macaroni2,calibration,clean,Normal/0794,0,0.13024,0
+varied,macaroni2,calibration,clean,Normal/0073,0,0.11696,0
+varied,macaroni2,calibration,clean,Normal/0109,0,0.14707,0
+varied,macaroni2,calibration,clean,Normal/0240,0,0.15829,0
+varied,macaroni2,calibration,clean,Normal/0511,0,0.11439,0
+varied,macaroni2,calibration,clean,Normal/0925,0,0.10933,0
+varied,macaroni2,calibration,clean,Normal/0307,0,0.12744,0
+varied,macaroni2,calibration,clean,Normal/0009,0,0.13369,0
+varied,macaroni2,calibration,clean,Normal/0304,0,0.15661,0
+varied,macaroni2,calibration,clean,Normal/0853,0,0.14208,0
+varied,macaroni2,calibration,clean,Normal/0551,0,0.11673,0
+varied,macaroni2,calibration,clean,Normal/0863,0,0.11689,0
+varied,macaroni2,calibration,clean,Normal/0158,0,0.13255,0
+varied,macaroni2,calibration,clean,Normal/0947,0,0.1241,0
+varied,macaroni2,calibration,clean,Normal/0817,0,0.15034,0
+varied,macaroni2,calibration,clean,Normal/0870,0,0.117,0
+varied,macaroni2,calibration,clean,Normal/0207,0,0.12299,0
+varied,macaroni2,calibration,clean,Normal/0626,0,0.1337,0
+varied,macaroni2,calibration,clean,Normal/0904,0,0.13924,0
+varied,macaroni2,calibration,clean,Normal/0047,0,0.11718,0
+varied,macaroni2,calibration,clean,Normal/0538,0,0.10973,0
+varied,macaroni2,calibration,clean,Normal/0673,0,0.11955,0
+varied,macaroni2,calibration,clean,Normal/0433,0,0.13203,0
+varied,macaroni2,calibration,clean,Normal/0436,0,0.13028,0
+varied,macaroni2,calibration,clean,Normal/0482,0,0.12858,0
+varied,macaroni2,calibration,clean,Normal/0616,0,0.11245,0
+varied,macaroni2,calibration,clean,Normal/0444,0,0.13068,0
+varied,macaroni2,calibration,clean,Normal/0329,0,0.12246,0
+varied,macaroni2,calibration,clean,Normal/0650,0,0.14075,0
+varied,macaroni2,calibration,setup darker,Normal/0838,0,0.12716,0
+varied,macaroni2,calibration,setup darker,Normal/0721,0,0.14778,0
+varied,macaroni2,calibration,setup darker,Normal/0592,0,0.14929,0
+varied,macaroni2,calibration,setup darker,Normal/0349,0,0.12386,0
+varied,macaroni2,calibration,setup darker,Normal/0115,0,0.16464,0
+varied,macaroni2,calibration,setup darker,Normal/0846,0,0.14755,0
+varied,macaroni2,calibration,setup darker,Normal/0273,0,0.11787,0
+varied,macaroni2,calibration,setup darker,Normal/0702,0,0.12764,0
+varied,macaroni2,calibration,setup darker,Normal/0145,0,0.11697,0
+varied,macaroni2,calibration,setup darker,Normal/0641,0,0.12466,0
+varied,macaroni2,calibration,setup darker,Normal/0984,0,0.11929,0
+varied,macaroni2,calibration,setup darker,Normal/0794,0,0.1308,0
+varied,macaroni2,calibration,setup darker,Normal/0073,0,0.11477,0
+varied,macaroni2,calibration,setup darker,Normal/0109,0,0.14716,0
+varied,macaroni2,calibration,setup darker,Normal/0240,0,0.15532,0
+varied,macaroni2,calibration,setup darker,Normal/0511,0,0.11414,0
+varied,macaroni2,calibration,setup darker,Normal/0925,0,0.11056,0
+varied,macaroni2,calibration,setup darker,Normal/0307,0,0.12772,0
+varied,macaroni2,calibration,setup darker,Normal/0009,0,0.13305,0
+varied,macaroni2,calibration,setup darker,Normal/0304,0,0.15605,0
+varied,macaroni2,calibration,setup darker,Normal/0853,0,0.14848,0
+varied,macaroni2,calibration,setup darker,Normal/0551,0,0.10906,0
+varied,macaroni2,calibration,setup darker,Normal/0863,0,0.11781,0
+varied,macaroni2,calibration,setup darker,Normal/0158,0,0.135,0
+varied,macaroni2,calibration,setup darker,Normal/0947,0,0.12583,0
+varied,macaroni2,calibration,setup darker,Normal/0817,0,0.15355,0
+varied,macaroni2,calibration,setup darker,Normal/0870,0,0.12076,0
+varied,macaroni2,calibration,setup darker,Normal/0207,0,0.11709,0
+varied,macaroni2,calibration,setup darker,Normal/0626,0,0.13595,0
+varied,macaroni2,calibration,setup darker,Normal/0904,0,0.13606,0
+varied,macaroni2,calibration,setup darker,Normal/0047,0,0.11902,0
+varied,macaroni2,calibration,setup darker,Normal/0538,0,0.10956,0
+varied,macaroni2,calibration,setup darker,Normal/0673,0,0.1183,0
+varied,macaroni2,calibration,setup darker,Normal/0433,0,0.12863,0
+varied,macaroni2,calibration,setup darker,Normal/0436,0,0.13147,0
+varied,macaroni2,calibration,setup darker,Normal/0482,0,0.13046,0
+varied,macaroni2,calibration,setup darker,Normal/0616,0,0.11286,0
+varied,macaroni2,calibration,setup darker,Normal/0444,0,0.13185,0
+varied,macaroni2,calibration,setup darker,Normal/0329,0,0.12273,0
+varied,macaroni2,calibration,setup darker,Normal/0650,0,0.14214,0
+varied,macaroni2,calibration,setup brighter,Normal/0838,0,0.12663,0
+varied,macaroni2,calibration,setup brighter,Normal/0721,0,0.14139,0
+varied,macaroni2,calibration,setup brighter,Normal/0592,0,0.1461,0
+varied,macaroni2,calibration,setup brighter,Normal/0349,0,0.12216,0
+varied,macaroni2,calibration,setup brighter,Normal/0115,0,0.17162,0
+varied,macaroni2,calibration,setup brighter,Normal/0846,0,0.14632,0
+varied,macaroni2,calibration,setup brighter,Normal/0273,0,0.11814,0
+varied,macaroni2,calibration,setup brighter,Normal/0702,0,0.14301,0
+varied,macaroni2,calibration,setup brighter,Normal/0145,0,0.11409,0
+varied,macaroni2,calibration,setup brighter,Normal/0641,0,0.12996,0
+varied,macaroni2,calibration,setup brighter,Normal/0984,0,0.1153,0
+varied,macaroni2,calibration,setup brighter,Normal/0794,0,0.13024,0
+varied,macaroni2,calibration,setup brighter,Normal/0073,0,0.12284,0
+varied,macaroni2,calibration,setup brighter,Normal/0109,0,0.14869,0
+varied,macaroni2,calibration,setup brighter,Normal/0240,0,0.16093,0
+varied,macaroni2,calibration,setup brighter,Normal/0511,0,0.11117,0
+varied,macaroni2,calibration,setup brighter,Normal/0925,0,0.11542,0
+varied,macaroni2,calibration,setup brighter,Normal/0307,0,0.13342,0
+varied,macaroni2,calibration,setup brighter,Normal/0009,0,0.13742,0
+varied,macaroni2,calibration,setup brighter,Normal/0304,0,0.1559,0
+varied,macaroni2,calibration,setup brighter,Normal/0853,0,0.14092,0
+varied,macaroni2,calibration,setup brighter,Normal/0551,0,0.11472,0
+varied,macaroni2,calibration,setup brighter,Normal/0863,0,0.11867,0
+varied,macaroni2,calibration,setup brighter,Normal/0158,0,0.13026,0
+varied,macaroni2,calibration,setup brighter,Normal/0947,0,0.12407,0
+varied,macaroni2,calibration,setup brighter,Normal/0817,0,0.14769,0
+varied,macaroni2,calibration,setup brighter,Normal/0870,0,0.1092,0
+varied,macaroni2,calibration,setup brighter,Normal/0207,0,0.12374,0
+varied,macaroni2,calibration,setup brighter,Normal/0626,0,0.13033,0
+varied,macaroni2,calibration,setup brighter,Normal/0904,0,0.13938,0
+varied,macaroni2,calibration,setup brighter,Normal/0047,0,0.11432,0
+varied,macaroni2,calibration,setup brighter,Normal/0538,0,0.1095,0
+varied,macaroni2,calibration,setup brighter,Normal/0673,0,0.11905,0
+varied,macaroni2,calibration,setup brighter,Normal/0433,0,0.12705,0
+varied,macaroni2,calibration,setup brighter,Normal/0436,0,0.13851,0
+varied,macaroni2,calibration,setup brighter,Normal/0482,0,0.12738,0
+varied,macaroni2,calibration,setup brighter,Normal/0616,0,0.1119,0
+varied,macaroni2,calibration,setup brighter,Normal/0444,0,0.13432,0
+varied,macaroni2,calibration,setup brighter,Normal/0329,0,0.12482,0
+varied,macaroni2,calibration,setup brighter,Normal/0650,0,0.14175,0
+varied,macaroni2,calibration,setup defocus,Normal/0838,0,0.12675,0
+varied,macaroni2,calibration,setup defocus,Normal/0721,0,0.14156,0
+varied,macaroni2,calibration,setup defocus,Normal/0592,0,0.14541,0
+varied,macaroni2,calibration,setup defocus,Normal/0349,0,0.11358,0
+varied,macaroni2,calibration,setup defocus,Normal/0115,0,0.15243,0
+varied,macaroni2,calibration,setup defocus,Normal/0846,0,0.16452,0
+varied,macaroni2,calibration,setup defocus,Normal/0273,0,0.12515,0
+varied,macaroni2,calibration,setup defocus,Normal/0702,0,0.12518,0
+varied,macaroni2,calibration,setup defocus,Normal/0145,0,0.1133,0
+varied,macaroni2,calibration,setup defocus,Normal/0641,0,0.12568,0
+varied,macaroni2,calibration,setup defocus,Normal/0984,0,0.12633,0
+varied,macaroni2,calibration,setup defocus,Normal/0794,0,0.13155,0
+varied,macaroni2,calibration,setup defocus,Normal/0073,0,0.11842,0
+varied,macaroni2,calibration,setup defocus,Normal/0109,0,0.15727,0
+varied,macaroni2,calibration,setup defocus,Normal/0240,0,0.15745,0
+varied,macaroni2,calibration,setup defocus,Normal/0511,0,0.1218,0
+varied,macaroni2,calibration,setup defocus,Normal/0925,0,0.11444,0
+varied,macaroni2,calibration,setup defocus,Normal/0307,0,0.13101,0
+varied,macaroni2,calibration,setup defocus,Normal/0009,0,0.14396,0
+varied,macaroni2,calibration,setup defocus,Normal/0304,0,0.21022,0
+varied,macaroni2,calibration,setup defocus,Normal/0853,0,0.14397,0
+varied,macaroni2,calibration,setup defocus,Normal/0551,0,0.12262,0
+varied,macaroni2,calibration,setup defocus,Normal/0863,0,0.11474,0
+varied,macaroni2,calibration,setup defocus,Normal/0158,0,0.1348,0
+varied,macaroni2,calibration,setup defocus,Normal/0947,0,0.14147,0
+varied,macaroni2,calibration,setup defocus,Normal/0817,0,0.14594,0
+varied,macaroni2,calibration,setup defocus,Normal/0870,0,0.11492,0
+varied,macaroni2,calibration,setup defocus,Normal/0207,0,0.12171,0
+varied,macaroni2,calibration,setup defocus,Normal/0626,0,0.12716,0
+varied,macaroni2,calibration,setup defocus,Normal/0904,0,0.13319,0
+varied,macaroni2,calibration,setup defocus,Normal/0047,0,0.11699,0
+varied,macaroni2,calibration,setup defocus,Normal/0538,0,0.10892,0
+varied,macaroni2,calibration,setup defocus,Normal/0673,0,0.11111,0
+varied,macaroni2,calibration,setup defocus,Normal/0433,0,0.15408,0
+varied,macaroni2,calibration,setup defocus,Normal/0436,0,0.14896,0
+varied,macaroni2,calibration,setup defocus,Normal/0482,0,0.12438,0
+varied,macaroni2,calibration,setup defocus,Normal/0616,0,0.11725,0
+varied,macaroni2,calibration,setup defocus,Normal/0444,0,0.1318,0
+varied,macaroni2,calibration,setup defocus,Normal/0329,0,0.12372,0
+varied,macaroni2,calibration,setup defocus,Normal/0650,0,0.1246,0
+plain,macaroni2,test,clean,Normal/0790,0,0.12217,0
+plain,macaroni2,test,clean,Normal/0107,0,0.15444,0
+plain,macaroni2,test,clean,Normal/0484,0,0.15977,0
+plain,macaroni2,test,clean,Normal/0690,0,0.12236,0
+plain,macaroni2,test,clean,Normal/0303,0,0.13808,0
+plain,macaroni2,test,clean,Normal/0237,0,0.1133,0
+plain,macaroni2,test,clean,Normal/0394,0,0.1604,0
+plain,macaroni2,test,clean,Normal/0214,0,0.12017,0
+plain,macaroni2,test,clean,Normal/0985,0,0.13326,0
+plain,macaroni2,test,clean,Normal/0657,0,0.13806,0
+plain,macaroni2,test,clean,Normal/0377,0,0.14543,0
+plain,macaroni2,test,clean,Normal/0659,0,0.13286,0
+plain,macaroni2,test,clean,Normal/0514,0,0.12235,0
+plain,macaroni2,test,clean,Normal/0617,0,0.12479,0
+plain,macaroni2,test,clean,Normal/0725,0,0.12007,0
+plain,macaroni2,test,clean,Normal/0172,0,0.13045,0
+plain,macaroni2,test,clean,Normal/0996,0,0.12468,0
+plain,macaroni2,test,clean,Normal/0483,0,0.14265,0
+plain,macaroni2,test,clean,Normal/0654,0,0.13091,0
+plain,macaroni2,test,clean,Normal/0400,0,0.11568,0
+plain,macaroni2,test,clean,Normal/0469,0,0.11325,0
+plain,macaroni2,test,clean,Normal/0525,0,0.11397,0
+plain,macaroni2,test,clean,Normal/0170,0,0.13101,0
+plain,macaroni2,test,clean,Normal/0631,0,0.12744,0
+plain,macaroni2,test,clean,Normal/0685,0,0.16153,0
+plain,macaroni2,test,clean,Normal/0320,0,0.12597,0
+plain,macaroni2,test,clean,Normal/0869,0,0.13129,0
+plain,macaroni2,test,clean,Normal/0423,0,0.11252,0
+plain,macaroni2,test,clean,Normal/0417,0,0.12394,0
+plain,macaroni2,test,clean,Normal/0751,0,0.11619,0
+plain,macaroni2,test,clean,Normal/0764,0,0.14147,0
+plain,macaroni2,test,clean,Normal/0967,0,0.10934,0
+plain,macaroni2,test,clean,Normal/0730,0,0.15327,0
+plain,macaroni2,test,clean,Normal/0306,0,0.15397,0
+plain,macaroni2,test,clean,Normal/0011,0,0.19011,0
+plain,macaroni2,test,clean,Normal/0215,0,0.16038,0
+plain,macaroni2,test,clean,Normal/0159,0,0.14588,0
+plain,macaroni2,test,clean,Normal/0629,0,0.13439,0
+plain,macaroni2,test,clean,Normal/0694,0,0.13948,0
+plain,macaroni2,test,clean,Normal/0518,0,0.1197,0
+plain,macaroni2,test,clean,Normal/0026,0,0.13435,0
+plain,macaroni2,test,clean,Normal/0844,0,0.13276,0
+plain,macaroni2,test,clean,Normal/0953,0,0.12657,0
+plain,macaroni2,test,clean,Normal/0900,0,0.13052,0
+plain,macaroni2,test,clean,Normal/0402,0,0.14238,0
+plain,macaroni2,test,clean,Normal/0621,0,0.12222,0
+plain,macaroni2,test,clean,Normal/0294,0,0.14423,0
+plain,macaroni2,test,clean,Normal/0016,0,0.14403,0
+plain,macaroni2,test,clean,Normal/0046,0,0.12032,0
+plain,macaroni2,test,clean,Normal/0705,0,0.1194,0
+plain,macaroni2,test,clean,Normal/0208,0,0.12996,0
+plain,macaroni2,test,clean,Normal/0674,0,0.16433,0
+plain,macaroni2,test,clean,Normal/0427,0,0.12219,0
+plain,macaroni2,test,clean,Normal/0552,0,0.13113,0
+plain,macaroni2,test,clean,Normal/0804,0,0.1223,0
+plain,macaroni2,test,clean,Normal/0333,0,0.1196,0
+plain,macaroni2,test,clean,Normal/0027,0,0.1275,0
+plain,macaroni2,test,clean,Normal/0100,0,0.1344,0
+plain,macaroni2,test,clean,Normal/0800,0,0.11345,0
+plain,macaroni2,test,clean,Normal/0923,0,0.14332,0
+plain,macaroni2,test,clean,Normal/0755,0,0.11564,0
+plain,macaroni2,test,clean,Normal/0013,0,0.15492,0
+plain,macaroni2,test,clean,Normal/0297,0,0.11479,0
+plain,macaroni2,test,clean,Normal/0768,0,0.11235,0
+plain,macaroni2,test,clean,Normal/0457,0,0.13271,0
+plain,macaroni2,test,clean,Normal/0520,0,0.12268,0
+plain,macaroni2,test,clean,Normal/0952,0,0.12577,0
+plain,macaroni2,test,clean,Normal/0871,0,0.14254,0
+plain,macaroni2,test,clean,Normal/0811,0,0.13589,0
+plain,macaroni2,test,clean,Normal/0174,0,0.12716,0
+plain,macaroni2,test,clean,Normal/0648,0,0.12985,0
+plain,macaroni2,test,clean,Normal/0261,0,0.13498,0
+plain,macaroni2,test,clean,Normal/0784,0,0.1287,0
+plain,macaroni2,test,clean,Normal/0935,0,0.15285,0
+plain,macaroni2,test,clean,Normal/0286,0,0.16263,0
+plain,macaroni2,test,clean,Normal/0779,0,0.11257,0
+plain,macaroni2,test,clean,Normal/0363,0,0.13672,0
+plain,macaroni2,test,clean,Normal/0619,0,0.1473,0
+plain,macaroni2,test,clean,Normal/0024,0,0.12387,0
+plain,macaroni2,test,clean,Normal/0735,0,0.13232,0
+plain,macaroni2,test,clean,Normal/0688,0,0.1163,0
+plain,macaroni2,test,clean,Normal/0796,0,0.15078,0
+plain,macaroni2,test,clean,Normal/0178,0,0.16695,0
+plain,macaroni2,test,clean,Normal/0797,0,0.12008,0
+plain,macaroni2,test,clean,Normal/0920,0,0.14229,0
+plain,macaroni2,test,clean,Normal/0479,0,0.11559,0
+plain,macaroni2,test,clean,Normal/0684,0,0.13064,0
+plain,macaroni2,test,clean,Normal/0739,0,0.11916,0
+plain,macaroni2,test,clean,Normal/0569,0,0.12968,0
+plain,macaroni2,test,clean,Normal/0196,0,0.12103,0
+plain,macaroni2,test,clean,Normal/0892,0,0.12205,0
+plain,macaroni2,test,clean,Normal/0964,0,0.14256,0
+plain,macaroni2,test,clean,Normal/0187,0,0.15073,0
+plain,macaroni2,test,clean,Normal/0488,0,0.12486,0
+plain,macaroni2,test,clean,Normal/0994,0,0.15429,0
+plain,macaroni2,test,clean,Normal/0545,0,0.1676,0
+plain,macaroni2,test,clean,Normal/0615,0,0.13285,0
+plain,macaroni2,test,clean,Normal/0974,0,0.12105,0
+plain,macaroni2,test,clean,Normal/0490,0,0.12027,0
+plain,macaroni2,test,clean,Normal/0168,0,0.10334,0
+plain,macaroni2,test,clean,Anomaly/000,1,0.19493,0
+plain,macaroni2,test,clean,Anomaly/001,1,0.18458,0
+plain,macaroni2,test,clean,Anomaly/002,1,0.18521,0
+plain,macaroni2,test,clean,Anomaly/003,1,0.13268,0
+plain,macaroni2,test,clean,Anomaly/004,1,0.19581,0
+plain,macaroni2,test,clean,Anomaly/005,1,0.14031,0
+plain,macaroni2,test,clean,Anomaly/006,1,0.16786,0
+plain,macaroni2,test,clean,Anomaly/007,1,0.18556,0
+plain,macaroni2,test,clean,Anomaly/008,1,0.19109,0
+plain,macaroni2,test,clean,Anomaly/009,1,0.1884,0
+plain,macaroni2,test,clean,Anomaly/010,1,0.14935,0
+plain,macaroni2,test,clean,Anomaly/011,1,0.13158,0
+plain,macaroni2,test,clean,Anomaly/012,1,0.16797,0
+plain,macaroni2,test,clean,Anomaly/013,1,0.18434,0
+plain,macaroni2,test,clean,Anomaly/014,1,0.14663,0
+plain,macaroni2,test,clean,Anomaly/015,1,0.16109,0
+plain,macaroni2,test,clean,Anomaly/016,1,0.16857,0
+plain,macaroni2,test,clean,Anomaly/017,1,0.14938,0
+plain,macaroni2,test,clean,Anomaly/018,1,0.15655,0
+plain,macaroni2,test,clean,Anomaly/019,1,0.13301,0
+plain,macaroni2,test,clean,Anomaly/020,1,0.14282,0
+plain,macaroni2,test,clean,Anomaly/021,1,0.14361,0
+plain,macaroni2,test,clean,Anomaly/022,1,0.1431,0
+plain,macaroni2,test,clean,Anomaly/023,1,0.14162,0
+plain,macaroni2,test,clean,Anomaly/024,1,0.15261,0
+plain,macaroni2,test,clean,Anomaly/025,1,0.17308,0
+plain,macaroni2,test,clean,Anomaly/026,1,0.13247,0
+plain,macaroni2,test,clean,Anomaly/027,1,0.17066,0
+plain,macaroni2,test,clean,Anomaly/028,1,0.12611,0
+plain,macaroni2,test,clean,Anomaly/029,1,0.1573,0
+plain,macaroni2,test,clean,Anomaly/030,1,0.18785,0
+plain,macaroni2,test,clean,Anomaly/031,1,0.14466,0
+plain,macaroni2,test,clean,Anomaly/032,1,0.13918,0
+plain,macaroni2,test,clean,Anomaly/033,1,0.21306,0
+plain,macaroni2,test,clean,Anomaly/034,1,0.1175,0
+plain,macaroni2,test,clean,Anomaly/035,1,0.16242,0
+plain,macaroni2,test,clean,Anomaly/036,1,0.16539,0
+plain,macaroni2,test,clean,Anomaly/037,1,0.18405,0
+plain,macaroni2,test,clean,Anomaly/038,1,0.16354,0
+plain,macaroni2,test,clean,Anomaly/039,1,0.14018,0
+plain,macaroni2,test,clean,Anomaly/040,1,0.16406,0
+plain,macaroni2,test,clean,Anomaly/041,1,0.14128,0
+plain,macaroni2,test,clean,Anomaly/042,1,0.13297,0
+plain,macaroni2,test,clean,Anomaly/043,1,0.16665,0
+plain,macaroni2,test,clean,Anomaly/044,1,0.14152,0
+plain,macaroni2,test,clean,Anomaly/045,1,0.13542,0
+plain,macaroni2,test,clean,Anomaly/046,1,0.1432,0
+plain,macaroni2,test,clean,Anomaly/047,1,0.1606,0
+plain,macaroni2,test,clean,Anomaly/048,1,0.12913,0
+plain,macaroni2,test,clean,Anomaly/049,1,0.16443,0
+plain,macaroni2,test,clean,Anomaly/050,1,0.12369,0
+plain,macaroni2,test,clean,Anomaly/051,1,0.13253,0
+plain,macaroni2,test,clean,Anomaly/052,1,0.13117,0
+plain,macaroni2,test,clean,Anomaly/053,1,0.13857,0
+plain,macaroni2,test,clean,Anomaly/054,1,0.13704,0
+plain,macaroni2,test,clean,Anomaly/055,1,0.16577,0
+plain,macaroni2,test,clean,Anomaly/056,1,0.12601,0
+plain,macaroni2,test,clean,Anomaly/057,1,0.13399,0
+plain,macaroni2,test,clean,Anomaly/058,1,0.12469,0
+plain,macaroni2,test,clean,Anomaly/059,1,0.13768,0
+plain,macaroni2,test,clean,Anomaly/060,1,0.1454,0
+plain,macaroni2,test,clean,Anomaly/061,1,0.1405,0
+plain,macaroni2,test,clean,Anomaly/062,1,0.12942,0
+plain,macaroni2,test,clean,Anomaly/063,1,0.12828,0
+plain,macaroni2,test,clean,Anomaly/064,1,0.12579,0
+plain,macaroni2,test,clean,Anomaly/065,1,0.15069,0
+plain,macaroni2,test,clean,Anomaly/066,1,0.14081,0
+plain,macaroni2,test,clean,Anomaly/067,1,0.12626,0
+plain,macaroni2,test,clean,Anomaly/068,1,0.13097,0
+plain,macaroni2,test,clean,Anomaly/069,1,0.11173,0
+plain,macaroni2,test,clean,Anomaly/070,1,0.1616,0
+plain,macaroni2,test,clean,Anomaly/071,1,0.21073,0
+plain,macaroni2,test,clean,Anomaly/072,1,0.13801,0
+plain,macaroni2,test,clean,Anomaly/073,1,0.12972,0
+plain,macaroni2,test,clean,Anomaly/074,1,0.13743,0
+plain,macaroni2,test,clean,Anomaly/075,1,0.1625,0
+plain,macaroni2,test,clean,Anomaly/076,1,0.13185,0
+plain,macaroni2,test,clean,Anomaly/077,1,0.17852,0
+plain,macaroni2,test,clean,Anomaly/078,1,0.17421,0
+plain,macaroni2,test,clean,Anomaly/079,1,0.1418,0
+plain,macaroni2,test,clean,Anomaly/080,1,0.13948,0
+plain,macaroni2,test,clean,Anomaly/081,1,0.16662,0
+plain,macaroni2,test,clean,Anomaly/082,1,0.17653,0
+plain,macaroni2,test,clean,Anomaly/083,1,0.161,0
+plain,macaroni2,test,clean,Anomaly/084,1,0.1577,0
+plain,macaroni2,test,clean,Anomaly/085,1,0.17503,0
+plain,macaroni2,test,clean,Anomaly/086,1,0.16158,0
+plain,macaroni2,test,clean,Anomaly/087,1,0.15274,0
+plain,macaroni2,test,clean,Anomaly/088,1,0.17341,0
+plain,macaroni2,test,clean,Anomaly/089,1,0.19098,0
+plain,macaroni2,test,clean,Anomaly/090,1,0.21037,0
+plain,macaroni2,test,clean,Anomaly/091,1,0.231,0
+plain,macaroni2,test,clean,Anomaly/092,1,0.15697,0
+plain,macaroni2,test,clean,Anomaly/093,1,0.16393,0
+plain,macaroni2,test,clean,Anomaly/094,1,0.19034,0
+plain,macaroni2,test,clean,Anomaly/095,1,0.16572,0
+plain,macaroni2,test,clean,Anomaly/096,1,0.16075,0
+plain,macaroni2,test,clean,Anomaly/097,1,0.18027,0
+plain,macaroni2,test,clean,Anomaly/098,1,0.15978,0
+plain,macaroni2,test,clean,Anomaly/099,1,0.13909,0
+varied,macaroni2,test,clean,Normal/0790,0,0.11843,0
+varied,macaroni2,test,clean,Normal/0107,0,0.15429,0
+varied,macaroni2,test,clean,Normal/0484,0,0.16415,0
+varied,macaroni2,test,clean,Normal/0690,0,0.12905,0
+varied,macaroni2,test,clean,Normal/0303,0,0.14045,0
+varied,macaroni2,test,clean,Normal/0237,0,0.11217,0
+varied,macaroni2,test,clean,Normal/0394,0,0.16712,0
+varied,macaroni2,test,clean,Normal/0214,0,0.12898,0
+varied,macaroni2,test,clean,Normal/0985,0,0.13817,0
+varied,macaroni2,test,clean,Normal/0657,0,0.14151,0
+varied,macaroni2,test,clean,Normal/0377,0,0.16548,0
+varied,macaroni2,test,clean,Normal/0659,0,0.13044,0
+varied,macaroni2,test,clean,Normal/0514,0,0.11774,0
+varied,macaroni2,test,clean,Normal/0617,0,0.12911,0
+varied,macaroni2,test,clean,Normal/0725,0,0.11912,0
+varied,macaroni2,test,clean,Normal/0172,0,0.13195,0
+varied,macaroni2,test,clean,Normal/0996,0,0.13321,0
+varied,macaroni2,test,clean,Normal/0483,0,0.14561,0
+varied,macaroni2,test,clean,Normal/0654,0,0.13251,0
+varied,macaroni2,test,clean,Normal/0400,0,0.12047,0
+varied,macaroni2,test,clean,Normal/0469,0,0.11333,0
+varied,macaroni2,test,clean,Normal/0525,0,0.11588,0
+varied,macaroni2,test,clean,Normal/0170,0,0.13673,0
+varied,macaroni2,test,clean,Normal/0631,0,0.13327,0
+varied,macaroni2,test,clean,Normal/0685,0,0.15461,0
+varied,macaroni2,test,clean,Normal/0320,0,0.139,0
+varied,macaroni2,test,clean,Normal/0869,0,0.13049,0
+varied,macaroni2,test,clean,Normal/0423,0,0.11963,0
+varied,macaroni2,test,clean,Normal/0417,0,0.12591,0
+varied,macaroni2,test,clean,Normal/0751,0,0.12096,0
+varied,macaroni2,test,clean,Normal/0764,0,0.13832,0
+varied,macaroni2,test,clean,Normal/0967,0,0.11963,0
+varied,macaroni2,test,clean,Normal/0730,0,0.16602,0
+varied,macaroni2,test,clean,Normal/0306,0,0.14899,0
+varied,macaroni2,test,clean,Normal/0011,0,0.183,0
+varied,macaroni2,test,clean,Normal/0215,0,0.15032,0
+varied,macaroni2,test,clean,Normal/0159,0,0.1525,0
+varied,macaroni2,test,clean,Normal/0629,0,0.13982,0
+varied,macaroni2,test,clean,Normal/0694,0,0.13391,0
+varied,macaroni2,test,clean,Normal/0518,0,0.12636,0
+varied,macaroni2,test,clean,Normal/0026,0,0.13411,0
+varied,macaroni2,test,clean,Normal/0844,0,0.13786,0
+varied,macaroni2,test,clean,Normal/0953,0,0.12414,0
+varied,macaroni2,test,clean,Normal/0900,0,0.12995,0
+varied,macaroni2,test,clean,Normal/0402,0,0.15392,0
+varied,macaroni2,test,clean,Normal/0621,0,0.12955,0
+varied,macaroni2,test,clean,Normal/0294,0,0.15269,0
+varied,macaroni2,test,clean,Normal/0016,0,0.14316,0
+varied,macaroni2,test,clean,Normal/0046,0,0.1229,0
+varied,macaroni2,test,clean,Normal/0705,0,0.12972,0
+varied,macaroni2,test,clean,Normal/0208,0,0.13039,0
+varied,macaroni2,test,clean,Normal/0674,0,0.16017,0
+varied,macaroni2,test,clean,Normal/0427,0,0.12262,0
+varied,macaroni2,test,clean,Normal/0552,0,0.12819,0
+varied,macaroni2,test,clean,Normal/0804,0,0.12706,0
+varied,macaroni2,test,clean,Normal/0333,0,0.1388,0
+varied,macaroni2,test,clean,Normal/0027,0,0.13083,0
+varied,macaroni2,test,clean,Normal/0100,0,0.13721,0
+varied,macaroni2,test,clean,Normal/0800,0,0.11781,0
+varied,macaroni2,test,clean,Normal/0923,0,0.15608,0
+varied,macaroni2,test,clean,Normal/0755,0,0.12618,0
+varied,macaroni2,test,clean,Normal/0013,0,0.15406,0
+varied,macaroni2,test,clean,Normal/0297,0,0.1194,0
+varied,macaroni2,test,clean,Normal/0768,0,0.11611,0
+varied,macaroni2,test,clean,Normal/0457,0,0.13701,0
+varied,macaroni2,test,clean,Normal/0520,0,0.13163,0
+varied,macaroni2,test,clean,Normal/0952,0,0.13962,0
+varied,macaroni2,test,clean,Normal/0871,0,0.14023,0
+varied,macaroni2,test,clean,Normal/0811,0,0.13629,0
+varied,macaroni2,test,clean,Normal/0174,0,0.1211,0
+varied,macaroni2,test,clean,Normal/0648,0,0.14943,0
+varied,macaroni2,test,clean,Normal/0261,0,0.14507,0
+varied,macaroni2,test,clean,Normal/0784,0,0.13164,0
+varied,macaroni2,test,clean,Normal/0935,0,0.16353,0
+varied,macaroni2,test,clean,Normal/0286,0,0.17362,0
+varied,macaroni2,test,clean,Normal/0779,0,0.1242,0
+varied,macaroni2,test,clean,Normal/0363,0,0.14237,0
+varied,macaroni2,test,clean,Normal/0619,0,0.14746,0
+varied,macaroni2,test,clean,Normal/0024,0,0.13289,0
+varied,macaroni2,test,clean,Normal/0735,0,0.1302,0
+varied,macaroni2,test,clean,Normal/0688,0,0.12511,0
+varied,macaroni2,test,clean,Normal/0796,0,0.14547,0
+varied,macaroni2,test,clean,Normal/0178,0,0.18088,0
+varied,macaroni2,test,clean,Normal/0797,0,0.1207,0
+varied,macaroni2,test,clean,Normal/0920,0,0.14636,0
+varied,macaroni2,test,clean,Normal/0479,0,0.12199,0
+varied,macaroni2,test,clean,Normal/0684,0,0.13084,0
+varied,macaroni2,test,clean,Normal/0739,0,0.12218,0
+varied,macaroni2,test,clean,Normal/0569,0,0.14522,0
+varied,macaroni2,test,clean,Normal/0196,0,0.12368,0
+varied,macaroni2,test,clean,Normal/0892,0,0.12902,0
+varied,macaroni2,test,clean,Normal/0964,0,0.15083,0
+varied,macaroni2,test,clean,Normal/0187,0,0.15725,0
+varied,macaroni2,test,clean,Normal/0488,0,0.12297,0
+varied,macaroni2,test,clean,Normal/0994,0,0.16402,0
+varied,macaroni2,test,clean,Normal/0545,0,0.1642,0
+varied,macaroni2,test,clean,Normal/0615,0,0.12686,0
+varied,macaroni2,test,clean,Normal/0974,0,0.13166,0
+varied,macaroni2,test,clean,Normal/0490,0,0.12949,0
+varied,macaroni2,test,clean,Normal/0168,0,0.11665,0
+varied,macaroni2,test,clean,Anomaly/000,1,0.18663,0
+varied,macaroni2,test,clean,Anomaly/001,1,0.18676,0
+varied,macaroni2,test,clean,Anomaly/002,1,0.18236,0
+varied,macaroni2,test,clean,Anomaly/003,1,0.14276,0
+varied,macaroni2,test,clean,Anomaly/004,1,0.20458,0
+varied,macaroni2,test,clean,Anomaly/005,1,0.13889,0
+varied,macaroni2,test,clean,Anomaly/006,1,0.1647,0
+varied,macaroni2,test,clean,Anomaly/007,1,0.18739,0
+varied,macaroni2,test,clean,Anomaly/008,1,0.18903,0
+varied,macaroni2,test,clean,Anomaly/009,1,0.18339,0
+varied,macaroni2,test,clean,Anomaly/010,1,0.15574,0
+varied,macaroni2,test,clean,Anomaly/011,1,0.13379,0
+varied,macaroni2,test,clean,Anomaly/012,1,0.16973,0
+varied,macaroni2,test,clean,Anomaly/013,1,0.1803,0
+varied,macaroni2,test,clean,Anomaly/014,1,0.14603,0
+varied,macaroni2,test,clean,Anomaly/015,1,0.1628,0
+varied,macaroni2,test,clean,Anomaly/016,1,0.17878,0
+varied,macaroni2,test,clean,Anomaly/017,1,0.14899,0
+varied,macaroni2,test,clean,Anomaly/018,1,0.15378,0
+varied,macaroni2,test,clean,Anomaly/019,1,0.12534,0
+varied,macaroni2,test,clean,Anomaly/020,1,0.14037,0
+varied,macaroni2,test,clean,Anomaly/021,1,0.14277,0
+varied,macaroni2,test,clean,Anomaly/022,1,0.14862,0
+varied,macaroni2,test,clean,Anomaly/023,1,0.15189,0
+varied,macaroni2,test,clean,Anomaly/024,1,0.15018,0
+varied,macaroni2,test,clean,Anomaly/025,1,0.1733,0
+varied,macaroni2,test,clean,Anomaly/026,1,0.13861,0
+varied,macaroni2,test,clean,Anomaly/027,1,0.1709,0
+varied,macaroni2,test,clean,Anomaly/028,1,0.12966,0
+varied,macaroni2,test,clean,Anomaly/029,1,0.16447,0
+varied,macaroni2,test,clean,Anomaly/030,1,0.20669,0
+varied,macaroni2,test,clean,Anomaly/031,1,0.14462,0
+varied,macaroni2,test,clean,Anomaly/032,1,0.14568,0
+varied,macaroni2,test,clean,Anomaly/033,1,0.23378,0
+varied,macaroni2,test,clean,Anomaly/034,1,0.11927,0
+varied,macaroni2,test,clean,Anomaly/035,1,0.1843,0
+varied,macaroni2,test,clean,Anomaly/036,1,0.16331,0
+varied,macaroni2,test,clean,Anomaly/037,1,0.19912,0
+varied,macaroni2,test,clean,Anomaly/038,1,0.15943,0
+varied,macaroni2,test,clean,Anomaly/039,1,0.15494,0
+varied,macaroni2,test,clean,Anomaly/040,1,0.15806,0
+varied,macaroni2,test,clean,Anomaly/041,1,0.13334,0
+varied,macaroni2,test,clean,Anomaly/042,1,0.13178,0
+varied,macaroni2,test,clean,Anomaly/043,1,0.19237,0
+varied,macaroni2,test,clean,Anomaly/044,1,0.14098,0
+varied,macaroni2,test,clean,Anomaly/045,1,0.12743,0
+varied,macaroni2,test,clean,Anomaly/046,1,0.14401,0
+varied,macaroni2,test,clean,Anomaly/047,1,0.16111,0
+varied,macaroni2,test,clean,Anomaly/048,1,0.1348,0
+varied,macaroni2,test,clean,Anomaly/049,1,0.16043,0
+varied,macaroni2,test,clean,Anomaly/050,1,0.12744,0
+varied,macaroni2,test,clean,Anomaly/051,1,0.12855,0
+varied,macaroni2,test,clean,Anomaly/052,1,0.13585,0
+varied,macaroni2,test,clean,Anomaly/053,1,0.13735,0
+varied,macaroni2,test,clean,Anomaly/054,1,0.14151,0
+varied,macaroni2,test,clean,Anomaly/055,1,0.16736,0
+varied,macaroni2,test,clean,Anomaly/056,1,0.13884,0
+varied,macaroni2,test,clean,Anomaly/057,1,0.14498,0
+varied,macaroni2,test,clean,Anomaly/058,1,0.12986,0
+varied,macaroni2,test,clean,Anomaly/059,1,0.14334,0
+varied,macaroni2,test,clean,Anomaly/060,1,0.14654,0
+varied,macaroni2,test,clean,Anomaly/061,1,0.14455,0
+varied,macaroni2,test,clean,Anomaly/062,1,0.13209,0
+varied,macaroni2,test,clean,Anomaly/063,1,0.13102,0
+varied,macaroni2,test,clean,Anomaly/064,1,0.13177,0
+varied,macaroni2,test,clean,Anomaly/065,1,0.14638,0
+varied,macaroni2,test,clean,Anomaly/066,1,0.15278,0
+varied,macaroni2,test,clean,Anomaly/067,1,0.1229,0
+varied,macaroni2,test,clean,Anomaly/068,1,0.13591,0
+varied,macaroni2,test,clean,Anomaly/069,1,0.12271,0
+varied,macaroni2,test,clean,Anomaly/070,1,0.16513,0
+varied,macaroni2,test,clean,Anomaly/071,1,0.20658,0
+varied,macaroni2,test,clean,Anomaly/072,1,0.14465,0
+varied,macaroni2,test,clean,Anomaly/073,1,0.14132,0
+varied,macaroni2,test,clean,Anomaly/074,1,0.13418,0
+varied,macaroni2,test,clean,Anomaly/075,1,0.15896,0
+varied,macaroni2,test,clean,Anomaly/076,1,0.1442,0
+varied,macaroni2,test,clean,Anomaly/077,1,0.17215,0
+varied,macaroni2,test,clean,Anomaly/078,1,0.16678,0
+varied,macaroni2,test,clean,Anomaly/079,1,0.15573,0
+varied,macaroni2,test,clean,Anomaly/080,1,0.15594,0
+varied,macaroni2,test,clean,Anomaly/081,1,0.16822,0
+varied,macaroni2,test,clean,Anomaly/082,1,0.19434,0
+varied,macaroni2,test,clean,Anomaly/083,1,0.16171,0
+varied,macaroni2,test,clean,Anomaly/084,1,0.16177,0
+varied,macaroni2,test,clean,Anomaly/085,1,0.18329,0
+varied,macaroni2,test,clean,Anomaly/086,1,0.16044,0
+varied,macaroni2,test,clean,Anomaly/087,1,0.16227,0
+varied,macaroni2,test,clean,Anomaly/088,1,0.16352,0
+varied,macaroni2,test,clean,Anomaly/089,1,0.18091,0
+varied,macaroni2,test,clean,Anomaly/090,1,0.20707,0
+varied,macaroni2,test,clean,Anomaly/091,1,0.19682,0
+varied,macaroni2,test,clean,Anomaly/092,1,0.15396,0
+varied,macaroni2,test,clean,Anomaly/093,1,0.18133,0
+varied,macaroni2,test,clean,Anomaly/094,1,0.18963,0
+varied,macaroni2,test,clean,Anomaly/095,1,0.15929,0
+varied,macaroni2,test,clean,Anomaly/096,1,0.16404,0
+varied,macaroni2,test,clean,Anomaly/097,1,0.18774,0
+varied,macaroni2,test,clean,Anomaly/098,1,0.16826,0
+varied,macaroni2,test,clean,Anomaly/099,1,0.14182,0
+plain,macaroni2,test,darker,Normal/0790,0,0.11724,0
+plain,macaroni2,test,darker,Normal/0690,0,0.11677,0
+plain,macaroni2,test,darker,Normal/0394,0,0.15023,0
+plain,macaroni2,test,darker,Normal/0377,0,0.14237,0
+plain,macaroni2,test,darker,Normal/0617,0,0.12855,0
+plain,macaroni2,test,darker,Normal/0483,0,0.13708,0
+plain,macaroni2,test,darker,Normal/0469,0,0.11722,0
+plain,macaroni2,test,darker,Normal/0631,0,0.12906,0
+plain,macaroni2,test,darker,Normal/0423,0,0.11477,0
+plain,macaroni2,test,darker,Normal/0764,0,0.1396,0
+plain,macaroni2,test,darker,Normal/0011,0,0.15504,0
+plain,macaroni2,test,darker,Normal/0629,0,0.13493,0
+plain,macaroni2,test,darker,Normal/0026,0,0.13907,0
+plain,macaroni2,test,darker,Normal/0402,0,0.13991,0
+plain,macaroni2,test,darker,Normal/0016,0,0.15504,0
+plain,macaroni2,test,darker,Normal/0674,0,0.15969,0
+plain,macaroni2,test,darker,Normal/0804,0,0.12015,0
+plain,macaroni2,test,darker,Normal/0800,0,0.11211,0
+plain,macaroni2,test,darker,Normal/0013,0,0.1564,0
+plain,macaroni2,test,darker,Normal/0457,0,0.13271,0
+plain,macaroni2,test,darker,Normal/0811,0,0.13232,0
+plain,macaroni2,test,darker,Normal/0261,0,0.13645,0
+plain,macaroni2,test,darker,Normal/0779,0,0.11488,0
+plain,macaroni2,test,darker,Normal/0024,0,0.1279,0
+plain,macaroni2,test,darker,Normal/0796,0,0.16038,0
+plain,macaroni2,test,darker,Normal/0479,0,0.11668,0
+plain,macaroni2,test,darker,Normal/0569,0,0.12824,0
+plain,macaroni2,test,darker,Normal/0187,0,0.14792,0
+plain,macaroni2,test,darker,Normal/0545,0,0.15871,0
+plain,macaroni2,test,darker,Normal/0168,0,0.10268,0
+plain,macaroni2,test,darker,Anomaly/000,1,0.1955,0
+plain,macaroni2,test,darker,Anomaly/003,1,0.14099,0
+plain,macaroni2,test,darker,Anomaly/006,1,0.16868,0
+plain,macaroni2,test,darker,Anomaly/010,1,0.14598,0
+plain,macaroni2,test,darker,Anomaly/013,1,0.1739,0
+plain,macaroni2,test,darker,Anomaly/017,1,0.13555,0
+plain,macaroni2,test,darker,Anomaly/020,1,0.14339,0
+plain,macaroni2,test,darker,Anomaly/023,1,0.1388,0
+plain,macaroni2,test,darker,Anomaly/027,1,0.17009,0
+plain,macaroni2,test,darker,Anomaly/030,1,0.19315,0
+plain,macaroni2,test,darker,Anomaly/034,1,0.11977,0
+plain,macaroni2,test,darker,Anomaly/037,1,0.17512,0
+plain,macaroni2,test,darker,Anomaly/040,1,0.17203,0
+plain,macaroni2,test,darker,Anomaly/044,1,0.13964,0
+plain,macaroni2,test,darker,Anomaly/047,1,0.16719,0
+plain,macaroni2,test,darker,Anomaly/051,1,0.13932,0
+plain,macaroni2,test,darker,Anomaly/054,1,0.1359,0
+plain,macaroni2,test,darker,Anomaly/058,1,0.12552,0
+plain,macaroni2,test,darker,Anomaly/061,1,0.13639,0
+plain,macaroni2,test,darker,Anomaly/064,1,0.12234,0
+plain,macaroni2,test,darker,Anomaly/068,1,0.1275,0
+plain,macaroni2,test,darker,Anomaly/071,1,0.22045,0
+plain,macaroni2,test,darker,Anomaly/075,1,0.16774,0
+plain,macaroni2,test,darker,Anomaly/078,1,0.17526,0
+plain,macaroni2,test,darker,Anomaly/081,1,0.16476,0
+plain,macaroni2,test,darker,Anomaly/085,1,0.1751,0
+plain,macaroni2,test,darker,Anomaly/088,1,0.17179,0
+plain,macaroni2,test,darker,Anomaly/092,1,0.15971,0
+plain,macaroni2,test,darker,Anomaly/095,1,0.17021,0
+plain,macaroni2,test,darker,Anomaly/099,1,0.14246,0
+varied,macaroni2,test,darker,Normal/0790,0,0.11485,0
+varied,macaroni2,test,darker,Normal/0690,0,0.12788,0
+varied,macaroni2,test,darker,Normal/0394,0,0.15396,0
+varied,macaroni2,test,darker,Normal/0377,0,0.16287,0
+varied,macaroni2,test,darker,Normal/0617,0,0.13221,0
+varied,macaroni2,test,darker,Normal/0483,0,0.13797,0
+varied,macaroni2,test,darker,Normal/0469,0,0.11514,0
+varied,macaroni2,test,darker,Normal/0631,0,0.13213,0
+varied,macaroni2,test,darker,Normal/0423,0,0.12081,0
+varied,macaroni2,test,darker,Normal/0764,0,0.13557,0
+varied,macaroni2,test,darker,Normal/0011,0,0.14667,0
+varied,macaroni2,test,darker,Normal/0629,0,0.13596,0
+varied,macaroni2,test,darker,Normal/0026,0,0.13556,0
+varied,macaroni2,test,darker,Normal/0402,0,0.15655,0
+varied,macaroni2,test,darker,Normal/0016,0,0.15466,0
+varied,macaroni2,test,darker,Normal/0674,0,0.16034,0
+varied,macaroni2,test,darker,Normal/0804,0,0.12725,0
+varied,macaroni2,test,darker,Normal/0800,0,0.12078,0
+varied,macaroni2,test,darker,Normal/0013,0,0.15526,0
+varied,macaroni2,test,darker,Normal/0457,0,0.13487,0
+varied,macaroni2,test,darker,Normal/0811,0,0.14044,0
+varied,macaroni2,test,darker,Normal/0261,0,0.14186,0
+varied,macaroni2,test,darker,Normal/0779,0,0.12653,0
+varied,macaroni2,test,darker,Normal/0024,0,0.13448,0
+varied,macaroni2,test,darker,Normal/0796,0,0.14583,0
+varied,macaroni2,test,darker,Normal/0479,0,0.12428,0
+varied,macaroni2,test,darker,Normal/0569,0,0.14108,0
+varied,macaroni2,test,darker,Normal/0187,0,0.14681,0
+varied,macaroni2,test,darker,Normal/0545,0,0.15971,0
+varied,macaroni2,test,darker,Normal/0168,0,0.11543,0
+varied,macaroni2,test,darker,Anomaly/000,1,0.18657,0
+varied,macaroni2,test,darker,Anomaly/003,1,0.14778,0
+varied,macaroni2,test,darker,Anomaly/006,1,0.16452,0
+varied,macaroni2,test,darker,Anomaly/010,1,0.15015,0
+varied,macaroni2,test,darker,Anomaly/013,1,0.17348,0
+varied,macaroni2,test,darker,Anomaly/017,1,0.13797,0
+varied,macaroni2,test,darker,Anomaly/020,1,0.14434,0
+varied,macaroni2,test,darker,Anomaly/023,1,0.14506,0
+varied,macaroni2,test,darker,Anomaly/027,1,0.16721,0
+varied,macaroni2,test,darker,Anomaly/030,1,0.2244,0
+varied,macaroni2,test,darker,Anomaly/034,1,0.11898,0
+varied,macaroni2,test,darker,Anomaly/037,1,0.18892,0
+varied,macaroni2,test,darker,Anomaly/040,1,0.16096,0
+varied,macaroni2,test,darker,Anomaly/044,1,0.14406,0
+varied,macaroni2,test,darker,Anomaly/047,1,0.16573,0
+varied,macaroni2,test,darker,Anomaly/051,1,0.13852,0
+varied,macaroni2,test,darker,Anomaly/054,1,0.14275,0
+varied,macaroni2,test,darker,Anomaly/058,1,0.13264,0
+varied,macaroni2,test,darker,Anomaly/061,1,0.14812,0
+varied,macaroni2,test,darker,Anomaly/064,1,0.13138,0
+varied,macaroni2,test,darker,Anomaly/068,1,0.13542,0
+varied,macaroni2,test,darker,Anomaly/071,1,0.21469,0
+varied,macaroni2,test,darker,Anomaly/075,1,0.16985,0
+varied,macaroni2,test,darker,Anomaly/078,1,0.17269,0
+varied,macaroni2,test,darker,Anomaly/081,1,0.16957,0
+varied,macaroni2,test,darker,Anomaly/085,1,0.18243,0
+varied,macaroni2,test,darker,Anomaly/088,1,0.16235,0
+varied,macaroni2,test,darker,Anomaly/092,1,0.15278,0
+varied,macaroni2,test,darker,Anomaly/095,1,0.16854,0
+varied,macaroni2,test,darker,Anomaly/099,1,0.14167,0
+plain,macaroni2,test,brighter,Normal/0790,0,0.1257,0
+plain,macaroni2,test,brighter,Normal/0690,0,0.12613,0
+plain,macaroni2,test,brighter,Normal/0394,0,0.16178,0
+plain,macaroni2,test,brighter,Normal/0377,0,0.14364,0
+plain,macaroni2,test,brighter,Normal/0617,0,0.12826,0
+plain,macaroni2,test,brighter,Normal/0483,0,0.14693,0
+plain,macaroni2,test,brighter,Normal/0469,0,0.11348,0
+plain,macaroni2,test,brighter,Normal/0631,0,0.13239,0
+plain,macaroni2,test,brighter,Normal/0423,0,0.11551,0
+plain,macaroni2,test,brighter,Normal/0764,0,0.13077,0
+plain,macaroni2,test,brighter,Normal/0011,0,0.16571,0
+plain,macaroni2,test,brighter,Normal/0629,0,0.12926,0
+plain,macaroni2,test,brighter,Normal/0026,0,0.14029,0
+plain,macaroni2,test,brighter,Normal/0402,0,0.15072,0
+plain,macaroni2,test,brighter,Normal/0016,0,0.14231,0
+plain,macaroni2,test,brighter,Normal/0674,0,0.16579,0
+plain,macaroni2,test,brighter,Normal/0804,0,0.12352,0
+plain,macaroni2,test,brighter,Normal/0800,0,0.11873,0
+plain,macaroni2,test,brighter,Normal/0013,0,0.15543,0
+plain,macaroni2,test,brighter,Normal/0457,0,0.13344,0
+plain,macaroni2,test,brighter,Normal/0811,0,0.1351,0
+plain,macaroni2,test,brighter,Normal/0261,0,0.13778,0
+plain,macaroni2,test,brighter,Normal/0779,0,0.12377,0
+plain,macaroni2,test,brighter,Normal/0024,0,0.12466,0
+plain,macaroni2,test,brighter,Normal/0796,0,0.14869,0
+plain,macaroni2,test,brighter,Normal/0479,0,0.12072,0
+plain,macaroni2,test,brighter,Normal/0569,0,0.13712,0
+plain,macaroni2,test,brighter,Normal/0187,0,0.16445,0
+plain,macaroni2,test,brighter,Normal/0545,0,0.16,0
+plain,macaroni2,test,brighter,Normal/0168,0,0.10932,0
+plain,macaroni2,test,brighter,Anomaly/000,1,0.21129,0
+plain,macaroni2,test,brighter,Anomaly/003,1,0.12791,0
+plain,macaroni2,test,brighter,Anomaly/006,1,0.15847,0
+plain,macaroni2,test,brighter,Anomaly/010,1,0.11273,0
+plain,macaroni2,test,brighter,Anomaly/013,1,0.15663,0
+plain,macaroni2,test,brighter,Anomaly/017,1,0.12434,0
+plain,macaroni2,test,brighter,Anomaly/020,1,0.13062,0
+plain,macaroni2,test,brighter,Anomaly/023,1,0.12466,0
+plain,macaroni2,test,brighter,Anomaly/027,1,0.15679,0
+plain,macaroni2,test,brighter,Anomaly/030,1,0.17749,0
+plain,macaroni2,test,brighter,Anomaly/034,1,0.12751,0
+plain,macaroni2,test,brighter,Anomaly/037,1,0.18703,0
+plain,macaroni2,test,brighter,Anomaly/040,1,0.17149,0
+plain,macaroni2,test,brighter,Anomaly/044,1,0.1393,0
+plain,macaroni2,test,brighter,Anomaly/047,1,0.15249,0
+plain,macaroni2,test,brighter,Anomaly/051,1,0.13245,0
+plain,macaroni2,test,brighter,Anomaly/054,1,0.14066,0
+plain,macaroni2,test,brighter,Anomaly/058,1,0.13045,0
+plain,macaroni2,test,brighter,Anomaly/061,1,0.14011,0
+plain,macaroni2,test,brighter,Anomaly/064,1,0.11783,0
+plain,macaroni2,test,brighter,Anomaly/068,1,0.12874,0
+plain,macaroni2,test,brighter,Anomaly/071,1,0.21681,0
+plain,macaroni2,test,brighter,Anomaly/075,1,0.12838,0
+plain,macaroni2,test,brighter,Anomaly/078,1,0.15067,0
+plain,macaroni2,test,brighter,Anomaly/081,1,0.14669,0
+plain,macaroni2,test,brighter,Anomaly/085,1,0.16757,0
+plain,macaroni2,test,brighter,Anomaly/088,1,0.20166,0
+plain,macaroni2,test,brighter,Anomaly/092,1,0.16807,0
+plain,macaroni2,test,brighter,Anomaly/095,1,0.16617,0
+plain,macaroni2,test,brighter,Anomaly/099,1,0.13171,0
+varied,macaroni2,test,brighter,Normal/0790,0,0.1243,0
+varied,macaroni2,test,brighter,Normal/0690,0,0.13044,0
+varied,macaroni2,test,brighter,Normal/0394,0,0.1642,0
+varied,macaroni2,test,brighter,Normal/0377,0,0.15719,0
+varied,macaroni2,test,brighter,Normal/0617,0,0.13146,0
+varied,macaroni2,test,brighter,Normal/0483,0,0.146,0
+varied,macaroni2,test,brighter,Normal/0469,0,0.11152,0
+varied,macaroni2,test,brighter,Normal/0631,0,0.13852,0
+varied,macaroni2,test,brighter,Normal/0423,0,0.12093,0
+varied,macaroni2,test,brighter,Normal/0764,0,0.13106,0
+varied,macaroni2,test,brighter,Normal/0011,0,0.16089,0
+varied,macaroni2,test,brighter,Normal/0629,0,0.14068,0
+varied,macaroni2,test,brighter,Normal/0026,0,0.13715,0
+varied,macaroni2,test,brighter,Normal/0402,0,0.15371,0
+varied,macaroni2,test,brighter,Normal/0016,0,0.14203,0
+varied,macaroni2,test,brighter,Normal/0674,0,0.16242,0
+varied,macaroni2,test,brighter,Normal/0804,0,0.12376,0
+varied,macaroni2,test,brighter,Normal/0800,0,0.12015,0
+varied,macaroni2,test,brighter,Normal/0013,0,0.15759,0
+varied,macaroni2,test,brighter,Normal/0457,0,0.14218,0
+varied,macaroni2,test,brighter,Normal/0811,0,0.13872,0
+varied,macaroni2,test,brighter,Normal/0261,0,0.13866,0
+varied,macaroni2,test,brighter,Normal/0779,0,0.12422,0
+varied,macaroni2,test,brighter,Normal/0024,0,0.13101,0
+varied,macaroni2,test,brighter,Normal/0796,0,0.13769,0
+varied,macaroni2,test,brighter,Normal/0479,0,0.12514,0
+varied,macaroni2,test,brighter,Normal/0569,0,0.16943,0
+varied,macaroni2,test,brighter,Normal/0187,0,0.1656,0
+varied,macaroni2,test,brighter,Normal/0545,0,0.16108,0
+varied,macaroni2,test,brighter,Normal/0168,0,0.11529,0
+varied,macaroni2,test,brighter,Anomaly/000,1,0.20483,0
+varied,macaroni2,test,brighter,Anomaly/003,1,0.1329,0
+varied,macaroni2,test,brighter,Anomaly/006,1,0.16352,0
+varied,macaroni2,test,brighter,Anomaly/010,1,0.12935,0
+varied,macaroni2,test,brighter,Anomaly/013,1,0.15516,0
+varied,macaroni2,test,brighter,Anomaly/017,1,0.127,0
+varied,macaroni2,test,brighter,Anomaly/020,1,0.1288,0
+varied,macaroni2,test,brighter,Anomaly/023,1,0.13704,0
+varied,macaroni2,test,brighter,Anomaly/027,1,0.15704,0
+varied,macaroni2,test,brighter,Anomaly/030,1,0.19187,0
+varied,macaroni2,test,brighter,Anomaly/034,1,0.12688,0
+varied,macaroni2,test,brighter,Anomaly/037,1,0.19456,0
+varied,macaroni2,test,brighter,Anomaly/040,1,0.16874,0
+varied,macaroni2,test,brighter,Anomaly/044,1,0.13889,0
+varied,macaroni2,test,brighter,Anomaly/047,1,0.15075,0
+varied,macaroni2,test,brighter,Anomaly/051,1,0.12657,0
+varied,macaroni2,test,brighter,Anomaly/054,1,0.14748,0
+varied,macaroni2,test,brighter,Anomaly/058,1,0.13201,0
+varied,macaroni2,test,brighter,Anomaly/061,1,0.14791,0
+varied,macaroni2,test,brighter,Anomaly/064,1,0.13071,0
+varied,macaroni2,test,brighter,Anomaly/068,1,0.13732,0
+varied,macaroni2,test,brighter,Anomaly/071,1,0.2144,0
+varied,macaroni2,test,brighter,Anomaly/075,1,0.12614,0
+varied,macaroni2,test,brighter,Anomaly/078,1,0.14476,0
+varied,macaroni2,test,brighter,Anomaly/081,1,0.16058,0
+varied,macaroni2,test,brighter,Anomaly/085,1,0.17368,0
+varied,macaroni2,test,brighter,Anomaly/088,1,0.17434,0
+varied,macaroni2,test,brighter,Anomaly/092,1,0.16134,0
+varied,macaroni2,test,brighter,Anomaly/095,1,0.16423,0
+varied,macaroni2,test,brighter,Anomaly/099,1,0.13246,0
+plain,macaroni2,test,camera moved,Normal/0790,0,0.14842,0
+plain,macaroni2,test,camera moved,Normal/0690,0,0.12671,0
+plain,macaroni2,test,camera moved,Normal/0394,0,0.16165,0
+plain,macaroni2,test,camera moved,Normal/0377,0,0.12538,0
+plain,macaroni2,test,camera moved,Normal/0617,0,0.1242,0
+plain,macaroni2,test,camera moved,Normal/0483,0,0.23369,0
+plain,macaroni2,test,camera moved,Normal/0469,0,0.13585,0
+plain,macaroni2,test,camera moved,Normal/0631,0,0.12542,0
+plain,macaroni2,test,camera moved,Normal/0423,0,0.12173,0
+plain,macaroni2,test,camera moved,Normal/0764,0,0.14388,0
+plain,macaroni2,test,camera moved,Normal/0011,0,0.11617,0
+plain,macaroni2,test,camera moved,Normal/0629,0,0.11655,0
+plain,macaroni2,test,camera moved,Normal/0026,0,0.12288,0
+plain,macaroni2,test,camera moved,Normal/0402,0,0.15893,0
+plain,macaroni2,test,camera moved,Normal/0016,0,0.15164,0
+plain,macaroni2,test,camera moved,Normal/0674,0,0.17794,0
+plain,macaroni2,test,camera moved,Normal/0804,0,0.12313,0
+plain,macaroni2,test,camera moved,Normal/0800,0,0.13771,0
+plain,macaroni2,test,camera moved,Normal/0013,0,0.14504,0
+plain,macaroni2,test,camera moved,Normal/0457,0,0.1455,0
+plain,macaroni2,test,camera moved,Normal/0811,0,0.15975,0
+plain,macaroni2,test,camera moved,Normal/0261,0,0.1421,0
+plain,macaroni2,test,camera moved,Normal/0779,0,0.14022,0
+plain,macaroni2,test,camera moved,Normal/0024,0,0.12263,0
+plain,macaroni2,test,camera moved,Normal/0796,0,0.15451,0
+plain,macaroni2,test,camera moved,Normal/0479,0,0.11571,0
+plain,macaroni2,test,camera moved,Normal/0569,0,0.11736,0
+plain,macaroni2,test,camera moved,Normal/0187,0,0.17318,0
+plain,macaroni2,test,camera moved,Normal/0545,0,0.15736,0
+plain,macaroni2,test,camera moved,Normal/0168,0,0.11051,0
+plain,macaroni2,test,camera moved,Anomaly/000,1,0.19672,0
+plain,macaroni2,test,camera moved,Anomaly/003,1,0.13782,0
+plain,macaroni2,test,camera moved,Anomaly/006,1,0.20575,0
+plain,macaroni2,test,camera moved,Anomaly/010,1,0.15008,0
+plain,macaroni2,test,camera moved,Anomaly/013,1,0.18739,0
+plain,macaroni2,test,camera moved,Anomaly/017,1,0.22081,0
+plain,macaroni2,test,camera moved,Anomaly/020,1,0.1895,0
+plain,macaroni2,test,camera moved,Anomaly/023,1,0.13799,0
+plain,macaroni2,test,camera moved,Anomaly/027,1,0.20015,0
+plain,macaroni2,test,camera moved,Anomaly/030,1,0.17256,0
+plain,macaroni2,test,camera moved,Anomaly/034,1,0.13268,0
+plain,macaroni2,test,camera moved,Anomaly/037,1,0.18544,0
+plain,macaroni2,test,camera moved,Anomaly/040,1,0.16621,0
+plain,macaroni2,test,camera moved,Anomaly/044,1,0.15409,0
+plain,macaroni2,test,camera moved,Anomaly/047,1,0.15551,0
+plain,macaroni2,test,camera moved,Anomaly/051,1,0.14116,0
+plain,macaroni2,test,camera moved,Anomaly/054,1,0.11978,0
+plain,macaroni2,test,camera moved,Anomaly/058,1,0.12279,0
+plain,macaroni2,test,camera moved,Anomaly/061,1,0.1687,0
+plain,macaroni2,test,camera moved,Anomaly/064,1,0.1402,0
+plain,macaroni2,test,camera moved,Anomaly/068,1,0.15265,0
+plain,macaroni2,test,camera moved,Anomaly/071,1,0.22912,0
+plain,macaroni2,test,camera moved,Anomaly/075,1,0.14487,0
+plain,macaroni2,test,camera moved,Anomaly/078,1,0.16204,0
+plain,macaroni2,test,camera moved,Anomaly/081,1,0.15978,0
+plain,macaroni2,test,camera moved,Anomaly/085,1,0.17179,0
+plain,macaroni2,test,camera moved,Anomaly/088,1,0.167,0
+plain,macaroni2,test,camera moved,Anomaly/092,1,0.15564,0
+plain,macaroni2,test,camera moved,Anomaly/095,1,0.18559,0
+plain,macaroni2,test,camera moved,Anomaly/099,1,0.15458,0
+varied,macaroni2,test,camera moved,Normal/0790,0,0.17131,0
+varied,macaroni2,test,camera moved,Normal/0690,0,0.13054,0
+varied,macaroni2,test,camera moved,Normal/0394,0,0.16803,0
+varied,macaroni2,test,camera moved,Normal/0377,0,0.11995,0
+varied,macaroni2,test,camera moved,Normal/0617,0,0.12389,0
+varied,macaroni2,test,camera moved,Normal/0483,0,0.25793,0
+varied,macaroni2,test,camera moved,Normal/0469,0,0.15368,0
+varied,macaroni2,test,camera moved,Normal/0631,0,0.12779,0
+varied,macaroni2,test,camera moved,Normal/0423,0,0.1243,0
+varied,macaroni2,test,camera moved,Normal/0764,0,0.1421,0
+varied,macaroni2,test,camera moved,Normal/0011,0,0.12357,0
+varied,macaroni2,test,camera moved,Normal/0629,0,0.11769,0
+varied,macaroni2,test,camera moved,Normal/0026,0,0.12585,0
+varied,macaroni2,test,camera moved,Normal/0402,0,0.17876,0
+varied,macaroni2,test,camera moved,Normal/0016,0,0.14764,0
+varied,macaroni2,test,camera moved,Normal/0674,0,0.18193,0
+varied,macaroni2,test,camera moved,Normal/0804,0,0.12596,0
+varied,macaroni2,test,camera moved,Normal/0800,0,0.13964,0
+varied,macaroni2,test,camera moved,Normal/0013,0,0.14781,0
+varied,macaroni2,test,camera moved,Normal/0457,0,0.15032,0
+varied,macaroni2,test,camera moved,Normal/0811,0,0.15634,0
+varied,macaroni2,test,camera moved,Normal/0261,0,0.14115,0
+varied,macaroni2,test,camera moved,Normal/0779,0,0.14298,0
+varied,macaroni2,test,camera moved,Normal/0024,0,0.12402,0
+varied,macaroni2,test,camera moved,Normal/0796,0,0.13958,0
+varied,macaroni2,test,camera moved,Normal/0479,0,0.11723,0
+varied,macaroni2,test,camera moved,Normal/0569,0,0.12096,0
+varied,macaroni2,test,camera moved,Normal/0187,0,0.18335,0
+varied,macaroni2,test,camera moved,Normal/0545,0,0.15255,0
+varied,macaroni2,test,camera moved,Normal/0168,0,0.11459,0
+varied,macaroni2,test,camera moved,Anomaly/000,1,0.1938,0
+varied,macaroni2,test,camera moved,Anomaly/003,1,0.15417,0
+varied,macaroni2,test,camera moved,Anomaly/006,1,0.19738,0
+varied,macaroni2,test,camera moved,Anomaly/010,1,0.1555,0
+varied,macaroni2,test,camera moved,Anomaly/013,1,0.18256,0
+varied,macaroni2,test,camera moved,Anomaly/017,1,0.22705,0
+varied,macaroni2,test,camera moved,Anomaly/020,1,0.1948,0
+varied,macaroni2,test,camera moved,Anomaly/023,1,0.14352,0
+varied,macaroni2,test,camera moved,Anomaly/027,1,0.20509,0
+varied,macaroni2,test,camera moved,Anomaly/030,1,0.1898,0
+varied,macaroni2,test,camera moved,Anomaly/034,1,0.13778,0
+varied,macaroni2,test,camera moved,Anomaly/037,1,0.19205,0
+varied,macaroni2,test,camera moved,Anomaly/040,1,0.15607,0
+varied,macaroni2,test,camera moved,Anomaly/044,1,0.1797,0
+varied,macaroni2,test,camera moved,Anomaly/047,1,0.16073,0
+varied,macaroni2,test,camera moved,Anomaly/051,1,0.13379,0
+varied,macaroni2,test,camera moved,Anomaly/054,1,0.11917,0
+varied,macaroni2,test,camera moved,Anomaly/058,1,0.13157,0
+varied,macaroni2,test,camera moved,Anomaly/061,1,0.16313,0
+varied,macaroni2,test,camera moved,Anomaly/064,1,0.14343,0
+varied,macaroni2,test,camera moved,Anomaly/068,1,0.16117,0
+varied,macaroni2,test,camera moved,Anomaly/071,1,0.22383,0
+varied,macaroni2,test,camera moved,Anomaly/075,1,0.14688,0
+varied,macaroni2,test,camera moved,Anomaly/078,1,0.16195,0
+varied,macaroni2,test,camera moved,Anomaly/081,1,0.16982,0
+varied,macaroni2,test,camera moved,Anomaly/085,1,0.17086,0
+varied,macaroni2,test,camera moved,Anomaly/088,1,0.14697,0
+varied,macaroni2,test,camera moved,Anomaly/092,1,0.14735,0
+varied,macaroni2,test,camera moved,Anomaly/095,1,0.19459,0
+varied,macaroni2,test,camera moved,Anomaly/099,1,0.16415,0
