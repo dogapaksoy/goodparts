@@ -1,0 +1,741 @@
+setup,part,role,condition,image,defect,score,refused
+plain,pipe_fryum,calibration,clean,Normal/285,0,0.14567,0
+plain,pipe_fryum,calibration,clean,Normal/171,0,0.17534,0
+plain,pipe_fryum,calibration,clean,Normal/438,0,0.11353,0
+plain,pipe_fryum,calibration,clean,Normal/188,0,0.12638,0
+plain,pipe_fryum,calibration,clean,Normal/173,0,0.10275,0
+plain,pipe_fryum,calibration,clean,Normal/176,0,0.12411,0
+plain,pipe_fryum,calibration,clean,Normal/155,0,0.16045,0
+plain,pipe_fryum,calibration,clean,Normal/421,0,0.14141,0
+plain,pipe_fryum,calibration,clean,Normal/371,0,0.11898,0
+plain,pipe_fryum,calibration,clean,Normal/149,0,0.13934,0
+plain,pipe_fryum,calibration,clean,Normal/054,0,0.13745,0
+plain,pipe_fryum,calibration,clean,Normal/075,0,0.1095,0
+plain,pipe_fryum,calibration,clean,Normal/450,0,0.14384,0
+plain,pipe_fryum,calibration,clean,Normal/079,0,0.1246,0
+plain,pipe_fryum,calibration,clean,Normal/152,0,0.14773,0
+plain,pipe_fryum,calibration,clean,Normal/069,0,0.14428,0
+plain,pipe_fryum,calibration,clean,Normal/000,0,0.11892,0
+plain,pipe_fryum,calibration,clean,Normal/347,0,0.13223,0
+plain,pipe_fryum,calibration,clean,Normal/388,0,0.14782,0
+plain,pipe_fryum,calibration,clean,Normal/032,0,0.13149,0
+plain,pipe_fryum,calibration,clean,Normal/088,0,0.15498,0
+plain,pipe_fryum,calibration,clean,Normal/162,0,0.13003,0
+plain,pipe_fryum,calibration,clean,Normal/491,0,0.1519,0
+plain,pipe_fryum,calibration,clean,Normal/132,0,0.14459,0
+plain,pipe_fryum,calibration,clean,Normal/256,0,0.16763,0
+plain,pipe_fryum,calibration,clean,Normal/218,0,0.12649,0
+plain,pipe_fryum,calibration,clean,Normal/365,0,0.1321,0
+plain,pipe_fryum,calibration,clean,Normal/370,0,0.19597,0
+plain,pipe_fryum,calibration,clean,Normal/080,0,0.13134,0
+plain,pipe_fryum,calibration,clean,Normal/115,0,0.12318,0
+plain,pipe_fryum,calibration,clean,Normal/226,0,0.12728,0
+plain,pipe_fryum,calibration,clean,Normal/206,0,0.14021,0
+plain,pipe_fryum,calibration,clean,Normal/048,0,0.13615,0
+plain,pipe_fryum,calibration,clean,Normal/221,0,0.16128,0
+plain,pipe_fryum,calibration,clean,Normal/345,0,0.11866,0
+plain,pipe_fryum,calibration,clean,Normal/374,0,0.14513,0
+plain,pipe_fryum,calibration,clean,Normal/145,0,0.11276,0
+plain,pipe_fryum,calibration,clean,Normal/022,0,0.12324,0
+plain,pipe_fryum,calibration,clean,Normal/216,0,0.1617,0
+plain,pipe_fryum,calibration,clean,Normal/343,0,0.1484,0
+varied,pipe_fryum,calibration,clean,Normal/285,0,0.14611,0
+varied,pipe_fryum,calibration,clean,Normal/171,0,0.17893,0
+varied,pipe_fryum,calibration,clean,Normal/438,0,0.12992,0
+varied,pipe_fryum,calibration,clean,Normal/188,0,0.13007,0
+varied,pipe_fryum,calibration,clean,Normal/173,0,0.10833,0
+varied,pipe_fryum,calibration,clean,Normal/176,0,0.12604,0
+varied,pipe_fryum,calibration,clean,Normal/155,0,0.17285,0
+varied,pipe_fryum,calibration,clean,Normal/421,0,0.1388,0
+varied,pipe_fryum,calibration,clean,Normal/371,0,0.12987,0
+varied,pipe_fryum,calibration,clean,Normal/149,0,0.14793,0
+varied,pipe_fryum,calibration,clean,Normal/054,0,0.14803,0
+varied,pipe_fryum,calibration,clean,Normal/075,0,0.09887,0
+varied,pipe_fryum,calibration,clean,Normal/450,0,0.14307,0
+varied,pipe_fryum,calibration,clean,Normal/079,0,0.12719,0
+varied,pipe_fryum,calibration,clean,Normal/152,0,0.15736,0
+varied,pipe_fryum,calibration,clean,Normal/069,0,0.14569,0
+varied,pipe_fryum,calibration,clean,Normal/000,0,0.1202,0
+varied,pipe_fryum,calibration,clean,Normal/347,0,0.14486,0
+varied,pipe_fryum,calibration,clean,Normal/388,0,0.15212,0
+varied,pipe_fryum,calibration,clean,Normal/032,0,0.12652,0
+varied,pipe_fryum,calibration,clean,Normal/088,0,0.1578,0
+varied,pipe_fryum,calibration,clean,Normal/162,0,0.13146,0
+varied,pipe_fryum,calibration,clean,Normal/491,0,0.15935,0
+varied,pipe_fryum,calibration,clean,Normal/132,0,0.15042,0
+varied,pipe_fryum,calibration,clean,Normal/256,0,0.16903,0
+varied,pipe_fryum,calibration,clean,Normal/218,0,0.13035,0
+varied,pipe_fryum,calibration,clean,Normal/365,0,0.13698,0
+varied,pipe_fryum,calibration,clean,Normal/370,0,0.20056,0
+varied,pipe_fryum,calibration,clean,Normal/080,0,0.13,0
+varied,pipe_fryum,calibration,clean,Normal/115,0,0.12266,0
+varied,pipe_fryum,calibration,clean,Normal/226,0,0.13725,0
+varied,pipe_fryum,calibration,clean,Normal/206,0,0.14969,0
+varied,pipe_fryum,calibration,clean,Normal/048,0,0.14082,0
+varied,pipe_fryum,calibration,clean,Normal/221,0,0.16544,0
+varied,pipe_fryum,calibration,clean,Normal/345,0,0.12323,0
+varied,pipe_fryum,calibration,clean,Normal/374,0,0.14416,0
+varied,pipe_fryum,calibration,clean,Normal/145,0,0.11801,0
+varied,pipe_fryum,calibration,clean,Normal/022,0,0.1338,0
+varied,pipe_fryum,calibration,clean,Normal/216,0,0.16594,0
+varied,pipe_fryum,calibration,clean,Normal/343,0,0.15449,0
+varied,pipe_fryum,calibration,setup darker,Normal/285,0,0.15108,0
+varied,pipe_fryum,calibration,setup darker,Normal/171,0,0.17645,0
+varied,pipe_fryum,calibration,setup darker,Normal/438,0,0.11905,0
+varied,pipe_fryum,calibration,setup darker,Normal/188,0,0.14789,0
+varied,pipe_fryum,calibration,setup darker,Normal/173,0,0.11082,0
+varied,pipe_fryum,calibration,setup darker,Normal/176,0,0.12837,0
+varied,pipe_fryum,calibration,setup darker,Normal/155,0,0.16848,0
+varied,pipe_fryum,calibration,setup darker,Normal/421,0,0.14119,0
+varied,pipe_fryum,calibration,setup darker,Normal/371,0,0.12205,0
+varied,pipe_fryum,calibration,setup darker,Normal/149,0,0.14693,0
+varied,pipe_fryum,calibration,setup darker,Normal/054,0,0.14603,0
+varied,pipe_fryum,calibration,setup darker,Normal/075,0,0.10057,0
+varied,pipe_fryum,calibration,setup darker,Normal/450,0,0.13954,0
+varied,pipe_fryum,calibration,setup darker,Normal/079,0,0.12457,0
+varied,pipe_fryum,calibration,setup darker,Normal/152,0,0.15964,0
+varied,pipe_fryum,calibration,setup darker,Normal/069,0,0.13747,0
+varied,pipe_fryum,calibration,setup darker,Normal/000,0,0.11448,0
+varied,pipe_fryum,calibration,setup darker,Normal/347,0,0.14652,0
+varied,pipe_fryum,calibration,setup darker,Normal/388,0,0.15817,0
+varied,pipe_fryum,calibration,setup darker,Normal/032,0,0.1239,0
+varied,pipe_fryum,calibration,setup darker,Normal/088,0,0.15925,0
+varied,pipe_fryum,calibration,setup darker,Normal/162,0,0.1212,0
+varied,pipe_fryum,calibration,setup darker,Normal/491,0,0.15399,0
+varied,pipe_fryum,calibration,setup darker,Normal/132,0,0.14353,0
+varied,pipe_fryum,calibration,setup darker,Normal/256,0,0.1712,0
+varied,pipe_fryum,calibration,setup darker,Normal/218,0,0.1297,0
+varied,pipe_fryum,calibration,setup darker,Normal/365,0,0.13623,0
+varied,pipe_fryum,calibration,setup darker,Normal/370,0,0.2084,0
+varied,pipe_fryum,calibration,setup darker,Normal/080,0,0.13157,0
+varied,pipe_fryum,calibration,setup darker,Normal/115,0,0.12605,0
+varied,pipe_fryum,calibration,setup darker,Normal/226,0,0.13205,0
+varied,pipe_fryum,calibration,setup darker,Normal/206,0,0.13773,0
+varied,pipe_fryum,calibration,setup darker,Normal/048,0,0.14531,0
+varied,pipe_fryum,calibration,setup darker,Normal/221,0,0.17004,0
+varied,pipe_fryum,calibration,setup darker,Normal/345,0,0.11978,0
+varied,pipe_fryum,calibration,setup darker,Normal/374,0,0.14374,0
+varied,pipe_fryum,calibration,setup darker,Normal/145,0,0.11658,0
+varied,pipe_fryum,calibration,setup darker,Normal/022,0,0.13424,0
+varied,pipe_fryum,calibration,setup darker,Normal/216,0,0.16799,0
+varied,pipe_fryum,calibration,setup darker,Normal/343,0,0.15632,0
+varied,pipe_fryum,calibration,setup brighter,Normal/285,0,0.1414,0
+varied,pipe_fryum,calibration,setup brighter,Normal/171,0,0.18018,0
+varied,pipe_fryum,calibration,setup brighter,Normal/438,0,0.13427,0
+varied,pipe_fryum,calibration,setup brighter,Normal/188,0,0.14566,0
+varied,pipe_fryum,calibration,setup brighter,Normal/173,0,0.10787,0
+varied,pipe_fryum,calibration,setup brighter,Normal/176,0,0.12464,0
+varied,pipe_fryum,calibration,setup brighter,Normal/155,0,0.17019,0
+varied,pipe_fryum,calibration,setup brighter,Normal/421,0,0.14195,0
+varied,pipe_fryum,calibration,setup brighter,Normal/371,0,0.12289,0
+varied,pipe_fryum,calibration,setup brighter,Normal/149,0,0.14487,0
+varied,pipe_fryum,calibration,setup brighter,Normal/054,0,0.1495,0
+varied,pipe_fryum,calibration,setup brighter,Normal/075,0,0.09686,0
+varied,pipe_fryum,calibration,setup brighter,Normal/450,0,0.14228,0
+varied,pipe_fryum,calibration,setup brighter,Normal/079,0,0.12667,0
+varied,pipe_fryum,calibration,setup brighter,Normal/152,0,0.16269,0
+varied,pipe_fryum,calibration,setup brighter,Normal/069,0,0.14409,0
+varied,pipe_fryum,calibration,setup brighter,Normal/000,0,0.11934,0
+varied,pipe_fryum,calibration,setup brighter,Normal/347,0,0.14607,0
+varied,pipe_fryum,calibration,setup brighter,Normal/388,0,0.15323,0
+varied,pipe_fryum,calibration,setup brighter,Normal/032,0,0.12841,0
+varied,pipe_fryum,calibration,setup brighter,Normal/088,0,0.15799,0
+varied,pipe_fryum,calibration,setup brighter,Normal/162,0,0.12206,0
+varied,pipe_fryum,calibration,setup brighter,Normal/491,0,0.15755,0
+varied,pipe_fryum,calibration,setup brighter,Normal/132,0,0.1579,0
+varied,pipe_fryum,calibration,setup brighter,Normal/256,0,0.17152,0
+varied,pipe_fryum,calibration,setup brighter,Normal/218,0,0.12717,0
+varied,pipe_fryum,calibration,setup brighter,Normal/365,0,0.13774,0
+varied,pipe_fryum,calibration,setup brighter,Normal/370,0,0.20394,0
+varied,pipe_fryum,calibration,setup brighter,Normal/080,0,0.13941,0
+varied,pipe_fryum,calibration,setup brighter,Normal/115,0,0.1261,0
+varied,pipe_fryum,calibration,setup brighter,Normal/226,0,0.13889,0
+varied,pipe_fryum,calibration,setup brighter,Normal/206,0,0.15017,0
+varied,pipe_fryum,calibration,setup brighter,Normal/048,0,0.13906,0
+varied,pipe_fryum,calibration,setup brighter,Normal/221,0,0.16268,0
+varied,pipe_fryum,calibration,setup brighter,Normal/345,0,0.12395,0
+varied,pipe_fryum,calibration,setup brighter,Normal/374,0,0.14534,0
+varied,pipe_fryum,calibration,setup brighter,Normal/145,0,0.12453,0
+varied,pipe_fryum,calibration,setup brighter,Normal/022,0,0.13415,0
+varied,pipe_fryum,calibration,setup brighter,Normal/216,0,0.17226,0
+varied,pipe_fryum,calibration,setup brighter,Normal/343,0,0.15428,0
+varied,pipe_fryum,calibration,setup defocus,Normal/285,0,0.14582,1
+varied,pipe_fryum,calibration,setup defocus,Normal/171,0,0.16215,1
+varied,pipe_fryum,calibration,setup defocus,Normal/438,0,0.12751,1
+varied,pipe_fryum,calibration,setup defocus,Normal/188,0,0.13682,1
+varied,pipe_fryum,calibration,setup defocus,Normal/173,0,0.12292,1
+varied,pipe_fryum,calibration,setup defocus,Normal/176,0,0.15668,1
+varied,pipe_fryum,calibration,setup defocus,Normal/155,0,0.16036,1
+varied,pipe_fryum,calibration,setup defocus,Normal/421,0,0.13953,1
+varied,pipe_fryum,calibration,setup defocus,Normal/371,0,0.11634,1
+varied,pipe_fryum,calibration,setup defocus,Normal/149,0,0.15707,1
+varied,pipe_fryum,calibration,setup defocus,Normal/054,0,0.16039,1
+varied,pipe_fryum,calibration,setup defocus,Normal/075,0,0.11718,1
+varied,pipe_fryum,calibration,setup defocus,Normal/450,0,0.16721,1
+varied,pipe_fryum,calibration,setup defocus,Normal/079,0,0.12911,1
+varied,pipe_fryum,calibration,setup defocus,Normal/152,0,0.15529,1
+varied,pipe_fryum,calibration,setup defocus,Normal/069,0,0.11982,1
+varied,pipe_fryum,calibration,setup defocus,Normal/000,0,0.12716,1
+varied,pipe_fryum,calibration,setup defocus,Normal/347,0,0.13731,1
+varied,pipe_fryum,calibration,setup defocus,Normal/388,0,0.19457,1
+varied,pipe_fryum,calibration,setup defocus,Normal/032,0,0.1254,1
+varied,pipe_fryum,calibration,setup defocus,Normal/088,0,0.16768,1
+varied,pipe_fryum,calibration,setup defocus,Normal/162,0,0.13636,1
+varied,pipe_fryum,calibration,setup defocus,Normal/491,0,0.15973,1
+varied,pipe_fryum,calibration,setup defocus,Normal/132,0,0.17484,1
+varied,pipe_fryum,calibration,setup defocus,Normal/256,0,0.16899,1
+varied,pipe_fryum,calibration,setup defocus,Normal/218,0,0.15867,1
+varied,pipe_fryum,calibration,setup defocus,Normal/365,0,0.15744,1
+varied,pipe_fryum,calibration,setup defocus,Normal/370,0,0.15598,1
+varied,pipe_fryum,calibration,setup defocus,Normal/080,0,0.15789,1
+varied,pipe_fryum,calibration,setup defocus,Normal/115,0,0.15099,1
+varied,pipe_fryum,calibration,setup defocus,Normal/226,0,0.1233,1
+varied,pipe_fryum,calibration,setup defocus,Normal/206,0,0.15538,1
+varied,pipe_fryum,calibration,setup defocus,Normal/048,0,0.16152,1
+varied,pipe_fryum,calibration,setup defocus,Normal/221,0,0.15052,1
+varied,pipe_fryum,calibration,setup defocus,Normal/345,0,0.12704,1
+varied,pipe_fryum,calibration,setup defocus,Normal/374,0,0.1706,1
+varied,pipe_fryum,calibration,setup defocus,Normal/145,0,0.1306,1
+varied,pipe_fryum,calibration,setup defocus,Normal/022,0,0.14963,1
+varied,pipe_fryum,calibration,setup defocus,Normal/216,0,0.1734,1
+varied,pipe_fryum,calibration,setup defocus,Normal/343,0,0.14388,1
+plain,pipe_fryum,test,clean,Normal/023,0,0.15242,0
+plain,pipe_fryum,test,clean,Normal/352,0,0.17582,0
+plain,pipe_fryum,test,clean,Normal/104,0,0.15354,0
+plain,pipe_fryum,test,clean,Normal/337,0,0.14587,0
+plain,pipe_fryum,test,clean,Normal/213,0,0.12271,0
+plain,pipe_fryum,test,clean,Normal/276,0,0.11284,0
+plain,pipe_fryum,test,clean,Normal/402,0,0.11371,0
+plain,pipe_fryum,test,clean,Normal/166,0,0.14207,0
+plain,pipe_fryum,test,clean,Normal/013,0,0.13953,0
+plain,pipe_fryum,test,clean,Normal/050,0,0.12193,0
+plain,pipe_fryum,test,clean,Normal/400,0,0.18424,0
+plain,pipe_fryum,test,clean,Normal/461,0,0.13895,0
+plain,pipe_fryum,test,clean,Normal/377,0,0.1103,0
+plain,pipe_fryum,test,clean,Normal/006,0,0.15154,0
+plain,pipe_fryum,test,clean,Normal/148,0,0.14481,0
+plain,pipe_fryum,test,clean,Normal/384,0,0.13554,0
+plain,pipe_fryum,test,clean,Normal/228,0,0.15024,0
+plain,pipe_fryum,test,clean,Normal/260,0,0.14741,0
+plain,pipe_fryum,test,clean,Normal/435,0,0.12364,0
+plain,pipe_fryum,test,clean,Normal/405,0,0.14334,0
+plain,pipe_fryum,test,clean,Normal/087,0,0.13346,0
+plain,pipe_fryum,test,clean,Normal/324,0,0.15653,0
+plain,pipe_fryum,test,clean,Normal/130,0,0.14256,0
+plain,pipe_fryum,test,clean,Normal/392,0,0.13474,0
+plain,pipe_fryum,test,clean,Normal/467,0,0.13325,0
+plain,pipe_fryum,test,clean,Normal/143,0,0.13615,0
+plain,pipe_fryum,test,clean,Normal/389,0,0.12923,0
+plain,pipe_fryum,test,clean,Normal/181,0,0.12665,0
+plain,pipe_fryum,test,clean,Normal/309,0,0.13195,0
+plain,pipe_fryum,test,clean,Normal/012,0,0.10741,0
+plain,pipe_fryum,test,clean,Normal/367,0,0.20882,0
+plain,pipe_fryum,test,clean,Normal/344,0,0.12344,0
+plain,pipe_fryum,test,clean,Normal/484,0,0.13232,0
+plain,pipe_fryum,test,clean,Normal/089,0,0.13332,0
+plain,pipe_fryum,test,clean,Normal/398,0,0.11813,0
+plain,pipe_fryum,test,clean,Normal/460,0,0.11801,0
+plain,pipe_fryum,test,clean,Normal/239,0,0.1212,0
+plain,pipe_fryum,test,clean,Normal/342,0,0.12265,0
+plain,pipe_fryum,test,clean,Normal/369,0,0.14493,0
+plain,pipe_fryum,test,clean,Normal/284,0,0.14952,0
+plain,pipe_fryum,test,clean,Normal/098,0,0.13636,0
+plain,pipe_fryum,test,clean,Normal/446,0,0.13618,0
+plain,pipe_fryum,test,clean,Normal/482,0,0.14197,0
+plain,pipe_fryum,test,clean,Normal/093,0,0.11766,0
+plain,pipe_fryum,test,clean,Normal/244,0,0.16458,0
+plain,pipe_fryum,test,clean,Normal/272,0,0.13293,0
+plain,pipe_fryum,test,clean,Normal/307,0,0.15015,0
+plain,pipe_fryum,test,clean,Normal/487,0,0.11612,0
+plain,pipe_fryum,test,clean,Normal/245,0,0.12821,0
+plain,pipe_fryum,test,clean,Normal/084,0,0.11628,0
+plain,pipe_fryum,test,clean,Anomaly/000,1,0.46296,0
+plain,pipe_fryum,test,clean,Anomaly/001,1,0.2848,0
+plain,pipe_fryum,test,clean,Anomaly/002,1,0.36006,0
+plain,pipe_fryum,test,clean,Anomaly/003,1,0.46984,0
+plain,pipe_fryum,test,clean,Anomaly/004,1,0.36516,0
+plain,pipe_fryum,test,clean,Anomaly/005,1,0.37617,0
+plain,pipe_fryum,test,clean,Anomaly/006,1,0.27745,0
+plain,pipe_fryum,test,clean,Anomaly/007,1,0.32677,0
+plain,pipe_fryum,test,clean,Anomaly/008,1,0.44796,0
+plain,pipe_fryum,test,clean,Anomaly/009,1,0.40468,0
+plain,pipe_fryum,test,clean,Anomaly/010,1,0.34614,0
+plain,pipe_fryum,test,clean,Anomaly/011,1,0.41001,0
+plain,pipe_fryum,test,clean,Anomaly/012,1,0.39061,0
+plain,pipe_fryum,test,clean,Anomaly/013,1,0.39593,0
+plain,pipe_fryum,test,clean,Anomaly/014,1,0.3911,0
+plain,pipe_fryum,test,clean,Anomaly/015,1,0.32999,0
+plain,pipe_fryum,test,clean,Anomaly/016,1,0.29577,0
+plain,pipe_fryum,test,clean,Anomaly/017,1,0.25154,0
+plain,pipe_fryum,test,clean,Anomaly/018,1,0.29015,0
+plain,pipe_fryum,test,clean,Anomaly/019,1,0.37947,0
+plain,pipe_fryum,test,clean,Anomaly/020,1,0.24289,0
+plain,pipe_fryum,test,clean,Anomaly/021,1,0.24182,0
+plain,pipe_fryum,test,clean,Anomaly/022,1,0.34236,0
+plain,pipe_fryum,test,clean,Anomaly/023,1,0.43715,0
+plain,pipe_fryum,test,clean,Anomaly/024,1,0.26719,0
+plain,pipe_fryum,test,clean,Anomaly/025,1,0.28123,0
+plain,pipe_fryum,test,clean,Anomaly/026,1,0.51406,0
+plain,pipe_fryum,test,clean,Anomaly/027,1,0.19852,0
+plain,pipe_fryum,test,clean,Anomaly/028,1,0.39088,0
+plain,pipe_fryum,test,clean,Anomaly/029,1,0.36245,0
+plain,pipe_fryum,test,clean,Anomaly/030,1,0.29506,0
+plain,pipe_fryum,test,clean,Anomaly/031,1,0.22383,0
+plain,pipe_fryum,test,clean,Anomaly/032,1,0.28687,0
+plain,pipe_fryum,test,clean,Anomaly/033,1,0.30666,0
+plain,pipe_fryum,test,clean,Anomaly/034,1,0.27191,0
+plain,pipe_fryum,test,clean,Anomaly/035,1,0.29327,0
+plain,pipe_fryum,test,clean,Anomaly/036,1,0.28127,0
+plain,pipe_fryum,test,clean,Anomaly/037,1,0.29034,0
+plain,pipe_fryum,test,clean,Anomaly/038,1,0.3101,0
+plain,pipe_fryum,test,clean,Anomaly/039,1,0.17073,0
+plain,pipe_fryum,test,clean,Anomaly/040,1,0.60489,0
+plain,pipe_fryum,test,clean,Anomaly/041,1,0.54111,0
+plain,pipe_fryum,test,clean,Anomaly/042,1,0.59465,0
+plain,pipe_fryum,test,clean,Anomaly/043,1,0.56059,0
+plain,pipe_fryum,test,clean,Anomaly/044,1,0.58639,0
+plain,pipe_fryum,test,clean,Anomaly/045,1,0.60042,0
+plain,pipe_fryum,test,clean,Anomaly/046,1,0.537,0
+plain,pipe_fryum,test,clean,Anomaly/047,1,0.62077,0
+plain,pipe_fryum,test,clean,Anomaly/048,1,0.55246,0
+plain,pipe_fryum,test,clean,Anomaly/049,1,0.60691,0
+plain,pipe_fryum,test,clean,Anomaly/050,1,0.31071,0
+plain,pipe_fryum,test,clean,Anomaly/051,1,0.31516,0
+plain,pipe_fryum,test,clean,Anomaly/052,1,0.34053,0
+plain,pipe_fryum,test,clean,Anomaly/053,1,0.26959,0
+plain,pipe_fryum,test,clean,Anomaly/054,1,0.30939,0
+plain,pipe_fryum,test,clean,Anomaly/055,1,0.27785,0
+plain,pipe_fryum,test,clean,Anomaly/056,1,0.31646,0
+plain,pipe_fryum,test,clean,Anomaly/057,1,0.25061,0
+plain,pipe_fryum,test,clean,Anomaly/058,1,0.34345,0
+plain,pipe_fryum,test,clean,Anomaly/059,1,0.24314,0
+plain,pipe_fryum,test,clean,Anomaly/060,1,0.34115,0
+plain,pipe_fryum,test,clean,Anomaly/061,1,0.37237,0
+plain,pipe_fryum,test,clean,Anomaly/062,1,0.22684,0
+plain,pipe_fryum,test,clean,Anomaly/063,1,0.19716,0
+plain,pipe_fryum,test,clean,Anomaly/064,1,0.30027,0
+plain,pipe_fryum,test,clean,Anomaly/065,1,0.34827,0
+plain,pipe_fryum,test,clean,Anomaly/066,1,0.39056,0
+plain,pipe_fryum,test,clean,Anomaly/067,1,0.30305,0
+plain,pipe_fryum,test,clean,Anomaly/068,1,0.32876,0
+plain,pipe_fryum,test,clean,Anomaly/069,1,0.29911,0
+plain,pipe_fryum,test,clean,Anomaly/070,1,0.34682,0
+plain,pipe_fryum,test,clean,Anomaly/071,1,0.44016,0
+plain,pipe_fryum,test,clean,Anomaly/072,1,0.54377,0
+plain,pipe_fryum,test,clean,Anomaly/073,1,0.29092,0
+plain,pipe_fryum,test,clean,Anomaly/074,1,0.29049,0
+plain,pipe_fryum,test,clean,Anomaly/075,1,0.32867,0
+plain,pipe_fryum,test,clean,Anomaly/076,1,0.28694,0
+plain,pipe_fryum,test,clean,Anomaly/077,1,0.30109,0
+plain,pipe_fryum,test,clean,Anomaly/078,1,0.32352,0
+plain,pipe_fryum,test,clean,Anomaly/079,1,0.44029,0
+plain,pipe_fryum,test,clean,Anomaly/080,1,0.31662,0
+plain,pipe_fryum,test,clean,Anomaly/081,1,0.33964,0
+plain,pipe_fryum,test,clean,Anomaly/082,1,0.31711,0
+plain,pipe_fryum,test,clean,Anomaly/083,1,0.2233,0
+plain,pipe_fryum,test,clean,Anomaly/084,1,0.39642,0
+plain,pipe_fryum,test,clean,Anomaly/085,1,0.29095,0
+plain,pipe_fryum,test,clean,Anomaly/086,1,0.34951,0
+plain,pipe_fryum,test,clean,Anomaly/087,1,0.28926,0
+plain,pipe_fryum,test,clean,Anomaly/088,1,0.26353,0
+plain,pipe_fryum,test,clean,Anomaly/089,1,0.34931,0
+plain,pipe_fryum,test,clean,Anomaly/090,1,0.44203,0
+plain,pipe_fryum,test,clean,Anomaly/091,1,0.49039,0
+plain,pipe_fryum,test,clean,Anomaly/092,1,0.53697,0
+plain,pipe_fryum,test,clean,Anomaly/093,1,0.53984,0
+plain,pipe_fryum,test,clean,Anomaly/094,1,0.44376,0
+plain,pipe_fryum,test,clean,Anomaly/095,1,0.45168,0
+plain,pipe_fryum,test,clean,Anomaly/096,1,0.53822,0
+plain,pipe_fryum,test,clean,Anomaly/097,1,0.56082,0
+plain,pipe_fryum,test,clean,Anomaly/098,1,0.53517,0
+plain,pipe_fryum,test,clean,Anomaly/099,1,0.39854,0
+varied,pipe_fryum,test,clean,Normal/023,0,0.15601,0
+varied,pipe_fryum,test,clean,Normal/352,0,0.20265,0
+varied,pipe_fryum,test,clean,Normal/104,0,0.14742,0
+varied,pipe_fryum,test,clean,Normal/337,0,0.15809,0
+varied,pipe_fryum,test,clean,Normal/213,0,0.12809,0
+varied,pipe_fryum,test,clean,Normal/276,0,0.11451,0
+varied,pipe_fryum,test,clean,Normal/402,0,0.11641,0
+varied,pipe_fryum,test,clean,Normal/166,0,0.14486,0
+varied,pipe_fryum,test,clean,Normal/013,0,0.15144,0
+varied,pipe_fryum,test,clean,Normal/050,0,0.12576,0
+varied,pipe_fryum,test,clean,Normal/400,0,0.19718,0
+varied,pipe_fryum,test,clean,Normal/461,0,0.14475,0
+varied,pipe_fryum,test,clean,Normal/377,0,0.10819,0
+varied,pipe_fryum,test,clean,Normal/006,0,0.15153,0
+varied,pipe_fryum,test,clean,Normal/148,0,0.14491,0
+varied,pipe_fryum,test,clean,Normal/384,0,0.1407,0
+varied,pipe_fryum,test,clean,Normal/228,0,0.15463,0
+varied,pipe_fryum,test,clean,Normal/260,0,0.14717,0
+varied,pipe_fryum,test,clean,Normal/435,0,0.12566,0
+varied,pipe_fryum,test,clean,Normal/405,0,0.15132,0
+varied,pipe_fryum,test,clean,Normal/087,0,0.13654,0
+varied,pipe_fryum,test,clean,Normal/324,0,0.15664,0
+varied,pipe_fryum,test,clean,Normal/130,0,0.13709,0
+varied,pipe_fryum,test,clean,Normal/392,0,0.14252,0
+varied,pipe_fryum,test,clean,Normal/467,0,0.13471,0
+varied,pipe_fryum,test,clean,Normal/143,0,0.1522,0
+varied,pipe_fryum,test,clean,Normal/389,0,0.13988,0
+varied,pipe_fryum,test,clean,Normal/181,0,0.13702,0
+varied,pipe_fryum,test,clean,Normal/309,0,0.13677,0
+varied,pipe_fryum,test,clean,Normal/012,0,0.1134,0
+varied,pipe_fryum,test,clean,Normal/367,0,0.2102,0
+varied,pipe_fryum,test,clean,Normal/344,0,0.12695,0
+varied,pipe_fryum,test,clean,Normal/484,0,0.14314,0
+varied,pipe_fryum,test,clean,Normal/089,0,0.14029,0
+varied,pipe_fryum,test,clean,Normal/398,0,0.12419,0
+varied,pipe_fryum,test,clean,Normal/460,0,0.1164,0
+varied,pipe_fryum,test,clean,Normal/239,0,0.11934,0
+varied,pipe_fryum,test,clean,Normal/342,0,0.12648,0
+varied,pipe_fryum,test,clean,Normal/369,0,0.14677,0
+varied,pipe_fryum,test,clean,Normal/284,0,0.15133,0
+varied,pipe_fryum,test,clean,Normal/098,0,0.14577,0
+varied,pipe_fryum,test,clean,Normal/446,0,0.13968,0
+varied,pipe_fryum,test,clean,Normal/482,0,0.15404,0
+varied,pipe_fryum,test,clean,Normal/093,0,0.11887,0
+varied,pipe_fryum,test,clean,Normal/244,0,0.17145,0
+varied,pipe_fryum,test,clean,Normal/272,0,0.14485,0
+varied,pipe_fryum,test,clean,Normal/307,0,0.15345,0
+varied,pipe_fryum,test,clean,Normal/487,0,0.12236,0
+varied,pipe_fryum,test,clean,Normal/245,0,0.13015,0
+varied,pipe_fryum,test,clean,Normal/084,0,0.11848,0
+varied,pipe_fryum,test,clean,Anomaly/000,1,0.46405,0
+varied,pipe_fryum,test,clean,Anomaly/001,1,0.26859,0
+varied,pipe_fryum,test,clean,Anomaly/002,1,0.36328,0
+varied,pipe_fryum,test,clean,Anomaly/003,1,0.45811,0
+varied,pipe_fryum,test,clean,Anomaly/004,1,0.37128,0
+varied,pipe_fryum,test,clean,Anomaly/005,1,0.37145,0
+varied,pipe_fryum,test,clean,Anomaly/006,1,0.27865,0
+varied,pipe_fryum,test,clean,Anomaly/007,1,0.31525,0
+varied,pipe_fryum,test,clean,Anomaly/008,1,0.44921,0
+varied,pipe_fryum,test,clean,Anomaly/009,1,0.38712,0
+varied,pipe_fryum,test,clean,Anomaly/010,1,0.3486,0
+varied,pipe_fryum,test,clean,Anomaly/011,1,0.41277,0
+varied,pipe_fryum,test,clean,Anomaly/012,1,0.37287,0
+varied,pipe_fryum,test,clean,Anomaly/013,1,0.39365,0
+varied,pipe_fryum,test,clean,Anomaly/014,1,0.39262,0
+varied,pipe_fryum,test,clean,Anomaly/015,1,0.3365,0
+varied,pipe_fryum,test,clean,Anomaly/016,1,0.29005,0
+varied,pipe_fryum,test,clean,Anomaly/017,1,0.25803,0
+varied,pipe_fryum,test,clean,Anomaly/018,1,0.30039,0
+varied,pipe_fryum,test,clean,Anomaly/019,1,0.37776,0
+varied,pipe_fryum,test,clean,Anomaly/020,1,0.23918,0
+varied,pipe_fryum,test,clean,Anomaly/021,1,0.2485,0
+varied,pipe_fryum,test,clean,Anomaly/022,1,0.34028,0
+varied,pipe_fryum,test,clean,Anomaly/023,1,0.43727,0
+varied,pipe_fryum,test,clean,Anomaly/024,1,0.26734,0
+varied,pipe_fryum,test,clean,Anomaly/025,1,0.29585,0
+varied,pipe_fryum,test,clean,Anomaly/026,1,0.51335,0
+varied,pipe_fryum,test,clean,Anomaly/027,1,0.20473,0
+varied,pipe_fryum,test,clean,Anomaly/028,1,0.38508,0
+varied,pipe_fryum,test,clean,Anomaly/029,1,0.36374,0
+varied,pipe_fryum,test,clean,Anomaly/030,1,0.30966,0
+varied,pipe_fryum,test,clean,Anomaly/031,1,0.25063,0
+varied,pipe_fryum,test,clean,Anomaly/032,1,0.31196,0
+varied,pipe_fryum,test,clean,Anomaly/033,1,0.3092,0
+varied,pipe_fryum,test,clean,Anomaly/034,1,0.29366,0
+varied,pipe_fryum,test,clean,Anomaly/035,1,0.28944,0
+varied,pipe_fryum,test,clean,Anomaly/036,1,0.28102,0
+varied,pipe_fryum,test,clean,Anomaly/037,1,0.30812,0
+varied,pipe_fryum,test,clean,Anomaly/038,1,0.31144,0
+varied,pipe_fryum,test,clean,Anomaly/039,1,0.185,0
+varied,pipe_fryum,test,clean,Anomaly/040,1,0.61029,0
+varied,pipe_fryum,test,clean,Anomaly/041,1,0.5482,0
+varied,pipe_fryum,test,clean,Anomaly/042,1,0.59059,0
+varied,pipe_fryum,test,clean,Anomaly/043,1,0.56127,0
+varied,pipe_fryum,test,clean,Anomaly/044,1,0.58784,0
+varied,pipe_fryum,test,clean,Anomaly/045,1,0.60325,0
+varied,pipe_fryum,test,clean,Anomaly/046,1,0.5387,0
+varied,pipe_fryum,test,clean,Anomaly/047,1,0.60814,0
+varied,pipe_fryum,test,clean,Anomaly/048,1,0.5563,0
+varied,pipe_fryum,test,clean,Anomaly/049,1,0.61395,0
+varied,pipe_fryum,test,clean,Anomaly/050,1,0.32204,0
+varied,pipe_fryum,test,clean,Anomaly/051,1,0.31289,0
+varied,pipe_fryum,test,clean,Anomaly/052,1,0.34381,0
+varied,pipe_fryum,test,clean,Anomaly/053,1,0.27766,0
+varied,pipe_fryum,test,clean,Anomaly/054,1,0.3195,0
+varied,pipe_fryum,test,clean,Anomaly/055,1,0.28399,0
+varied,pipe_fryum,test,clean,Anomaly/056,1,0.33018,0
+varied,pipe_fryum,test,clean,Anomaly/057,1,0.25644,0
+varied,pipe_fryum,test,clean,Anomaly/058,1,0.3418,0
+varied,pipe_fryum,test,clean,Anomaly/059,1,0.24703,0
+varied,pipe_fryum,test,clean,Anomaly/060,1,0.34558,0
+varied,pipe_fryum,test,clean,Anomaly/061,1,0.37082,0
+varied,pipe_fryum,test,clean,Anomaly/062,1,0.22597,0
+varied,pipe_fryum,test,clean,Anomaly/063,1,0.20088,0
+varied,pipe_fryum,test,clean,Anomaly/064,1,0.3127,0
+varied,pipe_fryum,test,clean,Anomaly/065,1,0.36216,0
+varied,pipe_fryum,test,clean,Anomaly/066,1,0.37313,0
+varied,pipe_fryum,test,clean,Anomaly/067,1,0.31549,0
+varied,pipe_fryum,test,clean,Anomaly/068,1,0.33254,0
+varied,pipe_fryum,test,clean,Anomaly/069,1,0.29689,0
+varied,pipe_fryum,test,clean,Anomaly/070,1,0.35728,0
+varied,pipe_fryum,test,clean,Anomaly/071,1,0.43365,0
+varied,pipe_fryum,test,clean,Anomaly/072,1,0.54029,0
+varied,pipe_fryum,test,clean,Anomaly/073,1,0.28826,0
+varied,pipe_fryum,test,clean,Anomaly/074,1,0.27374,0
+varied,pipe_fryum,test,clean,Anomaly/075,1,0.32801,0
+varied,pipe_fryum,test,clean,Anomaly/076,1,0.29516,0
+varied,pipe_fryum,test,clean,Anomaly/077,1,0.3036,0
+varied,pipe_fryum,test,clean,Anomaly/078,1,0.32104,0
+varied,pipe_fryum,test,clean,Anomaly/079,1,0.44215,0
+varied,pipe_fryum,test,clean,Anomaly/080,1,0.33318,0
+varied,pipe_fryum,test,clean,Anomaly/081,1,0.32451,0
+varied,pipe_fryum,test,clean,Anomaly/082,1,0.31534,0
+varied,pipe_fryum,test,clean,Anomaly/083,1,0.21693,0
+varied,pipe_fryum,test,clean,Anomaly/084,1,0.39512,0
+varied,pipe_fryum,test,clean,Anomaly/085,1,0.2798,0
+varied,pipe_fryum,test,clean,Anomaly/086,1,0.33397,0
+varied,pipe_fryum,test,clean,Anomaly/087,1,0.27332,0
+varied,pipe_fryum,test,clean,Anomaly/088,1,0.25882,0
+varied,pipe_fryum,test,clean,Anomaly/089,1,0.34666,0
+varied,pipe_fryum,test,clean,Anomaly/090,1,0.44568,0
+varied,pipe_fryum,test,clean,Anomaly/091,1,0.49966,0
+varied,pipe_fryum,test,clean,Anomaly/092,1,0.54148,0
+varied,pipe_fryum,test,clean,Anomaly/093,1,0.54641,0
+varied,pipe_fryum,test,clean,Anomaly/094,1,0.43842,0
+varied,pipe_fryum,test,clean,Anomaly/095,1,0.46133,0
+varied,pipe_fryum,test,clean,Anomaly/096,1,0.52899,0
+varied,pipe_fryum,test,clean,Anomaly/097,1,0.56044,0
+varied,pipe_fryum,test,clean,Anomaly/098,1,0.53457,0
+varied,pipe_fryum,test,clean,Anomaly/099,1,0.39899,0
+plain,pipe_fryum,test,brighter,Normal/023,0,0.15665,0
+plain,pipe_fryum,test,brighter,Normal/352,0,0.1778,0
+plain,pipe_fryum,test,brighter,Normal/337,0,0.15346,0
+plain,pipe_fryum,test,brighter,Normal/276,0,0.11916,0
+plain,pipe_fryum,test,brighter,Normal/402,0,0.1093,0
+plain,pipe_fryum,test,brighter,Normal/013,0,0.1487,0
+plain,pipe_fryum,test,brighter,Normal/400,0,0.17932,0
+plain,pipe_fryum,test,brighter,Normal/461,0,0.12912,0
+plain,pipe_fryum,test,brighter,Normal/006,0,0.14751,0
+plain,pipe_fryum,test,brighter,Normal/384,0,0.14125,0
+plain,pipe_fryum,test,brighter,Normal/228,0,0.16183,0
+plain,pipe_fryum,test,brighter,Normal/435,0,0.12342,0
+plain,pipe_fryum,test,brighter,Normal/087,0,0.125,0
+plain,pipe_fryum,test,brighter,Normal/324,0,0.15615,0
+plain,pipe_fryum,test,brighter,Normal/392,0,0.14574,0
+plain,pipe_fryum,test,brighter,Normal/143,0,0.13521,0
+plain,pipe_fryum,test,brighter,Normal/181,0,0.12553,0
+plain,pipe_fryum,test,brighter,Normal/309,0,0.1398,0
+plain,pipe_fryum,test,brighter,Normal/367,0,0.21042,0
+plain,pipe_fryum,test,brighter,Normal/484,0,0.13486,0
+plain,pipe_fryum,test,brighter,Normal/089,0,0.12164,0
+plain,pipe_fryum,test,brighter,Normal/460,0,0.11189,0
+plain,pipe_fryum,test,brighter,Normal/342,0,0.1237,0
+plain,pipe_fryum,test,brighter,Normal/369,0,0.14451,0
+plain,pipe_fryum,test,brighter,Normal/098,0,0.12326,0
+plain,pipe_fryum,test,brighter,Normal/482,0,0.14468,0
+plain,pipe_fryum,test,brighter,Normal/093,0,0.12029,0
+plain,pipe_fryum,test,brighter,Normal/272,0,0.13876,0
+plain,pipe_fryum,test,brighter,Normal/487,0,0.1092,0
+plain,pipe_fryum,test,brighter,Normal/084,0,0.13009,0
+plain,pipe_fryum,test,brighter,Anomaly/000,1,0.4707,0
+plain,pipe_fryum,test,brighter,Anomaly/003,1,0.46866,0
+plain,pipe_fryum,test,brighter,Anomaly/006,1,0.29258,0
+plain,pipe_fryum,test,brighter,Anomaly/010,1,0.36916,0
+plain,pipe_fryum,test,brighter,Anomaly/013,1,0.40379,0
+plain,pipe_fryum,test,brighter,Anomaly/017,1,0.24841,0
+plain,pipe_fryum,test,brighter,Anomaly/020,1,0.23152,0
+plain,pipe_fryum,test,brighter,Anomaly/023,1,0.42801,0
+plain,pipe_fryum,test,brighter,Anomaly/027,1,0.20896,0
+plain,pipe_fryum,test,brighter,Anomaly/030,1,0.29984,0
+plain,pipe_fryum,test,brighter,Anomaly/034,1,0.28989,0
+plain,pipe_fryum,test,brighter,Anomaly/037,1,0.2917,0
+plain,pipe_fryum,test,brighter,Anomaly/040,1,0.60348,0
+plain,pipe_fryum,test,brighter,Anomaly/044,1,0.58499,0
+plain,pipe_fryum,test,brighter,Anomaly/047,1,0.6205,0
+plain,pipe_fryum,test,brighter,Anomaly/051,1,0.25976,0
+plain,pipe_fryum,test,brighter,Anomaly/054,1,0.21133,0
+plain,pipe_fryum,test,brighter,Anomaly/058,1,0.32016,0
+plain,pipe_fryum,test,brighter,Anomaly/061,1,0.36756,0
+plain,pipe_fryum,test,brighter,Anomaly/064,1,0.31061,0
+plain,pipe_fryum,test,brighter,Anomaly/068,1,0.35117,0
+plain,pipe_fryum,test,brighter,Anomaly/071,1,0.4422,0
+plain,pipe_fryum,test,brighter,Anomaly/075,1,0.33006,0
+plain,pipe_fryum,test,brighter,Anomaly/078,1,0.33784,0
+plain,pipe_fryum,test,brighter,Anomaly/081,1,0.32456,0
+plain,pipe_fryum,test,brighter,Anomaly/085,1,0.28965,0
+plain,pipe_fryum,test,brighter,Anomaly/088,1,0.26936,0
+plain,pipe_fryum,test,brighter,Anomaly/092,1,0.5417,0
+plain,pipe_fryum,test,brighter,Anomaly/095,1,0.44769,0
+plain,pipe_fryum,test,brighter,Anomaly/099,1,0.39627,0
+varied,pipe_fryum,test,brighter,Normal/023,0,0.15584,0
+varied,pipe_fryum,test,brighter,Normal/352,0,0.20136,0
+varied,pipe_fryum,test,brighter,Normal/337,0,0.16189,0
+varied,pipe_fryum,test,brighter,Normal/276,0,0.11753,0
+varied,pipe_fryum,test,brighter,Normal/402,0,0.11692,0
+varied,pipe_fryum,test,brighter,Normal/013,0,0.14771,0
+varied,pipe_fryum,test,brighter,Normal/400,0,0.18898,0
+varied,pipe_fryum,test,brighter,Normal/461,0,0.13703,0
+varied,pipe_fryum,test,brighter,Normal/006,0,0.15802,0
+varied,pipe_fryum,test,brighter,Normal/384,0,0.14487,0
+varied,pipe_fryum,test,brighter,Normal/228,0,0.15701,0
+varied,pipe_fryum,test,brighter,Normal/435,0,0.1261,0
+varied,pipe_fryum,test,brighter,Normal/087,0,0.13304,0
+varied,pipe_fryum,test,brighter,Normal/324,0,0.15864,0
+varied,pipe_fryum,test,brighter,Normal/392,0,0.1553,0
+varied,pipe_fryum,test,brighter,Normal/143,0,0.14469,0
+varied,pipe_fryum,test,brighter,Normal/181,0,0.13562,0
+varied,pipe_fryum,test,brighter,Normal/309,0,0.14151,0
+varied,pipe_fryum,test,brighter,Normal/367,0,0.2111,0
+varied,pipe_fryum,test,brighter,Normal/484,0,0.14354,0
+varied,pipe_fryum,test,brighter,Normal/089,0,0.13464,0
+varied,pipe_fryum,test,brighter,Normal/460,0,0.10872,0
+varied,pipe_fryum,test,brighter,Normal/342,0,0.12539,0
+varied,pipe_fryum,test,brighter,Normal/369,0,0.14873,0
+varied,pipe_fryum,test,brighter,Normal/098,0,0.12929,0
+varied,pipe_fryum,test,brighter,Normal/482,0,0.15766,0
+varied,pipe_fryum,test,brighter,Normal/093,0,0.12221,0
+varied,pipe_fryum,test,brighter,Normal/272,0,0.14799,0
+varied,pipe_fryum,test,brighter,Normal/487,0,0.1148,0
+varied,pipe_fryum,test,brighter,Normal/084,0,0.13485,0
+varied,pipe_fryum,test,brighter,Anomaly/000,1,0.46513,0
+varied,pipe_fryum,test,brighter,Anomaly/003,1,0.46042,0
+varied,pipe_fryum,test,brighter,Anomaly/006,1,0.2925,0
+varied,pipe_fryum,test,brighter,Anomaly/010,1,0.37426,0
+varied,pipe_fryum,test,brighter,Anomaly/013,1,0.40386,0
+varied,pipe_fryum,test,brighter,Anomaly/017,1,0.25664,0
+varied,pipe_fryum,test,brighter,Anomaly/020,1,0.22614,0
+varied,pipe_fryum,test,brighter,Anomaly/023,1,0.42799,0
+varied,pipe_fryum,test,brighter,Anomaly/027,1,0.21526,0
+varied,pipe_fryum,test,brighter,Anomaly/030,1,0.31149,0
+varied,pipe_fryum,test,brighter,Anomaly/034,1,0.30945,0
+varied,pipe_fryum,test,brighter,Anomaly/037,1,0.31046,0
+varied,pipe_fryum,test,brighter,Anomaly/040,1,0.60797,0
+varied,pipe_fryum,test,brighter,Anomaly/044,1,0.58799,0
+varied,pipe_fryum,test,brighter,Anomaly/047,1,0.60509,0
+varied,pipe_fryum,test,brighter,Anomaly/051,1,0.25995,0
+varied,pipe_fryum,test,brighter,Anomaly/054,1,0.20894,0
+varied,pipe_fryum,test,brighter,Anomaly/058,1,0.32843,0
+varied,pipe_fryum,test,brighter,Anomaly/061,1,0.37585,0
+varied,pipe_fryum,test,brighter,Anomaly/064,1,0.32059,0
+varied,pipe_fryum,test,brighter,Anomaly/068,1,0.35456,0
+varied,pipe_fryum,test,brighter,Anomaly/071,1,0.4401,0
+varied,pipe_fryum,test,brighter,Anomaly/075,1,0.3284,0
+varied,pipe_fryum,test,brighter,Anomaly/078,1,0.33642,0
+varied,pipe_fryum,test,brighter,Anomaly/081,1,0.31375,0
+varied,pipe_fryum,test,brighter,Anomaly/085,1,0.28254,0
+varied,pipe_fryum,test,brighter,Anomaly/088,1,0.27606,0
+varied,pipe_fryum,test,brighter,Anomaly/092,1,0.54497,0
+varied,pipe_fryum,test,brighter,Anomaly/095,1,0.45732,0
+varied,pipe_fryum,test,brighter,Anomaly/099,1,0.39648,0
+plain,pipe_fryum,test,camera moved,Normal/023,0,0.1543,0
+plain,pipe_fryum,test,camera moved,Normal/352,0,0.17961,0
+plain,pipe_fryum,test,camera moved,Normal/337,0,0.14045,0
+plain,pipe_fryum,test,camera moved,Normal/276,0,0.12056,0
+plain,pipe_fryum,test,camera moved,Normal/402,0,0.11412,0
+plain,pipe_fryum,test,camera moved,Normal/013,0,0.14555,0
+plain,pipe_fryum,test,camera moved,Normal/400,0,0.18208,0
+plain,pipe_fryum,test,camera moved,Normal/461,0,0.13832,0
+plain,pipe_fryum,test,camera moved,Normal/006,0,0.13869,0
+plain,pipe_fryum,test,camera moved,Normal/384,0,0.13629,0
+plain,pipe_fryum,test,camera moved,Normal/228,0,0.15193,0
+plain,pipe_fryum,test,camera moved,Normal/435,0,0.12725,0
+plain,pipe_fryum,test,camera moved,Normal/087,0,0.14025,0
+plain,pipe_fryum,test,camera moved,Normal/324,0,0.15304,0
+plain,pipe_fryum,test,camera moved,Normal/392,0,0.1777,0
+plain,pipe_fryum,test,camera moved,Normal/143,0,0.13305,0
+plain,pipe_fryum,test,camera moved,Normal/181,0,0.1238,0
+plain,pipe_fryum,test,camera moved,Normal/309,0,0.13884,0
+plain,pipe_fryum,test,camera moved,Normal/367,0,0.20488,0
+plain,pipe_fryum,test,camera moved,Normal/484,0,0.13111,0
+plain,pipe_fryum,test,camera moved,Normal/089,0,0.12277,0
+plain,pipe_fryum,test,camera moved,Normal/460,0,0.1185,0
+plain,pipe_fryum,test,camera moved,Normal/342,0,0.13404,0
+plain,pipe_fryum,test,camera moved,Normal/369,0,0.16787,0
+plain,pipe_fryum,test,camera moved,Normal/098,0,0.12749,0
+plain,pipe_fryum,test,camera moved,Normal/482,0,0.14427,0
+plain,pipe_fryum,test,camera moved,Normal/093,0,0.13009,0
+plain,pipe_fryum,test,camera moved,Normal/272,0,0.13972,0
+plain,pipe_fryum,test,camera moved,Normal/487,0,0.12078,0
+plain,pipe_fryum,test,camera moved,Normal/084,0,0.12601,0
+plain,pipe_fryum,test,camera moved,Anomaly/000,1,0.4481,0
+plain,pipe_fryum,test,camera moved,Anomaly/003,1,0.46451,0
+plain,pipe_fryum,test,camera moved,Anomaly/006,1,0.2908,0
+plain,pipe_fryum,test,camera moved,Anomaly/010,1,0.3662,0
+plain,pipe_fryum,test,camera moved,Anomaly/013,1,0.39363,0
+plain,pipe_fryum,test,camera moved,Anomaly/017,1,0.25286,0
+plain,pipe_fryum,test,camera moved,Anomaly/020,1,0.25561,0
+plain,pipe_fryum,test,camera moved,Anomaly/023,1,0.41898,0
+plain,pipe_fryum,test,camera moved,Anomaly/027,1,0.19768,0
+plain,pipe_fryum,test,camera moved,Anomaly/030,1,0.30769,0
+plain,pipe_fryum,test,camera moved,Anomaly/034,1,0.27646,0
+plain,pipe_fryum,test,camera moved,Anomaly/037,1,0.28083,0
+plain,pipe_fryum,test,camera moved,Anomaly/040,1,0.61598,0
+plain,pipe_fryum,test,camera moved,Anomaly/044,1,0.57766,0
+plain,pipe_fryum,test,camera moved,Anomaly/047,1,0.62946,0
+plain,pipe_fryum,test,camera moved,Anomaly/051,1,0.30169,0
+plain,pipe_fryum,test,camera moved,Anomaly/054,1,0.31239,0
+plain,pipe_fryum,test,camera moved,Anomaly/058,1,0.35337,0
+plain,pipe_fryum,test,camera moved,Anomaly/061,1,0.36639,0
+plain,pipe_fryum,test,camera moved,Anomaly/064,1,0.30797,0
+plain,pipe_fryum,test,camera moved,Anomaly/068,1,0.33907,0
+plain,pipe_fryum,test,camera moved,Anomaly/071,1,0.44182,0
+plain,pipe_fryum,test,camera moved,Anomaly/075,1,0.32324,0
+plain,pipe_fryum,test,camera moved,Anomaly/078,1,0.31629,0
+plain,pipe_fryum,test,camera moved,Anomaly/081,1,0.3422,0
+plain,pipe_fryum,test,camera moved,Anomaly/085,1,0.29087,0
+plain,pipe_fryum,test,camera moved,Anomaly/088,1,0.26151,0
+plain,pipe_fryum,test,camera moved,Anomaly/092,1,0.53742,0
+plain,pipe_fryum,test,camera moved,Anomaly/095,1,0.44585,0
+plain,pipe_fryum,test,camera moved,Anomaly/099,1,0.42174,0
+varied,pipe_fryum,test,camera moved,Normal/023,0,0.14958,0
+varied,pipe_fryum,test,camera moved,Normal/352,0,0.20034,0
+varied,pipe_fryum,test,camera moved,Normal/337,0,0.15113,0
+varied,pipe_fryum,test,camera moved,Normal/276,0,0.12472,0
+varied,pipe_fryum,test,camera moved,Normal/402,0,0.11635,0
+varied,pipe_fryum,test,camera moved,Normal/013,0,0.1472,0
+varied,pipe_fryum,test,camera moved,Normal/400,0,0.19287,0
+varied,pipe_fryum,test,camera moved,Normal/461,0,0.14295,0
+varied,pipe_fryum,test,camera moved,Normal/006,0,0.14249,0
+varied,pipe_fryum,test,camera moved,Normal/384,0,0.13829,0
+varied,pipe_fryum,test,camera moved,Normal/228,0,0.15755,0
+varied,pipe_fryum,test,camera moved,Normal/435,0,0.12979,0
+varied,pipe_fryum,test,camera moved,Normal/087,0,0.14234,0
+varied,pipe_fryum,test,camera moved,Normal/324,0,0.14864,0
+varied,pipe_fryum,test,camera moved,Normal/392,0,0.18531,0
+varied,pipe_fryum,test,camera moved,Normal/143,0,0.14084,0
+varied,pipe_fryum,test,camera moved,Normal/181,0,0.1285,0
+varied,pipe_fryum,test,camera moved,Normal/309,0,0.14701,0
+varied,pipe_fryum,test,camera moved,Normal/367,0,0.20852,0
+varied,pipe_fryum,test,camera moved,Normal/484,0,0.14246,0
+varied,pipe_fryum,test,camera moved,Normal/089,0,0.13538,0
+varied,pipe_fryum,test,camera moved,Normal/460,0,0.11212,0
+varied,pipe_fryum,test,camera moved,Normal/342,0,0.13739,0
+varied,pipe_fryum,test,camera moved,Normal/369,0,0.16333,0
+varied,pipe_fryum,test,camera moved,Normal/098,0,0.13375,0
+varied,pipe_fryum,test,camera moved,Normal/482,0,0.14541,0
+varied,pipe_fryum,test,camera moved,Normal/093,0,0.13446,0
+varied,pipe_fryum,test,camera moved,Normal/272,0,0.14583,0
+varied,pipe_fryum,test,camera moved,Normal/487,0,0.12254,0
+varied,pipe_fryum,test,camera moved,Normal/084,0,0.13221,0
+varied,pipe_fryum,test,camera moved,Anomaly/000,1,0.4476,0
+varied,pipe_fryum,test,camera moved,Anomaly/003,1,0.45727,0
+varied,pipe_fryum,test,camera moved,Anomaly/006,1,0.29712,0
+varied,pipe_fryum,test,camera moved,Anomaly/010,1,0.36658,0
+varied,pipe_fryum,test,camera moved,Anomaly/013,1,0.39768,0
+varied,pipe_fryum,test,camera moved,Anomaly/017,1,0.25471,0
+varied,pipe_fryum,test,camera moved,Anomaly/020,1,0.25406,0
+varied,pipe_fryum,test,camera moved,Anomaly/023,1,0.41915,0
+varied,pipe_fryum,test,camera moved,Anomaly/027,1,0.20528,0
+varied,pipe_fryum,test,camera moved,Anomaly/030,1,0.32241,0
+varied,pipe_fryum,test,camera moved,Anomaly/034,1,0.29572,0
+varied,pipe_fryum,test,camera moved,Anomaly/037,1,0.29976,0
+varied,pipe_fryum,test,camera moved,Anomaly/040,1,0.6195,0
+varied,pipe_fryum,test,camera moved,Anomaly/044,1,0.57601,0
+varied,pipe_fryum,test,camera moved,Anomaly/047,1,0.61468,0
+varied,pipe_fryum,test,camera moved,Anomaly/051,1,0.30207,0
+varied,pipe_fryum,test,camera moved,Anomaly/054,1,0.32015,0
+varied,pipe_fryum,test,camera moved,Anomaly/058,1,0.35801,0
+varied,pipe_fryum,test,camera moved,Anomaly/061,1,0.3688,0
+varied,pipe_fryum,test,camera moved,Anomaly/064,1,0.31886,0
+varied,pipe_fryum,test,camera moved,Anomaly/068,1,0.32894,0
+varied,pipe_fryum,test,camera moved,Anomaly/071,1,0.43755,0
+varied,pipe_fryum,test,camera moved,Anomaly/075,1,0.32347,0
+varied,pipe_fryum,test,camera moved,Anomaly/078,1,0.31028,0
+varied,pipe_fryum,test,camera moved,Anomaly/081,1,0.32748,0
+varied,pipe_fryum,test,camera moved,Anomaly/085,1,0.28143,0
+varied,pipe_fryum,test,camera moved,Anomaly/088,1,0.256,0
+varied,pipe_fryum,test,camera moved,Anomaly/092,1,0.54041,0
+varied,pipe_fryum,test,camera moved,Anomaly/095,1,0.45796,0
+varied,pipe_fryum,test,camera moved,Anomaly/099,1,0.42468,0

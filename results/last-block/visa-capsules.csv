@@ -1,0 +1,761 @@
+setup,part,role,condition,image,defect,score,refused
+plain,capsules,calibration,clean,Normal/115,0,0.14876,0
+plain,capsules,calibration,clean,Normal/489,0,0.15119,0
+plain,capsules,calibration,clean,Normal/064,0,0.12119,0
+plain,capsules,calibration,clean,Normal/508,0,0.15252,0
+plain,capsules,calibration,clean,Normal/529,0,0.15805,0
+plain,capsules,calibration,clean,Normal/164,0,0.14024,0
+plain,capsules,calibration,clean,Normal/477,0,0.11517,0
+plain,capsules,calibration,clean,Normal/154,0,0.13176,0
+plain,capsules,calibration,clean,Normal/373,0,0.17373,0
+plain,capsules,calibration,clean,Normal/503,0,0.18099,0
+plain,capsules,calibration,clean,Normal/053,0,0.15638,0
+plain,capsules,calibration,clean,Normal/476,0,0.15226,0
+plain,capsules,calibration,clean,Normal/052,0,0.2307,0
+plain,capsules,calibration,clean,Normal/209,0,0.14945,0
+plain,capsules,calibration,clean,Normal/282,0,0.14628,0
+plain,capsules,calibration,clean,Normal/035,0,0.17768,0
+plain,capsules,calibration,clean,Normal/111,0,0.13524,0
+plain,capsules,calibration,clean,Normal/171,0,0.24599,0
+plain,capsules,calibration,clean,Normal/597,0,0.19551,0
+plain,capsules,calibration,clean,Normal/360,0,0.16445,0
+plain,capsules,calibration,clean,Normal/106,0,0.1306,0
+plain,capsules,calibration,clean,Normal/139,0,0.30654,0
+plain,capsules,calibration,clean,Normal/361,0,0.15608,0
+plain,capsules,calibration,clean,Normal/037,0,0.17276,0
+plain,capsules,calibration,clean,Normal/275,0,0.13071,0
+plain,capsules,calibration,clean,Normal/080,0,0.21811,0
+plain,capsules,calibration,clean,Normal/295,0,0.11965,0
+plain,capsules,calibration,clean,Normal/359,0,0.16383,0
+plain,capsules,calibration,clean,Normal/506,0,0.11521,0
+plain,capsules,calibration,clean,Normal/184,0,0.19141,0
+plain,capsules,calibration,clean,Normal/173,0,0.13735,0
+plain,capsules,calibration,clean,Normal/440,0,0.1326,1
+plain,capsules,calibration,clean,Normal/507,0,0.1655,0
+plain,capsules,calibration,clean,Normal/411,0,0.26059,0
+plain,capsules,calibration,clean,Normal/305,0,0.12428,0
+plain,capsules,calibration,clean,Normal/060,0,0.15777,0
+plain,capsules,calibration,clean,Normal/474,0,0.1642,0
+plain,capsules,calibration,clean,Normal/169,0,0.15632,0
+plain,capsules,calibration,clean,Normal/540,0,0.1749,0
+plain,capsules,calibration,clean,Normal/248,0,0.17775,0
+varied,capsules,calibration,clean,Normal/115,0,0.14294,0
+varied,capsules,calibration,clean,Normal/489,0,0.13336,0
+varied,capsules,calibration,clean,Normal/064,0,0.12685,0
+varied,capsules,calibration,clean,Normal/508,0,0.14985,0
+varied,capsules,calibration,clean,Normal/529,0,0.18807,0
+varied,capsules,calibration,clean,Normal/164,0,0.12962,0
+varied,capsules,calibration,clean,Normal/477,0,0.12298,0
+varied,capsules,calibration,clean,Normal/154,0,0.12843,0
+varied,capsules,calibration,clean,Normal/373,0,0.1647,0
+varied,capsules,calibration,clean,Normal/503,0,0.17851,0
+varied,capsules,calibration,clean,Normal/053,0,0.16905,0
+varied,capsules,calibration,clean,Normal/476,0,0.12596,0
+varied,capsules,calibration,clean,Normal/052,0,0.26672,0
+varied,capsules,calibration,clean,Normal/209,0,0.18244,0
+varied,capsules,calibration,clean,Normal/282,0,0.15588,0
+varied,capsules,calibration,clean,Normal/035,0,0.14925,0
+varied,capsules,calibration,clean,Normal/111,0,0.15054,0
+varied,capsules,calibration,clean,Normal/171,0,0.17217,0
+varied,capsules,calibration,clean,Normal/597,0,0.17888,0
+varied,capsules,calibration,clean,Normal/360,0,0.16673,0
+varied,capsules,calibration,clean,Normal/106,0,0.11845,0
+varied,capsules,calibration,clean,Normal/139,0,0.29592,0
+varied,capsules,calibration,clean,Normal/361,0,0.17118,0
+varied,capsules,calibration,clean,Normal/037,0,0.17378,0
+varied,capsules,calibration,clean,Normal/275,0,0.13001,0
+varied,capsules,calibration,clean,Normal/080,0,0.24942,0
+varied,capsules,calibration,clean,Normal/295,0,0.11555,0
+varied,capsules,calibration,clean,Normal/359,0,0.18476,0
+varied,capsules,calibration,clean,Normal/506,0,0.11846,0
+varied,capsules,calibration,clean,Normal/184,0,0.19387,0
+varied,capsules,calibration,clean,Normal/173,0,0.12008,0
+varied,capsules,calibration,clean,Normal/440,0,0.14518,1
+varied,capsules,calibration,clean,Normal/507,0,0.16108,0
+varied,capsules,calibration,clean,Normal/411,0,0.24724,0
+varied,capsules,calibration,clean,Normal/305,0,0.14234,0
+varied,capsules,calibration,clean,Normal/060,0,0.12617,0
+varied,capsules,calibration,clean,Normal/474,0,0.17201,0
+varied,capsules,calibration,clean,Normal/169,0,0.16063,0
+varied,capsules,calibration,clean,Normal/540,0,0.18865,0
+varied,capsules,calibration,clean,Normal/248,0,0.1849,0
+varied,capsules,calibration,setup darker,Normal/115,0,0.14477,0
+varied,capsules,calibration,setup darker,Normal/489,0,0.13079,0
+varied,capsules,calibration,setup darker,Normal/064,0,0.1183,0
+varied,capsules,calibration,setup darker,Normal/508,0,0.15068,0
+varied,capsules,calibration,setup darker,Normal/529,0,0.19503,0
+varied,capsules,calibration,setup darker,Normal/164,0,0.13168,0
+varied,capsules,calibration,setup darker,Normal/477,0,0.12223,0
+varied,capsules,calibration,setup darker,Normal/154,0,0.12646,0
+varied,capsules,calibration,setup darker,Normal/373,0,0.17292,0
+varied,capsules,calibration,setup darker,Normal/503,0,0.17829,0
+varied,capsules,calibration,setup darker,Normal/053,0,0.15767,0
+varied,capsules,calibration,setup darker,Normal/476,0,0.13057,0
+varied,capsules,calibration,setup darker,Normal/052,0,0.27058,0
+varied,capsules,calibration,setup darker,Normal/209,0,0.17134,0
+varied,capsules,calibration,setup darker,Normal/282,0,0.15179,0
+varied,capsules,calibration,setup darker,Normal/035,0,0.15336,0
+varied,capsules,calibration,setup darker,Normal/111,0,0.15128,0
+varied,capsules,calibration,setup darker,Normal/171,0,0.17624,0
+varied,capsules,calibration,setup darker,Normal/597,0,0.18359,0
+varied,capsules,calibration,setup darker,Normal/360,0,0.17962,0
+varied,capsules,calibration,setup darker,Normal/106,0,0.11529,0
+varied,capsules,calibration,setup darker,Normal/139,0,0.29562,0
+varied,capsules,calibration,setup darker,Normal/361,0,0.17613,0
+varied,capsules,calibration,setup darker,Normal/037,0,0.17185,0
+varied,capsules,calibration,setup darker,Normal/275,0,0.13771,0
+varied,capsules,calibration,setup darker,Normal/080,0,0.23433,0
+varied,capsules,calibration,setup darker,Normal/295,0,0.1207,0
+varied,capsules,calibration,setup darker,Normal/359,0,0.18966,0
+varied,capsules,calibration,setup darker,Normal/506,0,0.12667,0
+varied,capsules,calibration,setup darker,Normal/184,0,0.19874,0
+varied,capsules,calibration,setup darker,Normal/173,0,0.12878,0
+varied,capsules,calibration,setup darker,Normal/440,0,0.14214,1
+varied,capsules,calibration,setup darker,Normal/507,0,0.16541,0
+varied,capsules,calibration,setup darker,Normal/411,0,0.25087,0
+varied,capsules,calibration,setup darker,Normal/305,0,0.13715,0
+varied,capsules,calibration,setup darker,Normal/060,0,0.12762,0
+varied,capsules,calibration,setup darker,Normal/474,0,0.17204,0
+varied,capsules,calibration,setup darker,Normal/169,0,0.15488,0
+varied,capsules,calibration,setup darker,Normal/540,0,0.18829,0
+varied,capsules,calibration,setup darker,Normal/248,0,0.18234,0
+varied,capsules,calibration,setup brighter,Normal/115,0,0.14043,0
+varied,capsules,calibration,setup brighter,Normal/489,0,0.13145,0
+varied,capsules,calibration,setup brighter,Normal/064,0,0.13295,0
+varied,capsules,calibration,setup brighter,Normal/508,0,0.14909,0
+varied,capsules,calibration,setup brighter,Normal/529,0,0.18242,0
+varied,capsules,calibration,setup brighter,Normal/164,0,0.12312,0
+varied,capsules,calibration,setup brighter,Normal/477,0,0.12244,0
+varied,capsules,calibration,setup brighter,Normal/154,0,0.1279,0
+varied,capsules,calibration,setup brighter,Normal/373,0,0.16547,0
+varied,capsules,calibration,setup brighter,Normal/503,0,0.16598,0
+varied,capsules,calibration,setup brighter,Normal/053,0,0.18631,0
+varied,capsules,calibration,setup brighter,Normal/476,0,0.11963,0
+varied,capsules,calibration,setup brighter,Normal/052,0,0.27024,0
+varied,capsules,calibration,setup brighter,Normal/209,0,0.18133,0
+varied,capsules,calibration,setup brighter,Normal/282,0,0.15453,0
+varied,capsules,calibration,setup brighter,Normal/035,0,0.15466,0
+varied,capsules,calibration,setup brighter,Normal/111,0,0.14239,0
+varied,capsules,calibration,setup brighter,Normal/171,0,0.18197,0
+varied,capsules,calibration,setup brighter,Normal/597,0,0.19986,0
+varied,capsules,calibration,setup brighter,Normal/360,0,0.16255,0
+varied,capsules,calibration,setup brighter,Normal/106,0,0.11472,0
+varied,capsules,calibration,setup brighter,Normal/139,0,0.29864,0
+varied,capsules,calibration,setup brighter,Normal/361,0,0.17162,0
+varied,capsules,calibration,setup brighter,Normal/037,0,0.16531,0
+varied,capsules,calibration,setup brighter,Normal/275,0,0.13345,0
+varied,capsules,calibration,setup brighter,Normal/080,0,0.23449,0
+varied,capsules,calibration,setup brighter,Normal/295,0,0.11263,0
+varied,capsules,calibration,setup brighter,Normal/359,0,0.18518,0
+varied,capsules,calibration,setup brighter,Normal/506,0,0.12317,0
+varied,capsules,calibration,setup brighter,Normal/184,0,0.19362,0
+varied,capsules,calibration,setup brighter,Normal/173,0,0.12464,0
+varied,capsules,calibration,setup brighter,Normal/440,0,0.16574,0
+varied,capsules,calibration,setup brighter,Normal/507,0,0.15334,0
+varied,capsules,calibration,setup brighter,Normal/411,0,0.24469,0
+varied,capsules,calibration,setup brighter,Normal/305,0,0.13005,0
+varied,capsules,calibration,setup brighter,Normal/060,0,0.12962,0
+varied,capsules,calibration,setup brighter,Normal/474,0,0.17462,0
+varied,capsules,calibration,setup brighter,Normal/169,0,0.16101,0
+varied,capsules,calibration,setup brighter,Normal/540,0,0.18514,0
+varied,capsules,calibration,setup brighter,Normal/248,0,0.19163,0
+varied,capsules,calibration,setup defocus,Normal/115,0,0.16598,1
+varied,capsules,calibration,setup defocus,Normal/489,0,0.11992,1
+varied,capsules,calibration,setup defocus,Normal/064,0,0.14474,1
+varied,capsules,calibration,setup defocus,Normal/508,0,0.1656,1
+varied,capsules,calibration,setup defocus,Normal/529,0,0.14921,1
+varied,capsules,calibration,setup defocus,Normal/164,0,0.1533,1
+varied,capsules,calibration,setup defocus,Normal/477,0,0.1165,1
+varied,capsules,calibration,setup defocus,Normal/154,0,0.15338,1
+varied,capsules,calibration,setup defocus,Normal/373,0,0.19711,1
+varied,capsules,calibration,setup defocus,Normal/503,0,0.13792,1
+varied,capsules,calibration,setup defocus,Normal/053,0,0.14055,1
+varied,capsules,calibration,setup defocus,Normal/476,0,0.19939,1
+varied,capsules,calibration,setup defocus,Normal/052,0,0.25922,1
+varied,capsules,calibration,setup defocus,Normal/209,0,0.17999,1
+varied,capsules,calibration,setup defocus,Normal/282,0,0.16189,1
+varied,capsules,calibration,setup defocus,Normal/035,0,0.14106,1
+varied,capsules,calibration,setup defocus,Normal/111,0,0.14534,1
+varied,capsules,calibration,setup defocus,Normal/171,0,0.16944,1
+varied,capsules,calibration,setup defocus,Normal/597,0,0.21532,1
+varied,capsules,calibration,setup defocus,Normal/360,0,0.19048,1
+varied,capsules,calibration,setup defocus,Normal/106,0,0.11731,1
+varied,capsules,calibration,setup defocus,Normal/139,0,0.28806,1
+varied,capsules,calibration,setup defocus,Normal/361,0,0.17311,1
+varied,capsules,calibration,setup defocus,Normal/037,0,0.1679,1
+varied,capsules,calibration,setup defocus,Normal/275,0,0.15353,1
+varied,capsules,calibration,setup defocus,Normal/080,0,0.30866,1
+varied,capsules,calibration,setup defocus,Normal/295,0,0.15165,1
+varied,capsules,calibration,setup defocus,Normal/359,0,0.1989,1
+varied,capsules,calibration,setup defocus,Normal/506,0,0.14731,1
+varied,capsules,calibration,setup defocus,Normal/184,0,0.22636,1
+varied,capsules,calibration,setup defocus,Normal/173,0,0.13241,1
+varied,capsules,calibration,setup defocus,Normal/440,0,0.14332,1
+varied,capsules,calibration,setup defocus,Normal/507,0,0.17867,1
+varied,capsules,calibration,setup defocus,Normal/411,0,0.25169,1
+varied,capsules,calibration,setup defocus,Normal/305,0,0.13585,1
+varied,capsules,calibration,setup defocus,Normal/060,0,0.16351,1
+varied,capsules,calibration,setup defocus,Normal/474,0,0.17285,1
+varied,capsules,calibration,setup defocus,Normal/169,0,0.15232,1
+varied,capsules,calibration,setup defocus,Normal/540,0,0.16949,1
+varied,capsules,calibration,setup defocus,Normal/248,0,0.15734,1
+plain,capsules,test,clean,Normal/062,0,0.13962,0
+plain,capsules,test,clean,Normal/240,0,0.11545,0
+plain,capsules,test,clean,Normal/179,0,0.12914,0
+plain,capsules,test,clean,Normal/288,0,0.15533,0
+plain,capsules,test,clean,Normal/324,0,0.15393,0
+plain,capsules,test,clean,Normal/152,0,0.16139,0
+plain,capsules,test,clean,Normal/576,0,0.13276,0
+plain,capsules,test,clean,Normal/107,0,0.12751,0
+plain,capsules,test,clean,Normal/484,0,0.15332,0
+plain,capsules,test,clean,Normal/303,0,0.17962,0
+plain,capsules,test,clean,Normal/237,0,0.16446,0
+plain,capsules,test,clean,Normal/394,0,0.11374,0
+plain,capsules,test,clean,Normal/214,0,0.14609,0
+plain,capsules,test,clean,Normal/594,0,0.15926,0
+plain,capsules,test,clean,Normal/377,0,0.16727,0
+plain,capsules,test,clean,Normal/514,0,0.18148,0
+plain,capsules,test,clean,Normal/172,0,0.15451,0
+plain,capsules,test,clean,Normal/483,0,0.11259,0
+plain,capsules,test,clean,Normal/400,0,0.13738,0
+plain,capsules,test,clean,Normal/469,0,0.1137,0
+plain,capsules,test,clean,Normal/525,0,0.10999,0
+plain,capsules,test,clean,Normal/170,0,0.11372,0
+plain,capsules,test,clean,Normal/320,0,0.15035,0
+plain,capsules,test,clean,Normal/423,0,0.14127,0
+plain,capsules,test,clean,Normal/417,0,0.16111,0
+plain,capsules,test,clean,Normal/306,0,0.15578,0
+plain,capsules,test,clean,Normal/011,0,0.15495,0
+plain,capsules,test,clean,Normal/215,0,0.11191,0
+plain,capsules,test,clean,Normal/159,0,0.15948,0
+plain,capsules,test,clean,Normal/518,0,0.16385,0
+plain,capsules,test,clean,Normal/026,0,0.1779,0
+plain,capsules,test,clean,Normal/580,0,0.12908,0
+plain,capsules,test,clean,Normal/402,0,0.12423,0
+plain,capsules,test,clean,Normal/294,0,0.13544,0
+plain,capsules,test,clean,Normal/016,0,0.15471,0
+plain,capsules,test,clean,Normal/046,0,0.14701,0
+plain,capsules,test,clean,Normal/208,0,0.13759,0
+plain,capsules,test,clean,Normal/427,0,0.16221,0
+plain,capsules,test,clean,Normal/552,0,0.16613,0
+plain,capsules,test,clean,Normal/333,0,0.18791,0
+plain,capsules,test,clean,Normal/027,0,0.12574,0
+plain,capsules,test,clean,Normal/100,0,0.18451,0
+plain,capsules,test,clean,Normal/013,0,0.14813,0
+plain,capsules,test,clean,Normal/297,0,0.1237,0
+plain,capsules,test,clean,Normal/457,0,0.16296,0
+plain,capsules,test,clean,Normal/520,0,0.15222,0
+plain,capsules,test,clean,Normal/174,0,0.12884,0
+plain,capsules,test,clean,Normal/261,0,0.19099,0
+plain,capsules,test,clean,Normal/286,0,0.23674,0
+plain,capsules,test,clean,Normal/363,0,0.1881,0
+plain,capsules,test,clean,Normal/024,0,0.22119,0
+plain,capsules,test,clean,Normal/178,0,0.13709,0
+plain,capsules,test,clean,Normal/479,0,0.14835,0
+plain,capsules,test,clean,Normal/569,0,0.14511,0
+plain,capsules,test,clean,Normal/196,0,0.15029,0
+plain,capsules,test,clean,Normal/187,0,0.16145,0
+plain,capsules,test,clean,Normal/488,0,0.15269,0
+plain,capsules,test,clean,Normal/545,0,0.12781,0
+plain,capsules,test,clean,Normal/490,0,0.15043,0
+plain,capsules,test,clean,Normal/168,0,0.17583,0
+plain,capsules,test,clean,Anomaly/000,1,0.19,0
+plain,capsules,test,clean,Anomaly/001,1,0.25621,0
+plain,capsules,test,clean,Anomaly/002,1,0.26151,0
+plain,capsules,test,clean,Anomaly/003,1,0.2461,0
+plain,capsules,test,clean,Anomaly/004,1,0.32279,0
+plain,capsules,test,clean,Anomaly/005,1,0.27273,0
+plain,capsules,test,clean,Anomaly/006,1,0.22642,0
+plain,capsules,test,clean,Anomaly/007,1,0.30488,0
+plain,capsules,test,clean,Anomaly/008,1,0.23085,0
+plain,capsules,test,clean,Anomaly/009,1,0.40347,0
+plain,capsules,test,clean,Anomaly/010,1,0.26895,0
+plain,capsules,test,clean,Anomaly/011,1,0.21559,0
+plain,capsules,test,clean,Anomaly/012,1,0.21663,0
+plain,capsules,test,clean,Anomaly/013,1,0.2312,0
+plain,capsules,test,clean,Anomaly/014,1,0.26155,0
+plain,capsules,test,clean,Anomaly/015,1,0.3963,0
+plain,capsules,test,clean,Anomaly/016,1,0.25626,0
+plain,capsules,test,clean,Anomaly/017,1,0.22967,0
+plain,capsules,test,clean,Anomaly/018,1,0.27086,0
+plain,capsules,test,clean,Anomaly/019,1,0.42422,0
+plain,capsules,test,clean,Anomaly/020,1,0.35868,0
+plain,capsules,test,clean,Anomaly/021,1,0.22144,0
+plain,capsules,test,clean,Anomaly/022,1,0.3528,0
+plain,capsules,test,clean,Anomaly/023,1,0.31503,0
+plain,capsules,test,clean,Anomaly/024,1,0.28061,0
+plain,capsules,test,clean,Anomaly/025,1,0.35877,0
+plain,capsules,test,clean,Anomaly/026,1,0.19655,0
+plain,capsules,test,clean,Anomaly/027,1,0.16238,0
+plain,capsules,test,clean,Anomaly/028,1,0.3139,0
+plain,capsules,test,clean,Anomaly/029,1,0.19992,0
+plain,capsules,test,clean,Anomaly/030,1,0.15555,0
+plain,capsules,test,clean,Anomaly/031,1,0.23013,0
+plain,capsules,test,clean,Anomaly/032,1,0.23567,0
+plain,capsules,test,clean,Anomaly/033,1,0.29113,0
+plain,capsules,test,clean,Anomaly/034,1,0.1528,0
+plain,capsules,test,clean,Anomaly/035,1,0.17786,0
+plain,capsules,test,clean,Anomaly/036,1,0.22163,0
+plain,capsules,test,clean,Anomaly/037,1,0.20135,0
+plain,capsules,test,clean,Anomaly/038,1,0.24311,0
+plain,capsules,test,clean,Anomaly/039,1,0.223,0
+plain,capsules,test,clean,Anomaly/040,1,0.31381,0
+plain,capsules,test,clean,Anomaly/041,1,0.18543,0
+plain,capsules,test,clean,Anomaly/042,1,0.36509,0
+plain,capsules,test,clean,Anomaly/043,1,0.1939,0
+plain,capsules,test,clean,Anomaly/044,1,0.21491,0
+plain,capsules,test,clean,Anomaly/045,1,0.47889,0
+plain,capsules,test,clean,Anomaly/046,1,0.45839,0
+plain,capsules,test,clean,Anomaly/047,1,0.5789,0
+plain,capsules,test,clean,Anomaly/048,1,0.57658,0
+plain,capsules,test,clean,Anomaly/049,1,0.56608,0
+plain,capsules,test,clean,Anomaly/050,1,0.47105,1
+plain,capsules,test,clean,Anomaly/051,1,0.50821,0
+plain,capsules,test,clean,Anomaly/052,1,0.43011,0
+plain,capsules,test,clean,Anomaly/053,1,0.43248,0
+plain,capsules,test,clean,Anomaly/054,1,0.45787,0
+plain,capsules,test,clean,Anomaly/055,1,0.42934,0
+plain,capsules,test,clean,Anomaly/056,1,0.29647,0
+plain,capsules,test,clean,Anomaly/057,1,0.39147,0
+plain,capsules,test,clean,Anomaly/058,1,0.4015,0
+plain,capsules,test,clean,Anomaly/059,1,0.44563,0
+plain,capsules,test,clean,Anomaly/060,1,0.42004,0
+plain,capsules,test,clean,Anomaly/061,1,0.27958,0
+plain,capsules,test,clean,Anomaly/062,1,0.33619,0
+plain,capsules,test,clean,Anomaly/063,1,0.4485,0
+plain,capsules,test,clean,Anomaly/064,1,0.6155,0
+plain,capsules,test,clean,Anomaly/065,1,0.15126,0
+plain,capsules,test,clean,Anomaly/066,1,0.15595,0
+plain,capsules,test,clean,Anomaly/067,1,0.34515,0
+plain,capsules,test,clean,Anomaly/068,1,0.2604,0
+plain,capsules,test,clean,Anomaly/069,1,0.32538,0
+plain,capsules,test,clean,Anomaly/070,1,0.37885,0
+plain,capsules,test,clean,Anomaly/071,1,0.25959,0
+plain,capsules,test,clean,Anomaly/072,1,0.45553,0
+plain,capsules,test,clean,Anomaly/073,1,0.3486,0
+plain,capsules,test,clean,Anomaly/074,1,0.32471,0
+plain,capsules,test,clean,Anomaly/075,1,0.26098,0
+plain,capsules,test,clean,Anomaly/076,1,0.26728,0
+plain,capsules,test,clean,Anomaly/077,1,0.25906,0
+plain,capsules,test,clean,Anomaly/078,1,0.34585,0
+plain,capsules,test,clean,Anomaly/079,1,0.3859,0
+plain,capsules,test,clean,Anomaly/080,1,0.3649,0
+plain,capsules,test,clean,Anomaly/081,1,0.24351,0
+plain,capsules,test,clean,Anomaly/082,1,0.27949,0
+plain,capsules,test,clean,Anomaly/083,1,0.29362,1
+plain,capsules,test,clean,Anomaly/084,1,0.34843,0
+plain,capsules,test,clean,Anomaly/085,1,0.3083,0
+plain,capsules,test,clean,Anomaly/086,1,0.22143,0
+plain,capsules,test,clean,Anomaly/087,1,0.2414,0
+plain,capsules,test,clean,Anomaly/088,1,0.19893,0
+plain,capsules,test,clean,Anomaly/089,1,0.25403,0
+plain,capsules,test,clean,Anomaly/090,1,0.26682,0
+plain,capsules,test,clean,Anomaly/091,1,0.17091,0
+plain,capsules,test,clean,Anomaly/092,1,0.24738,0
+plain,capsules,test,clean,Anomaly/093,1,0.25725,0
+plain,capsules,test,clean,Anomaly/094,1,0.18853,0
+plain,capsules,test,clean,Anomaly/095,1,0.24884,0
+plain,capsules,test,clean,Anomaly/096,1,0.27354,0
+plain,capsules,test,clean,Anomaly/097,1,0.24485,0
+plain,capsules,test,clean,Anomaly/098,1,0.32133,0
+plain,capsules,test,clean,Anomaly/099,1,0.34274,0
+varied,capsules,test,clean,Normal/062,0,0.11093,0
+varied,capsules,test,clean,Normal/240,0,0.10818,0
+varied,capsules,test,clean,Normal/179,0,0.14352,0
+varied,capsules,test,clean,Normal/288,0,0.15668,0
+varied,capsules,test,clean,Normal/324,0,0.17503,0
+varied,capsules,test,clean,Normal/152,0,0.16644,0
+varied,capsules,test,clean,Normal/576,0,0.11384,0
+varied,capsules,test,clean,Normal/107,0,0.14961,0
+varied,capsules,test,clean,Normal/484,0,0.15281,0
+varied,capsules,test,clean,Normal/303,0,0.19037,0
+varied,capsules,test,clean,Normal/237,0,0.16271,0
+varied,capsules,test,clean,Normal/394,0,0.11956,0
+varied,capsules,test,clean,Normal/214,0,0.13454,0
+varied,capsules,test,clean,Normal/594,0,0.14115,0
+varied,capsules,test,clean,Normal/377,0,0.14391,0
+varied,capsules,test,clean,Normal/514,0,0.19204,0
+varied,capsules,test,clean,Normal/172,0,0.14547,0
+varied,capsules,test,clean,Normal/483,0,0.11029,0
+varied,capsules,test,clean,Normal/400,0,0.13313,0
+varied,capsules,test,clean,Normal/469,0,0.11399,0
+varied,capsules,test,clean,Normal/525,0,0.12285,0
+varied,capsules,test,clean,Normal/170,0,0.139,0
+varied,capsules,test,clean,Normal/320,0,0.13593,0
+varied,capsules,test,clean,Normal/423,0,0.15871,0
+varied,capsules,test,clean,Normal/417,0,0.17902,0
+varied,capsules,test,clean,Normal/306,0,0.13719,0
+varied,capsules,test,clean,Normal/011,0,0.14264,0
+varied,capsules,test,clean,Normal/215,0,0.12258,0
+varied,capsules,test,clean,Normal/159,0,0.17776,0
+varied,capsules,test,clean,Normal/518,0,0.15275,0
+varied,capsules,test,clean,Normal/026,0,0.15681,0
+varied,capsules,test,clean,Normal/580,0,0.1341,0
+varied,capsules,test,clean,Normal/402,0,0.12451,0
+varied,capsules,test,clean,Normal/294,0,0.14238,0
+varied,capsules,test,clean,Normal/016,0,0.12617,0
+varied,capsules,test,clean,Normal/046,0,0.13714,0
+varied,capsules,test,clean,Normal/208,0,0.12489,0
+varied,capsules,test,clean,Normal/427,0,0.17256,0
+varied,capsules,test,clean,Normal/552,0,0.15521,0
+varied,capsules,test,clean,Normal/333,0,0.20632,0
+varied,capsules,test,clean,Normal/027,0,0.1317,0
+varied,capsules,test,clean,Normal/100,0,0.16276,0
+varied,capsules,test,clean,Normal/013,0,0.13273,0
+varied,capsules,test,clean,Normal/297,0,0.12243,0
+varied,capsules,test,clean,Normal/457,0,0.1861,0
+varied,capsules,test,clean,Normal/520,0,0.15508,0
+varied,capsules,test,clean,Normal/174,0,0.12639,0
+varied,capsules,test,clean,Normal/261,0,0.19314,0
+varied,capsules,test,clean,Normal/286,0,0.22122,0
+varied,capsules,test,clean,Normal/363,0,0.1728,0
+varied,capsules,test,clean,Normal/024,0,0.23771,0
+varied,capsules,test,clean,Normal/178,0,0.17202,0
+varied,capsules,test,clean,Normal/479,0,0.15704,0
+varied,capsules,test,clean,Normal/569,0,0.15275,0
+varied,capsules,test,clean,Normal/196,0,0.17721,0
+varied,capsules,test,clean,Normal/187,0,0.17402,0
+varied,capsules,test,clean,Normal/488,0,0.13468,0
+varied,capsules,test,clean,Normal/545,0,0.15627,0
+varied,capsules,test,clean,Normal/490,0,0.14478,0
+varied,capsules,test,clean,Normal/168,0,0.16468,0
+varied,capsules,test,clean,Anomaly/000,1,0.19431,0
+varied,capsules,test,clean,Anomaly/001,1,0.23747,0
+varied,capsules,test,clean,Anomaly/002,1,0.29104,0
+varied,capsules,test,clean,Anomaly/003,1,0.2482,0
+varied,capsules,test,clean,Anomaly/004,1,0.33592,0
+varied,capsules,test,clean,Anomaly/005,1,0.26408,0
+varied,capsules,test,clean,Anomaly/006,1,0.25327,0
+varied,capsules,test,clean,Anomaly/007,1,0.30849,0
+varied,capsules,test,clean,Anomaly/008,1,0.23481,0
+varied,capsules,test,clean,Anomaly/009,1,0.41482,0
+varied,capsules,test,clean,Anomaly/010,1,0.26976,0
+varied,capsules,test,clean,Anomaly/011,1,0.21703,0
+varied,capsules,test,clean,Anomaly/012,1,0.23116,0
+varied,capsules,test,clean,Anomaly/013,1,0.24876,0
+varied,capsules,test,clean,Anomaly/014,1,0.25348,0
+varied,capsules,test,clean,Anomaly/015,1,0.38591,0
+varied,capsules,test,clean,Anomaly/016,1,0.23389,0
+varied,capsules,test,clean,Anomaly/017,1,0.21928,0
+varied,capsules,test,clean,Anomaly/018,1,0.27557,0
+varied,capsules,test,clean,Anomaly/019,1,0.43892,0
+varied,capsules,test,clean,Anomaly/020,1,0.39374,0
+varied,capsules,test,clean,Anomaly/021,1,0.23659,0
+varied,capsules,test,clean,Anomaly/022,1,0.38483,0
+varied,capsules,test,clean,Anomaly/023,1,0.30779,0
+varied,capsules,test,clean,Anomaly/024,1,0.28898,0
+varied,capsules,test,clean,Anomaly/025,1,0.35687,0
+varied,capsules,test,clean,Anomaly/026,1,0.19962,0
+varied,capsules,test,clean,Anomaly/027,1,0.1696,0
+varied,capsules,test,clean,Anomaly/028,1,0.30332,0
+varied,capsules,test,clean,Anomaly/029,1,0.20186,0
+varied,capsules,test,clean,Anomaly/030,1,0.16712,0
+varied,capsules,test,clean,Anomaly/031,1,0.23403,0
+varied,capsules,test,clean,Anomaly/032,1,0.29016,0
+varied,capsules,test,clean,Anomaly/033,1,0.27464,0
+varied,capsules,test,clean,Anomaly/034,1,0.15138,0
+varied,capsules,test,clean,Anomaly/035,1,0.18957,0
+varied,capsules,test,clean,Anomaly/036,1,0.23172,0
+varied,capsules,test,clean,Anomaly/037,1,0.22904,0
+varied,capsules,test,clean,Anomaly/038,1,0.25024,0
+varied,capsules,test,clean,Anomaly/039,1,0.17175,0
+varied,capsules,test,clean,Anomaly/040,1,0.29126,0
+varied,capsules,test,clean,Anomaly/041,1,0.20334,0
+varied,capsules,test,clean,Anomaly/042,1,0.34296,0
+varied,capsules,test,clean,Anomaly/043,1,0.22259,0
+varied,capsules,test,clean,Anomaly/044,1,0.20498,0
+varied,capsules,test,clean,Anomaly/045,1,0.49091,0
+varied,capsules,test,clean,Anomaly/046,1,0.4998,0
+varied,capsules,test,clean,Anomaly/047,1,0.58244,0
+varied,capsules,test,clean,Anomaly/048,1,0.57623,0
+varied,capsules,test,clean,Anomaly/049,1,0.55632,0
+varied,capsules,test,clean,Anomaly/050,1,0.48378,1
+varied,capsules,test,clean,Anomaly/051,1,0.5192,0
+varied,capsules,test,clean,Anomaly/052,1,0.43266,0
+varied,capsules,test,clean,Anomaly/053,1,0.44506,0
+varied,capsules,test,clean,Anomaly/054,1,0.50758,0
+varied,capsules,test,clean,Anomaly/055,1,0.42252,0
+varied,capsules,test,clean,Anomaly/056,1,0.29434,0
+varied,capsules,test,clean,Anomaly/057,1,0.38785,0
+varied,capsules,test,clean,Anomaly/058,1,0.42944,0
+varied,capsules,test,clean,Anomaly/059,1,0.41675,0
+varied,capsules,test,clean,Anomaly/060,1,0.41666,0
+varied,capsules,test,clean,Anomaly/061,1,0.28362,0
+varied,capsules,test,clean,Anomaly/062,1,0.33965,0
+varied,capsules,test,clean,Anomaly/063,1,0.45623,0
+varied,capsules,test,clean,Anomaly/064,1,0.61214,0
+varied,capsules,test,clean,Anomaly/065,1,0.13718,0
+varied,capsules,test,clean,Anomaly/066,1,0.16412,0
+varied,capsules,test,clean,Anomaly/067,1,0.34159,0
+varied,capsules,test,clean,Anomaly/068,1,0.25901,0
+varied,capsules,test,clean,Anomaly/069,1,0.32079,0
+varied,capsules,test,clean,Anomaly/070,1,0.37078,0
+varied,capsules,test,clean,Anomaly/071,1,0.25393,0
+varied,capsules,test,clean,Anomaly/072,1,0.42398,0
+varied,capsules,test,clean,Anomaly/073,1,0.34505,0
+varied,capsules,test,clean,Anomaly/074,1,0.31944,0
+varied,capsules,test,clean,Anomaly/075,1,0.27522,0
+varied,capsules,test,clean,Anomaly/076,1,0.25445,0
+varied,capsules,test,clean,Anomaly/077,1,0.2556,0
+varied,capsules,test,clean,Anomaly/078,1,0.35178,0
+varied,capsules,test,clean,Anomaly/079,1,0.38854,0
+varied,capsules,test,clean,Anomaly/080,1,0.3639,0
+varied,capsules,test,clean,Anomaly/081,1,0.27371,0
+varied,capsules,test,clean,Anomaly/082,1,0.27923,0
+varied,capsules,test,clean,Anomaly/083,1,0.28235,1
+varied,capsules,test,clean,Anomaly/084,1,0.34167,0
+varied,capsules,test,clean,Anomaly/085,1,0.27973,0
+varied,capsules,test,clean,Anomaly/086,1,0.20992,0
+varied,capsules,test,clean,Anomaly/087,1,0.24468,0
+varied,capsules,test,clean,Anomaly/088,1,0.22354,0
+varied,capsules,test,clean,Anomaly/089,1,0.23761,0
+varied,capsules,test,clean,Anomaly/090,1,0.25899,0
+varied,capsules,test,clean,Anomaly/091,1,0.22833,0
+varied,capsules,test,clean,Anomaly/092,1,0.25098,0
+varied,capsules,test,clean,Anomaly/093,1,0.24528,0
+varied,capsules,test,clean,Anomaly/094,1,0.20586,0
+varied,capsules,test,clean,Anomaly/095,1,0.27832,0
+varied,capsules,test,clean,Anomaly/096,1,0.31974,0
+varied,capsules,test,clean,Anomaly/097,1,0.24001,0
+varied,capsules,test,clean,Anomaly/098,1,0.30704,0
+varied,capsules,test,clean,Anomaly/099,1,0.34109,0
+plain,capsules,test,brighter,Normal/062,0,0.13485,0
+plain,capsules,test,brighter,Normal/179,0,0.13352,0
+plain,capsules,test,brighter,Normal/324,0,0.16195,0
+plain,capsules,test,brighter,Normal/576,0,0.12753,0
+plain,capsules,test,brighter,Normal/484,0,0.14506,0
+plain,capsules,test,brighter,Normal/237,0,0.17639,0
+plain,capsules,test,brighter,Normal/214,0,0.15858,0
+plain,capsules,test,brighter,Normal/377,0,0.15852,0
+plain,capsules,test,brighter,Normal/172,0,0.16619,0
+plain,capsules,test,brighter,Normal/400,0,0.1292,0
+plain,capsules,test,brighter,Normal/525,0,0.12408,0
+plain,capsules,test,brighter,Normal/320,0,0.15201,0
+plain,capsules,test,brighter,Normal/417,0,0.16266,0
+plain,capsules,test,brighter,Normal/011,0,0.19281,0
+plain,capsules,test,brighter,Normal/159,0,0.17752,0
+plain,capsules,test,brighter,Normal/026,0,0.1559,0
+plain,capsules,test,brighter,Normal/402,0,0.12509,0
+plain,capsules,test,brighter,Normal/016,0,0.12931,0
+plain,capsules,test,brighter,Normal/208,0,0.13323,0
+plain,capsules,test,brighter,Normal/552,0,0.18432,0
+plain,capsules,test,brighter,Normal/027,0,0.12712,0
+plain,capsules,test,brighter,Normal/013,0,0.15816,0
+plain,capsules,test,brighter,Normal/457,0,0.16393,0
+plain,capsules,test,brighter,Normal/174,0,0.11977,0
+plain,capsules,test,brighter,Normal/286,0,0.26329,0
+plain,capsules,test,brighter,Normal/024,0,0.22573,0
+plain,capsules,test,brighter,Normal/479,0,0.13583,0
+plain,capsules,test,brighter,Normal/196,0,0.14929,0
+plain,capsules,test,brighter,Normal/488,0,0.13527,0
+plain,capsules,test,brighter,Normal/168,0,0.16133,0
+plain,capsules,test,brighter,Anomaly/000,1,0.20572,0
+plain,capsules,test,brighter,Anomaly/003,1,0.26647,0
+plain,capsules,test,brighter,Anomaly/006,1,0.24186,0
+plain,capsules,test,brighter,Anomaly/010,1,0.28126,0
+plain,capsules,test,brighter,Anomaly/013,1,0.23249,0
+plain,capsules,test,brighter,Anomaly/017,1,0.25085,0
+plain,capsules,test,brighter,Anomaly/020,1,0.33016,0
+plain,capsules,test,brighter,Anomaly/023,1,0.31596,0
+plain,capsules,test,brighter,Anomaly/027,1,0.19039,0
+plain,capsules,test,brighter,Anomaly/030,1,0.16904,0
+plain,capsules,test,brighter,Anomaly/034,1,0.16697,0
+plain,capsules,test,brighter,Anomaly/037,1,0.21017,0
+plain,capsules,test,brighter,Anomaly/040,1,0.28664,0
+plain,capsules,test,brighter,Anomaly/044,1,0.20649,0
+plain,capsules,test,brighter,Anomaly/047,1,0.57975,0
+plain,capsules,test,brighter,Anomaly/051,1,0.5276,0
+plain,capsules,test,brighter,Anomaly/054,1,0.45116,0
+plain,capsules,test,brighter,Anomaly/058,1,0.45077,0
+plain,capsules,test,brighter,Anomaly/061,1,0.27921,0
+plain,capsules,test,brighter,Anomaly/064,1,0.61609,0
+plain,capsules,test,brighter,Anomaly/068,1,0.23751,0
+plain,capsules,test,brighter,Anomaly/071,1,0.24508,0
+plain,capsules,test,brighter,Anomaly/075,1,0.20897,0
+plain,capsules,test,brighter,Anomaly/078,1,0.34989,0
+plain,capsules,test,brighter,Anomaly/081,1,0.26169,0
+plain,capsules,test,brighter,Anomaly/085,1,0.28545,0
+plain,capsules,test,brighter,Anomaly/088,1,0.18525,0
+plain,capsules,test,brighter,Anomaly/092,1,0.23754,0
+plain,capsules,test,brighter,Anomaly/095,1,0.20008,0
+plain,capsules,test,brighter,Anomaly/099,1,0.27761,0
+varied,capsules,test,brighter,Normal/062,0,0.11529,0
+varied,capsules,test,brighter,Normal/179,0,0.15507,0
+varied,capsules,test,brighter,Normal/324,0,0.16304,0
+varied,capsules,test,brighter,Normal/576,0,0.11278,0
+varied,capsules,test,brighter,Normal/484,0,0.14854,0
+varied,capsules,test,brighter,Normal/237,0,0.17269,0
+varied,capsules,test,brighter,Normal/214,0,0.17115,0
+varied,capsules,test,brighter,Normal/377,0,0.12687,0
+varied,capsules,test,brighter,Normal/172,0,0.15719,0
+varied,capsules,test,brighter,Normal/400,0,0.12741,0
+varied,capsules,test,brighter,Normal/525,0,0.13138,0
+varied,capsules,test,brighter,Normal/320,0,0.14603,0
+varied,capsules,test,brighter,Normal/417,0,0.16337,0
+varied,capsules,test,brighter,Normal/011,0,0.17448,0
+varied,capsules,test,brighter,Normal/159,0,0.19582,0
+varied,capsules,test,brighter,Normal/026,0,0.16279,0
+varied,capsules,test,brighter,Normal/402,0,0.12161,0
+varied,capsules,test,brighter,Normal/016,0,0.11393,0
+varied,capsules,test,brighter,Normal/208,0,0.12945,0
+varied,capsules,test,brighter,Normal/552,0,0.16818,0
+varied,capsules,test,brighter,Normal/027,0,0.13308,0
+varied,capsules,test,brighter,Normal/013,0,0.14665,0
+varied,capsules,test,brighter,Normal/457,0,0.189,0
+varied,capsules,test,brighter,Normal/174,0,0.13576,0
+varied,capsules,test,brighter,Normal/286,0,0.25767,0
+varied,capsules,test,brighter,Normal/024,0,0.24187,0
+varied,capsules,test,brighter,Normal/479,0,0.13674,0
+varied,capsules,test,brighter,Normal/196,0,0.18329,0
+varied,capsules,test,brighter,Normal/488,0,0.13742,0
+varied,capsules,test,brighter,Normal/168,0,0.15777,0
+varied,capsules,test,brighter,Anomaly/000,1,0.2031,0
+varied,capsules,test,brighter,Anomaly/003,1,0.26047,0
+varied,capsules,test,brighter,Anomaly/006,1,0.26827,0
+varied,capsules,test,brighter,Anomaly/010,1,0.28264,0
+varied,capsules,test,brighter,Anomaly/013,1,0.25269,0
+varied,capsules,test,brighter,Anomaly/017,1,0.22992,0
+varied,capsules,test,brighter,Anomaly/020,1,0.33042,0
+varied,capsules,test,brighter,Anomaly/023,1,0.3053,0
+varied,capsules,test,brighter,Anomaly/027,1,0.21453,0
+varied,capsules,test,brighter,Anomaly/030,1,0.18739,0
+varied,capsules,test,brighter,Anomaly/034,1,0.14934,0
+varied,capsules,test,brighter,Anomaly/037,1,0.23289,0
+varied,capsules,test,brighter,Anomaly/040,1,0.24922,0
+varied,capsules,test,brighter,Anomaly/044,1,0.19215,0
+varied,capsules,test,brighter,Anomaly/047,1,0.58489,0
+varied,capsules,test,brighter,Anomaly/051,1,0.54068,0
+varied,capsules,test,brighter,Anomaly/054,1,0.48771,0
+varied,capsules,test,brighter,Anomaly/058,1,0.47137,0
+varied,capsules,test,brighter,Anomaly/061,1,0.2768,0
+varied,capsules,test,brighter,Anomaly/064,1,0.61306,0
+varied,capsules,test,brighter,Anomaly/068,1,0.23442,0
+varied,capsules,test,brighter,Anomaly/071,1,0.2385,0
+varied,capsules,test,brighter,Anomaly/075,1,0.24918,0
+varied,capsules,test,brighter,Anomaly/078,1,0.35767,0
+varied,capsules,test,brighter,Anomaly/081,1,0.28036,0
+varied,capsules,test,brighter,Anomaly/085,1,0.27748,0
+varied,capsules,test,brighter,Anomaly/088,1,0.22808,0
+varied,capsules,test,brighter,Anomaly/092,1,0.24225,0
+varied,capsules,test,brighter,Anomaly/095,1,0.21838,0
+varied,capsules,test,brighter,Anomaly/099,1,0.28416,0
+plain,capsules,test,camera moved,Normal/062,0,0.19991,0
+plain,capsules,test,camera moved,Normal/179,0,0.20409,0
+plain,capsules,test,camera moved,Normal/324,0,0.29291,0
+plain,capsules,test,camera moved,Normal/576,0,0.143,0
+plain,capsules,test,camera moved,Normal/484,0,0.19136,0
+plain,capsules,test,camera moved,Normal/237,0,0.18169,0
+plain,capsules,test,camera moved,Normal/214,0,0.2078,0
+plain,capsules,test,camera moved,Normal/377,0,0.23,0
+plain,capsules,test,camera moved,Normal/172,0,0.25053,0
+plain,capsules,test,camera moved,Normal/400,0,0.18722,0
+plain,capsules,test,camera moved,Normal/525,0,0.29531,0
+plain,capsules,test,camera moved,Normal/320,0,0.21276,0
+plain,capsules,test,camera moved,Normal/417,0,0.12487,0
+plain,capsules,test,camera moved,Normal/011,0,0.20595,0
+plain,capsules,test,camera moved,Normal/159,0,0.2115,0
+plain,capsules,test,camera moved,Normal/026,0,0.13815,0
+plain,capsules,test,camera moved,Normal/402,0,0.19636,0
+plain,capsules,test,camera moved,Normal/016,0,0.19159,0
+plain,capsules,test,camera moved,Normal/208,0,0.28619,0
+plain,capsules,test,camera moved,Normal/552,0,0.2478,0
+plain,capsules,test,camera moved,Normal/027,0,0.31173,0
+plain,capsules,test,camera moved,Normal/013,0,0.23965,0
+plain,capsules,test,camera moved,Normal/457,0,0.19741,0
+plain,capsules,test,camera moved,Normal/174,0,0.26511,0
+plain,capsules,test,camera moved,Normal/286,0,0.13442,0
+plain,capsules,test,camera moved,Normal/024,0,0.21698,0
+plain,capsules,test,camera moved,Normal/479,0,0.23282,0
+plain,capsules,test,camera moved,Normal/196,0,0.20298,0
+plain,capsules,test,camera moved,Normal/488,0,0.17807,0
+plain,capsules,test,camera moved,Normal/168,0,0.21985,0
+plain,capsules,test,camera moved,Anomaly/000,1,0.2048,0
+plain,capsules,test,camera moved,Anomaly/003,1,0.3065,0
+plain,capsules,test,camera moved,Anomaly/006,1,0.22589,0
+plain,capsules,test,camera moved,Anomaly/010,1,0.25389,0
+plain,capsules,test,camera moved,Anomaly/013,1,0.23847,0
+plain,capsules,test,camera moved,Anomaly/017,1,0.2392,0
+plain,capsules,test,camera moved,Anomaly/020,1,0.28657,0
+plain,capsules,test,camera moved,Anomaly/023,1,0.26014,0
+plain,capsules,test,camera moved,Anomaly/027,1,0.24501,0
+plain,capsules,test,camera moved,Anomaly/030,1,0.27537,0
+plain,capsules,test,camera moved,Anomaly/034,1,0.22577,0
+plain,capsules,test,camera moved,Anomaly/037,1,0.20882,0
+plain,capsules,test,camera moved,Anomaly/040,1,0.18189,0
+plain,capsules,test,camera moved,Anomaly/044,1,0.20055,0
+plain,capsules,test,camera moved,Anomaly/047,1,0.54206,0
+plain,capsules,test,camera moved,Anomaly/051,1,0.5154,0
+plain,capsules,test,camera moved,Anomaly/054,1,0.4753,0
+plain,capsules,test,camera moved,Anomaly/058,1,0.44009,0
+plain,capsules,test,camera moved,Anomaly/061,1,0.34876,0
+plain,capsules,test,camera moved,Anomaly/064,1,0.6075,0
+plain,capsules,test,camera moved,Anomaly/068,1,0.25979,0
+plain,capsules,test,camera moved,Anomaly/071,1,0.26659,0
+plain,capsules,test,camera moved,Anomaly/075,1,0.28087,0
+plain,capsules,test,camera moved,Anomaly/078,1,0.33843,0
+plain,capsules,test,camera moved,Anomaly/081,1,0.24721,0
+plain,capsules,test,camera moved,Anomaly/085,1,0.32312,0
+plain,capsules,test,camera moved,Anomaly/088,1,0.27566,0
+plain,capsules,test,camera moved,Anomaly/092,1,0.16164,0
+plain,capsules,test,camera moved,Anomaly/095,1,0.21653,0
+plain,capsules,test,camera moved,Anomaly/099,1,0.3442,0
+varied,capsules,test,camera moved,Normal/062,0,0.20495,0
+varied,capsules,test,camera moved,Normal/179,0,0.20482,0
+varied,capsules,test,camera moved,Normal/324,0,0.30765,0
+varied,capsules,test,camera moved,Normal/576,0,0.15677,0
+varied,capsules,test,camera moved,Normal/484,0,0.18583,0
+varied,capsules,test,camera moved,Normal/237,0,0.15753,0
+varied,capsules,test,camera moved,Normal/214,0,0.21149,0
+varied,capsules,test,camera moved,Normal/377,0,0.22989,0
+varied,capsules,test,camera moved,Normal/172,0,0.25301,0
+varied,capsules,test,camera moved,Normal/400,0,0.17033,0
+varied,capsules,test,camera moved,Normal/525,0,0.29166,0
+varied,capsules,test,camera moved,Normal/320,0,0.20392,0
+varied,capsules,test,camera moved,Normal/417,0,0.13255,0
+varied,capsules,test,camera moved,Normal/011,0,0.19905,0
+varied,capsules,test,camera moved,Normal/159,0,0.21484,0
+varied,capsules,test,camera moved,Normal/026,0,0.13252,0
+varied,capsules,test,camera moved,Normal/402,0,0.19156,0
+varied,capsules,test,camera moved,Normal/016,0,0.17821,0
+varied,capsules,test,camera moved,Normal/208,0,0.27607,0
+varied,capsules,test,camera moved,Normal/552,0,0.28819,0
+varied,capsules,test,camera moved,Normal/027,0,0.31613,0
+varied,capsules,test,camera moved,Normal/013,0,0.24272,0
+varied,capsules,test,camera moved,Normal/457,0,0.18895,0
+varied,capsules,test,camera moved,Normal/174,0,0.26542,0
+varied,capsules,test,camera moved,Normal/286,0,0.1374,0
+varied,capsules,test,camera moved,Normal/024,0,0.21171,0
+varied,capsules,test,camera moved,Normal/479,0,0.24296,0
+varied,capsules,test,camera moved,Normal/196,0,0.20475,0
+varied,capsules,test,camera moved,Normal/488,0,0.18596,0
+varied,capsules,test,camera moved,Normal/168,0,0.22661,0
+varied,capsules,test,camera moved,Anomaly/000,1,0.21099,0
+varied,capsules,test,camera moved,Anomaly/003,1,0.30166,0
+varied,capsules,test,camera moved,Anomaly/006,1,0.23639,0
+varied,capsules,test,camera moved,Anomaly/010,1,0.25558,0
+varied,capsules,test,camera moved,Anomaly/013,1,0.2389,0
+varied,capsules,test,camera moved,Anomaly/017,1,0.23474,0
+varied,capsules,test,camera moved,Anomaly/020,1,0.30408,0
+varied,capsules,test,camera moved,Anomaly/023,1,0.25827,0
+varied,capsules,test,camera moved,Anomaly/027,1,0.27271,0
+varied,capsules,test,camera moved,Anomaly/030,1,0.29269,0
+varied,capsules,test,camera moved,Anomaly/034,1,0.26501,0
+varied,capsules,test,camera moved,Anomaly/037,1,0.20845,0
+varied,capsules,test,camera moved,Anomaly/040,1,0.19065,0
+varied,capsules,test,camera moved,Anomaly/044,1,0.20205,0
+varied,capsules,test,camera moved,Anomaly/047,1,0.56681,0
+varied,capsules,test,camera moved,Anomaly/051,1,0.58149,0
+varied,capsules,test,camera moved,Anomaly/054,1,0.5124,0
+varied,capsules,test,camera moved,Anomaly/058,1,0.44198,0
+varied,capsules,test,camera moved,Anomaly/061,1,0.35685,0
+varied,capsules,test,camera moved,Anomaly/064,1,0.61597,0
+varied,capsules,test,camera moved,Anomaly/068,1,0.2705,0
+varied,capsules,test,camera moved,Anomaly/071,1,0.26881,0
+varied,capsules,test,camera moved,Anomaly/075,1,0.29306,0
+varied,capsules,test,camera moved,Anomaly/078,1,0.31968,0
+varied,capsules,test,camera moved,Anomaly/081,1,0.25916,0
+varied,capsules,test,camera moved,Anomaly/085,1,0.34403,0
+varied,capsules,test,camera moved,Anomaly/088,1,0.32964,0
+varied,capsules,test,camera moved,Anomaly/092,1,0.16402,0
+varied,capsules,test,camera moved,Anomaly/095,1,0.25068,0
+varied,capsules,test,camera moved,Anomaly/099,1,0.35312,0

@@ -20,7 +20,8 @@ for data, first in (("visa", "final"), ("mvtec", "mvtec")):
         "crop + middle": rows(first, "ours-*.csv", "varied"),
         "crop + last": rows("last-block", f"{data}-*.csv", "varied", PCBS),
     }
-    print(f"\n## {data}\n\n| product | " + " | ".join(f"AUROC, caught: {n}" for n in systems) + " |")
+    head = " | ".join(f"AUROC, caught: {n}" for n in systems)
+    print(f"\n## {data}\n\n| product | {head} |")
     print("|---|---|---|---|")
     tables = {n: {t["part"]: t for t in per_part(r)} for n, r in systems.items()}
     for p in tables["PatchCore"]:

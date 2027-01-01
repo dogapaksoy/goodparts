@@ -1,0 +1,841 @@
+setup,part,role,condition,image,defect,score,refused
+plain,candle,calibration,clean,Normal/0838,0,0.09317,0
+plain,candle,calibration,clean,Normal/0721,0,0.15864,0
+plain,candle,calibration,clean,Normal/0592,0,0.09328,0
+plain,candle,calibration,clean,Normal/0349,0,0.12957,0
+plain,candle,calibration,clean,Normal/0115,0,0.1227,0
+plain,candle,calibration,clean,Normal/0846,0,0.09138,0
+plain,candle,calibration,clean,Normal/0273,0,0.12982,0
+plain,candle,calibration,clean,Normal/0702,0,0.07201,0
+plain,candle,calibration,clean,Normal/0145,0,0.11095,0
+plain,candle,calibration,clean,Normal/0641,0,0.08494,0
+plain,candle,calibration,clean,Normal/0984,0,0.11852,0
+plain,candle,calibration,clean,Normal/0794,0,0.0923,0
+plain,candle,calibration,clean,Normal/0073,0,0.11511,0
+plain,candle,calibration,clean,Normal/0109,0,0.11455,0
+plain,candle,calibration,clean,Normal/0240,0,0.10079,0
+plain,candle,calibration,clean,Normal/0511,0,0.17224,0
+plain,candle,calibration,clean,Normal/0925,0,0.13661,0
+plain,candle,calibration,clean,Normal/0307,0,0.13327,0
+plain,candle,calibration,clean,Normal/0009,0,0.09221,0
+plain,candle,calibration,clean,Normal/0304,0,0.09982,0
+plain,candle,calibration,clean,Normal/0853,0,0.17231,0
+plain,candle,calibration,clean,Normal/0551,0,0.14257,0
+plain,candle,calibration,clean,Normal/0863,0,0.09177,0
+plain,candle,calibration,clean,Normal/0158,0,0.10118,0
+plain,candle,calibration,clean,Normal/0947,0,0.11854,0
+plain,candle,calibration,clean,Normal/0817,0,0.09482,0
+plain,candle,calibration,clean,Normal/0870,0,0.117,0
+plain,candle,calibration,clean,Normal/0207,0,0.14355,0
+plain,candle,calibration,clean,Normal/0626,0,0.09145,0
+plain,candle,calibration,clean,Normal/0904,0,0.09339,0
+plain,candle,calibration,clean,Normal/0047,0,0.1153,0
+plain,candle,calibration,clean,Normal/0538,0,0.08114,0
+plain,candle,calibration,clean,Normal/0673,0,0.08681,0
+plain,candle,calibration,clean,Normal/0433,0,0.129,0
+plain,candle,calibration,clean,Normal/0436,0,0.10084,0
+plain,candle,calibration,clean,Normal/0482,0,0.10275,0
+plain,candle,calibration,clean,Normal/0616,0,0.09962,0
+plain,candle,calibration,clean,Normal/0444,0,0.12493,0
+plain,candle,calibration,clean,Normal/0329,0,0.11256,0
+plain,candle,calibration,clean,Normal/0650,0,0.10897,0
+varied,candle,calibration,clean,Normal/0838,0,0.09926,0
+varied,candle,calibration,clean,Normal/0721,0,0.16171,0
+varied,candle,calibration,clean,Normal/0592,0,0.09638,0
+varied,candle,calibration,clean,Normal/0349,0,0.12783,0
+varied,candle,calibration,clean,Normal/0115,0,0.12043,0
+varied,candle,calibration,clean,Normal/0846,0,0.10817,0
+varied,candle,calibration,clean,Normal/0273,0,0.13219,0
+varied,candle,calibration,clean,Normal/0702,0,0.08206,0
+varied,candle,calibration,clean,Normal/0145,0,0.12435,0
+varied,candle,calibration,clean,Normal/0641,0,0.08794,0
+varied,candle,calibration,clean,Normal/0984,0,0.12174,0
+varied,candle,calibration,clean,Normal/0794,0,0.09622,0
+varied,candle,calibration,clean,Normal/0073,0,0.11876,0
+varied,candle,calibration,clean,Normal/0109,0,0.10992,0
+varied,candle,calibration,clean,Normal/0240,0,0.0972,0
+varied,candle,calibration,clean,Normal/0511,0,0.1751,0
+varied,candle,calibration,clean,Normal/0925,0,0.13668,0
+varied,candle,calibration,clean,Normal/0307,0,0.14631,0
+varied,candle,calibration,clean,Normal/0009,0,0.08919,0
+varied,candle,calibration,clean,Normal/0304,0,0.11195,0
+varied,candle,calibration,clean,Normal/0853,0,0.17134,0
+varied,candle,calibration,clean,Normal/0551,0,0.15248,0
+varied,candle,calibration,clean,Normal/0863,0,0.09467,0
+varied,candle,calibration,clean,Normal/0158,0,0.11976,0
+varied,candle,calibration,clean,Normal/0947,0,0.11821,0
+varied,candle,calibration,clean,Normal/0817,0,0.09991,0
+varied,candle,calibration,clean,Normal/0870,0,0.11333,0
+varied,candle,calibration,clean,Normal/0207,0,0.14673,0
+varied,candle,calibration,clean,Normal/0626,0,0.0924,0
+varied,candle,calibration,clean,Normal/0904,0,0.09457,0
+varied,candle,calibration,clean,Normal/0047,0,0.12463,0
+varied,candle,calibration,clean,Normal/0538,0,0.07964,0
+varied,candle,calibration,clean,Normal/0673,0,0.08636,0
+varied,candle,calibration,clean,Normal/0433,0,0.13003,0
+varied,candle,calibration,clean,Normal/0436,0,0.11106,0
+varied,candle,calibration,clean,Normal/0482,0,0.09875,0
+varied,candle,calibration,clean,Normal/0616,0,0.09433,0
+varied,candle,calibration,clean,Normal/0444,0,0.12783,0
+varied,candle,calibration,clean,Normal/0329,0,0.10985,0
+varied,candle,calibration,clean,Normal/0650,0,0.10424,0
+varied,candle,calibration,setup darker,Normal/0838,0,0.10495,0
+varied,candle,calibration,setup darker,Normal/0721,0,0.15915,0
+varied,candle,calibration,setup darker,Normal/0592,0,0.09529,0
+varied,candle,calibration,setup darker,Normal/0349,0,0.12877,0
+varied,candle,calibration,setup darker,Normal/0115,0,0.11814,0
+varied,candle,calibration,setup darker,Normal/0846,0,0.11315,0
+varied,candle,calibration,setup darker,Normal/0273,0,0.1332,0
+varied,candle,calibration,setup darker,Normal/0702,0,0.08376,0
+varied,candle,calibration,setup darker,Normal/0145,0,0.12119,0
+varied,candle,calibration,setup darker,Normal/0641,0,0.08858,0
+varied,candle,calibration,setup darker,Normal/0984,0,0.11955,0
+varied,candle,calibration,setup darker,Normal/0794,0,0.09911,0
+varied,candle,calibration,setup darker,Normal/0073,0,0.1165,0
+varied,candle,calibration,setup darker,Normal/0109,0,0.10872,0
+varied,candle,calibration,setup darker,Normal/0240,0,0.09846,0
+varied,candle,calibration,setup darker,Normal/0511,0,0.14922,0
+varied,candle,calibration,setup darker,Normal/0925,0,0.13716,0
+varied,candle,calibration,setup darker,Normal/0307,0,0.14518,0
+varied,candle,calibration,setup darker,Normal/0009,0,0.09584,0
+varied,candle,calibration,setup darker,Normal/0304,0,0.1125,0
+varied,candle,calibration,setup darker,Normal/0853,0,0.15355,0
+varied,candle,calibration,setup darker,Normal/0551,0,0.1473,0
+varied,candle,calibration,setup darker,Normal/0863,0,0.08679,0
+varied,candle,calibration,setup darker,Normal/0158,0,0.12004,0
+varied,candle,calibration,setup darker,Normal/0947,0,0.12329,0
+varied,candle,calibration,setup darker,Normal/0817,0,0.09712,0
+varied,candle,calibration,setup darker,Normal/0870,0,0.11808,0
+varied,candle,calibration,setup darker,Normal/0207,0,0.14962,0
+varied,candle,calibration,setup darker,Normal/0626,0,0.09279,0
+varied,candle,calibration,setup darker,Normal/0904,0,0.09253,0
+varied,candle,calibration,setup darker,Normal/0047,0,0.12305,0
+varied,candle,calibration,setup darker,Normal/0538,0,0.07706,0
+varied,candle,calibration,setup darker,Normal/0673,0,0.08956,0
+varied,candle,calibration,setup darker,Normal/0433,0,0.12977,0
+varied,candle,calibration,setup darker,Normal/0436,0,0.11287,0
+varied,candle,calibration,setup darker,Normal/0482,0,0.09897,0
+varied,candle,calibration,setup darker,Normal/0616,0,0.09791,0
+varied,candle,calibration,setup darker,Normal/0444,0,0.13288,0
+varied,candle,calibration,setup darker,Normal/0329,0,0.11261,0
+varied,candle,calibration,setup darker,Normal/0650,0,0.11028,0
+varied,candle,calibration,setup brighter,Normal/0838,0,0.09178,0
+varied,candle,calibration,setup brighter,Normal/0721,0,0.15189,0
+varied,candle,calibration,setup brighter,Normal/0592,0,0.09263,0
+varied,candle,calibration,setup brighter,Normal/0349,0,0.1318,0
+varied,candle,calibration,setup brighter,Normal/0115,0,0.11799,0
+varied,candle,calibration,setup brighter,Normal/0846,0,0.1165,0
+varied,candle,calibration,setup brighter,Normal/0273,0,0.13225,0
+varied,candle,calibration,setup brighter,Normal/0702,0,0.09927,0
+varied,candle,calibration,setup brighter,Normal/0145,0,0.13577,0
+varied,candle,calibration,setup brighter,Normal/0641,0,0.09642,0
+varied,candle,calibration,setup brighter,Normal/0984,0,0.11799,0
+varied,candle,calibration,setup brighter,Normal/0794,0,0.10085,0
+varied,candle,calibration,setup brighter,Normal/0073,0,0.11642,0
+varied,candle,calibration,setup brighter,Normal/0109,0,0.11673,0
+varied,candle,calibration,setup brighter,Normal/0240,0,0.09652,0
+varied,candle,calibration,setup brighter,Normal/0511,0,0.16473,0
+varied,candle,calibration,setup brighter,Normal/0925,0,0.11958,0
+varied,candle,calibration,setup brighter,Normal/0307,0,0.14066,0
+varied,candle,calibration,setup brighter,Normal/0009,0,0.11269,0
+varied,candle,calibration,setup brighter,Normal/0304,0,0.10884,0
+varied,candle,calibration,setup brighter,Normal/0853,0,0.16414,0
+varied,candle,calibration,setup brighter,Normal/0551,0,0.15348,0
+varied,candle,calibration,setup brighter,Normal/0863,0,0.11041,0
+varied,candle,calibration,setup brighter,Normal/0158,0,0.11757,0
+varied,candle,calibration,setup brighter,Normal/0947,0,0.11618,0
+varied,candle,calibration,setup brighter,Normal/0817,0,0.11027,0
+varied,candle,calibration,setup brighter,Normal/0870,0,0.11013,0
+varied,candle,calibration,setup brighter,Normal/0207,0,0.13807,0
+varied,candle,calibration,setup brighter,Normal/0626,0,0.08888,0
+varied,candle,calibration,setup brighter,Normal/0904,0,0.09148,0
+varied,candle,calibration,setup brighter,Normal/0047,0,0.10795,0
+varied,candle,calibration,setup brighter,Normal/0538,0,0.107,0
+varied,candle,calibration,setup brighter,Normal/0673,0,0.10835,0
+varied,candle,calibration,setup brighter,Normal/0433,0,0.12668,0
+varied,candle,calibration,setup brighter,Normal/0436,0,0.11119,0
+varied,candle,calibration,setup brighter,Normal/0482,0,0.1013,0
+varied,candle,calibration,setup brighter,Normal/0616,0,0.08876,0
+varied,candle,calibration,setup brighter,Normal/0444,0,0.11902,0
+varied,candle,calibration,setup brighter,Normal/0329,0,0.09814,0
+varied,candle,calibration,setup brighter,Normal/0650,0,0.12785,0
+varied,candle,calibration,setup defocus,Normal/0838,0,0.115,1
+varied,candle,calibration,setup defocus,Normal/0721,0,0.14503,1
+varied,candle,calibration,setup defocus,Normal/0592,0,0.11449,1
+varied,candle,calibration,setup defocus,Normal/0349,0,0.14052,1
+varied,candle,calibration,setup defocus,Normal/0115,0,0.12561,1
+varied,candle,calibration,setup defocus,Normal/0846,0,0.1309,1
+varied,candle,calibration,setup defocus,Normal/0273,0,0.14756,1
+varied,candle,calibration,setup defocus,Normal/0702,0,0.09672,1
+varied,candle,calibration,setup defocus,Normal/0145,0,0.12733,1
+varied,candle,calibration,setup defocus,Normal/0641,0,0.10803,1
+varied,candle,calibration,setup defocus,Normal/0984,0,0.11354,1
+varied,candle,calibration,setup defocus,Normal/0794,0,0.10837,1
+varied,candle,calibration,setup defocus,Normal/0073,0,0.1131,1
+varied,candle,calibration,setup defocus,Normal/0109,0,0.12329,1
+varied,candle,calibration,setup defocus,Normal/0240,0,0.11213,1
+varied,candle,calibration,setup defocus,Normal/0511,0,0.16505,1
+varied,candle,calibration,setup defocus,Normal/0925,0,0.14333,1
+varied,candle,calibration,setup defocus,Normal/0307,0,0.1433,1
+varied,candle,calibration,setup defocus,Normal/0009,0,0.08454,1
+varied,candle,calibration,setup defocus,Normal/0304,0,0.09976,1
+varied,candle,calibration,setup defocus,Normal/0853,0,0.17013,1
+varied,candle,calibration,setup defocus,Normal/0551,0,0.16085,1
+varied,candle,calibration,setup defocus,Normal/0863,0,0.08997,1
+varied,candle,calibration,setup defocus,Normal/0158,0,0.12719,1
+varied,candle,calibration,setup defocus,Normal/0947,0,0.12185,1
+varied,candle,calibration,setup defocus,Normal/0817,0,0.09645,1
+varied,candle,calibration,setup defocus,Normal/0870,0,0.12299,1
+varied,candle,calibration,setup defocus,Normal/0207,0,0.13854,1
+varied,candle,calibration,setup defocus,Normal/0626,0,0.09877,1
+varied,candle,calibration,setup defocus,Normal/0904,0,0.1015,1
+varied,candle,calibration,setup defocus,Normal/0047,0,0.11951,1
+varied,candle,calibration,setup defocus,Normal/0538,0,0.09321,1
+varied,candle,calibration,setup defocus,Normal/0673,0,0.09045,1
+varied,candle,calibration,setup defocus,Normal/0433,0,0.11665,1
+varied,candle,calibration,setup defocus,Normal/0436,0,0.11538,1
+varied,candle,calibration,setup defocus,Normal/0482,0,0.10103,1
+varied,candle,calibration,setup defocus,Normal/0616,0,0.09646,1
+varied,candle,calibration,setup defocus,Normal/0444,0,0.13815,1
+varied,candle,calibration,setup defocus,Normal/0329,0,0.11931,1
+varied,candle,calibration,setup defocus,Normal/0650,0,0.0997,1
+plain,candle,test,clean,Normal/0790,0,0.10015,0
+plain,candle,test,clean,Normal/0107,0,0.11387,0
+plain,candle,test,clean,Normal/0484,0,0.08874,0
+plain,candle,test,clean,Normal/0690,0,0.11605,0
+plain,candle,test,clean,Normal/0303,0,0.12846,0
+plain,candle,test,clean,Normal/0237,0,0.09563,0
+plain,candle,test,clean,Normal/0394,0,0.13108,0
+plain,candle,test,clean,Normal/0214,0,0.09486,0
+plain,candle,test,clean,Normal/0985,0,0.10588,0
+plain,candle,test,clean,Normal/0657,0,0.08717,0
+plain,candle,test,clean,Normal/0377,0,0.11665,0
+plain,candle,test,clean,Normal/0659,0,0.09004,0
+plain,candle,test,clean,Normal/0514,0,0.09721,0
+plain,candle,test,clean,Normal/0617,0,0.14863,0
+plain,candle,test,clean,Normal/0725,0,0.11416,0
+plain,candle,test,clean,Normal/0172,0,0.10119,0
+plain,candle,test,clean,Normal/0996,0,0.13368,0
+plain,candle,test,clean,Normal/0483,0,0.10943,0
+plain,candle,test,clean,Normal/0654,0,0.08852,0
+plain,candle,test,clean,Normal/0400,0,0.14313,0
+plain,candle,test,clean,Normal/0469,0,0.15393,0
+plain,candle,test,clean,Normal/0525,0,0.09845,0
+plain,candle,test,clean,Normal/0170,0,0.06715,0
+plain,candle,test,clean,Normal/0631,0,0.09185,0
+plain,candle,test,clean,Normal/0685,0,0.08291,0
+plain,candle,test,clean,Normal/0320,0,0.09756,0
+plain,candle,test,clean,Normal/0869,0,0.09683,0
+plain,candle,test,clean,Normal/0423,0,0.11427,0
+plain,candle,test,clean,Normal/0417,0,0.12075,0
+plain,candle,test,clean,Normal/0751,0,0.07821,0
+plain,candle,test,clean,Normal/0764,0,0.08854,0
+plain,candle,test,clean,Normal/0967,0,0.09689,0
+plain,candle,test,clean,Normal/0730,0,0.16576,0
+plain,candle,test,clean,Normal/0306,0,0.13628,0
+plain,candle,test,clean,Normal/0011,0,0.09171,0
+plain,candle,test,clean,Normal/0215,0,0.15345,0
+plain,candle,test,clean,Normal/0159,0,0.09889,0
+plain,candle,test,clean,Normal/0629,0,0.09745,0
+plain,candle,test,clean,Normal/0694,0,0.09573,0
+plain,candle,test,clean,Normal/0518,0,0.09831,0
+plain,candle,test,clean,Normal/0026,0,0.12007,0
+plain,candle,test,clean,Normal/0844,0,0.11267,0
+plain,candle,test,clean,Normal/0953,0,0.11854,0
+plain,candle,test,clean,Normal/0900,0,0.11456,0
+plain,candle,test,clean,Normal/0402,0,0.11304,0
+plain,candle,test,clean,Normal/0621,0,0.09675,0
+plain,candle,test,clean,Normal/0294,0,0.09303,0
+plain,candle,test,clean,Normal/0016,0,0.10657,0
+plain,candle,test,clean,Normal/0046,0,0.15396,0
+plain,candle,test,clean,Normal/0705,0,0.07829,0
+plain,candle,test,clean,Normal/0208,0,0.08969,0
+plain,candle,test,clean,Normal/0674,0,0.13048,0
+plain,candle,test,clean,Normal/0427,0,0.28262,0
+plain,candle,test,clean,Normal/0552,0,0.13447,0
+plain,candle,test,clean,Normal/0804,0,0.10148,0
+plain,candle,test,clean,Normal/0333,0,0.09635,0
+plain,candle,test,clean,Normal/0027,0,0.12404,0
+plain,candle,test,clean,Normal/0100,0,0.10109,0
+plain,candle,test,clean,Normal/0800,0,0.08151,0
+plain,candle,test,clean,Normal/0923,0,0.12529,0
+plain,candle,test,clean,Normal/0755,0,0.12234,0
+plain,candle,test,clean,Normal/0013,0,0.12459,0
+plain,candle,test,clean,Normal/0297,0,0.07008,0
+plain,candle,test,clean,Normal/0768,0,0.09721,0
+plain,candle,test,clean,Normal/0457,0,0.11759,0
+plain,candle,test,clean,Normal/0520,0,0.10162,0
+plain,candle,test,clean,Normal/0952,0,0.15499,0
+plain,candle,test,clean,Normal/0871,0,0.10626,0
+plain,candle,test,clean,Normal/0811,0,0.11327,0
+plain,candle,test,clean,Normal/0174,0,0.09427,0
+plain,candle,test,clean,Normal/0648,0,0.08571,0
+plain,candle,test,clean,Normal/0261,0,0.11599,0
+plain,candle,test,clean,Normal/0784,0,0.09826,0
+plain,candle,test,clean,Normal/0935,0,0.12225,0
+plain,candle,test,clean,Normal/0286,0,0.08812,0
+plain,candle,test,clean,Normal/0779,0,0.1351,0
+plain,candle,test,clean,Normal/0363,0,0.11071,0
+plain,candle,test,clean,Normal/0619,0,0.07548,0
+plain,candle,test,clean,Normal/0024,0,0.12948,0
+plain,candle,test,clean,Normal/0735,0,0.12307,0
+plain,candle,test,clean,Normal/0688,0,0.1215,0
+plain,candle,test,clean,Normal/0796,0,0.11419,0
+plain,candle,test,clean,Normal/0178,0,0.11304,0
+plain,candle,test,clean,Normal/0797,0,0.10791,0
+plain,candle,test,clean,Normal/0920,0,0.09253,0
+plain,candle,test,clean,Normal/0479,0,0.17271,0
+plain,candle,test,clean,Normal/0684,0,0.09419,0
+plain,candle,test,clean,Normal/0739,0,0.09568,0
+plain,candle,test,clean,Normal/0569,0,0.09161,0
+plain,candle,test,clean,Normal/0196,0,0.10658,0
+plain,candle,test,clean,Normal/0892,0,0.12533,0
+plain,candle,test,clean,Normal/0964,0,0.14302,0
+plain,candle,test,clean,Normal/0187,0,0.10528,0
+plain,candle,test,clean,Normal/0488,0,0.15961,0
+plain,candle,test,clean,Normal/0994,0,0.09506,0
+plain,candle,test,clean,Normal/0545,0,0.09719,0
+plain,candle,test,clean,Normal/0615,0,0.09213,0
+plain,candle,test,clean,Normal/0974,0,0.11332,0
+plain,candle,test,clean,Normal/0490,0,0.12823,0
+plain,candle,test,clean,Normal/0168,0,0.09948,0
+plain,candle,test,clean,Anomaly/000,1,0.1354,0
+plain,candle,test,clean,Anomaly/001,1,0.29201,0
+plain,candle,test,clean,Anomaly/002,1,0.14874,0
+plain,candle,test,clean,Anomaly/003,1,0.24454,0
+plain,candle,test,clean,Anomaly/004,1,0.24133,0
+plain,candle,test,clean,Anomaly/005,1,0.22865,0
+plain,candle,test,clean,Anomaly/006,1,0.24553,0
+plain,candle,test,clean,Anomaly/007,1,0.20187,0
+plain,candle,test,clean,Anomaly/008,1,0.2051,0
+plain,candle,test,clean,Anomaly/009,1,0.30802,0
+plain,candle,test,clean,Anomaly/010,1,0.20254,0
+plain,candle,test,clean,Anomaly/011,1,0.13606,0
+plain,candle,test,clean,Anomaly/012,1,0.20062,0
+plain,candle,test,clean,Anomaly/013,1,0.18433,0
+plain,candle,test,clean,Anomaly/014,1,0.14335,0
+plain,candle,test,clean,Anomaly/015,1,0.143,0
+plain,candle,test,clean,Anomaly/016,1,0.14957,0
+plain,candle,test,clean,Anomaly/017,1,0.12283,0
+plain,candle,test,clean,Anomaly/018,1,0.16928,0
+plain,candle,test,clean,Anomaly/019,1,0.15865,0
+plain,candle,test,clean,Anomaly/020,1,0.27541,0
+plain,candle,test,clean,Anomaly/021,1,0.20604,0
+plain,candle,test,clean,Anomaly/022,1,0.14544,0
+plain,candle,test,clean,Anomaly/023,1,0.18413,0
+plain,candle,test,clean,Anomaly/024,1,0.2682,0
+plain,candle,test,clean,Anomaly/025,1,0.23204,0
+plain,candle,test,clean,Anomaly/026,1,0.22016,0
+plain,candle,test,clean,Anomaly/027,1,0.13794,0
+plain,candle,test,clean,Anomaly/028,1,0.29728,0
+plain,candle,test,clean,Anomaly/029,1,0.17465,0
+plain,candle,test,clean,Anomaly/030,1,0.2337,0
+plain,candle,test,clean,Anomaly/031,1,0.12119,0
+plain,candle,test,clean,Anomaly/032,1,0.2017,0
+plain,candle,test,clean,Anomaly/033,1,0.12331,0
+plain,candle,test,clean,Anomaly/034,1,0.1362,0
+plain,candle,test,clean,Anomaly/035,1,0.16003,0
+plain,candle,test,clean,Anomaly/036,1,0.15807,0
+plain,candle,test,clean,Anomaly/037,1,0.13635,0
+plain,candle,test,clean,Anomaly/038,1,0.15963,0
+plain,candle,test,clean,Anomaly/039,1,0.15502,0
+plain,candle,test,clean,Anomaly/040,1,0.22279,0
+plain,candle,test,clean,Anomaly/041,1,0.21448,0
+plain,candle,test,clean,Anomaly/042,1,0.18053,0
+plain,candle,test,clean,Anomaly/043,1,0.20686,0
+plain,candle,test,clean,Anomaly/044,1,0.21529,0
+plain,candle,test,clean,Anomaly/045,1,0.15526,0
+plain,candle,test,clean,Anomaly/046,1,0.18631,0
+plain,candle,test,clean,Anomaly/047,1,0.2403,0
+plain,candle,test,clean,Anomaly/048,1,0.26827,0
+plain,candle,test,clean,Anomaly/049,1,0.26964,0
+plain,candle,test,clean,Anomaly/050,1,0.15357,0
+plain,candle,test,clean,Anomaly/051,1,0.15592,0
+plain,candle,test,clean,Anomaly/052,1,0.22226,0
+plain,candle,test,clean,Anomaly/053,1,0.23712,0
+plain,candle,test,clean,Anomaly/054,1,0.13582,0
+plain,candle,test,clean,Anomaly/055,1,0.19571,0
+plain,candle,test,clean,Anomaly/056,1,0.18122,0
+plain,candle,test,clean,Anomaly/057,1,0.18651,0
+plain,candle,test,clean,Anomaly/058,1,0.1558,0
+plain,candle,test,clean,Anomaly/059,1,0.14547,0
+plain,candle,test,clean,Anomaly/060,1,0.21376,0
+plain,candle,test,clean,Anomaly/061,1,0.41141,0
+plain,candle,test,clean,Anomaly/062,1,0.17856,0
+plain,candle,test,clean,Anomaly/063,1,0.3461,0
+plain,candle,test,clean,Anomaly/064,1,0.34849,0
+plain,candle,test,clean,Anomaly/065,1,0.34325,0
+plain,candle,test,clean,Anomaly/066,1,0.30797,0
+plain,candle,test,clean,Anomaly/067,1,0.25085,0
+plain,candle,test,clean,Anomaly/068,1,0.58738,0
+plain,candle,test,clean,Anomaly/069,1,0.20872,0
+plain,candle,test,clean,Anomaly/070,1,0.39143,0
+plain,candle,test,clean,Anomaly/071,1,0.23829,0
+plain,candle,test,clean,Anomaly/072,1,0.23386,0
+plain,candle,test,clean,Anomaly/073,1,0.22191,0
+plain,candle,test,clean,Anomaly/074,1,0.30281,0
+plain,candle,test,clean,Anomaly/075,1,0.32557,0
+plain,candle,test,clean,Anomaly/076,1,0.30784,0
+plain,candle,test,clean,Anomaly/077,1,0.28367,0
+plain,candle,test,clean,Anomaly/078,1,0.30722,0
+plain,candle,test,clean,Anomaly/079,1,0.38437,0
+plain,candle,test,clean,Anomaly/080,1,0.26317,0
+plain,candle,test,clean,Anomaly/081,1,0.41647,0
+plain,candle,test,clean,Anomaly/082,1,0.21551,0
+plain,candle,test,clean,Anomaly/083,1,0.29849,0
+plain,candle,test,clean,Anomaly/084,1,0.39849,0
+plain,candle,test,clean,Anomaly/085,1,0.36385,0
+plain,candle,test,clean,Anomaly/086,1,0.25656,0
+plain,candle,test,clean,Anomaly/087,1,0.13448,0
+plain,candle,test,clean,Anomaly/088,1,0.2572,0
+plain,candle,test,clean,Anomaly/089,1,0.28964,0
+plain,candle,test,clean,Anomaly/090,1,0.19786,0
+plain,candle,test,clean,Anomaly/091,1,0.2181,0
+plain,candle,test,clean,Anomaly/092,1,0.18548,0
+plain,candle,test,clean,Anomaly/093,1,0.31543,0
+plain,candle,test,clean,Anomaly/094,1,0.19545,0
+plain,candle,test,clean,Anomaly/095,1,0.19358,0
+plain,candle,test,clean,Anomaly/096,1,0.3503,0
+plain,candle,test,clean,Anomaly/097,1,0.34584,0
+plain,candle,test,clean,Anomaly/098,1,0.18141,0
+plain,candle,test,clean,Anomaly/099,1,0.26509,0
+varied,candle,test,clean,Normal/0790,0,0.09647,0
+varied,candle,test,clean,Normal/0107,0,0.11595,0
+varied,candle,test,clean,Normal/0484,0,0.09031,0
+varied,candle,test,clean,Normal/0690,0,0.11641,0
+varied,candle,test,clean,Normal/0303,0,0.13437,0
+varied,candle,test,clean,Normal/0237,0,0.11123,0
+varied,candle,test,clean,Normal/0394,0,0.13978,0
+varied,candle,test,clean,Normal/0214,0,0.10293,0
+varied,candle,test,clean,Normal/0985,0,0.10526,0
+varied,candle,test,clean,Normal/0657,0,0.08684,0
+varied,candle,test,clean,Normal/0377,0,0.11825,0
+varied,candle,test,clean,Normal/0659,0,0.09077,0
+varied,candle,test,clean,Normal/0514,0,0.10371,0
+varied,candle,test,clean,Normal/0617,0,0.14956,0
+varied,candle,test,clean,Normal/0725,0,0.12037,0
+varied,candle,test,clean,Normal/0172,0,0.1057,0
+varied,candle,test,clean,Normal/0996,0,0.14116,0
+varied,candle,test,clean,Normal/0483,0,0.11672,0
+varied,candle,test,clean,Normal/0654,0,0.09677,0
+varied,candle,test,clean,Normal/0400,0,0.14806,0
+varied,candle,test,clean,Normal/0469,0,0.14878,0
+varied,candle,test,clean,Normal/0525,0,0.10512,0
+varied,candle,test,clean,Normal/0170,0,0.07313,0
+varied,candle,test,clean,Normal/0631,0,0.09781,0
+varied,candle,test,clean,Normal/0685,0,0.08946,0
+varied,candle,test,clean,Normal/0320,0,0.10517,0
+varied,candle,test,clean,Normal/0869,0,0.0985,0
+varied,candle,test,clean,Normal/0423,0,0.10368,0
+varied,candle,test,clean,Normal/0417,0,0.12027,0
+varied,candle,test,clean,Normal/0751,0,0.07875,0
+varied,candle,test,clean,Normal/0764,0,0.10111,0
+varied,candle,test,clean,Normal/0967,0,0.11542,0
+varied,candle,test,clean,Normal/0730,0,0.17631,0
+varied,candle,test,clean,Normal/0306,0,0.1285,0
+varied,candle,test,clean,Normal/0011,0,0.09929,0
+varied,candle,test,clean,Normal/0215,0,0.15678,0
+varied,candle,test,clean,Normal/0159,0,0.10677,0
+varied,candle,test,clean,Normal/0629,0,0.10189,0
+varied,candle,test,clean,Normal/0694,0,0.11027,0
+varied,candle,test,clean,Normal/0518,0,0.1097,0
+varied,candle,test,clean,Normal/0026,0,0.12114,0
+varied,candle,test,clean,Normal/0844,0,0.12504,0
+varied,candle,test,clean,Normal/0953,0,0.12049,0
+varied,candle,test,clean,Normal/0900,0,0.11109,0
+varied,candle,test,clean,Normal/0402,0,0.11924,0
+varied,candle,test,clean,Normal/0621,0,0.10134,0
+varied,candle,test,clean,Normal/0294,0,0.09704,0
+varied,candle,test,clean,Normal/0016,0,0.10612,0
+varied,candle,test,clean,Normal/0046,0,0.16066,0
+varied,candle,test,clean,Normal/0705,0,0.08936,0
+varied,candle,test,clean,Normal/0208,0,0.10484,0
+varied,candle,test,clean,Normal/0674,0,0.13858,0
+varied,candle,test,clean,Normal/0427,0,0.28231,0
+varied,candle,test,clean,Normal/0552,0,0.13154,0
+varied,candle,test,clean,Normal/0804,0,0.11043,0
+varied,candle,test,clean,Normal/0333,0,0.10781,0
+varied,candle,test,clean,Normal/0027,0,0.1163,0
+varied,candle,test,clean,Normal/0100,0,0.10426,0
+varied,candle,test,clean,Normal/0800,0,0.08152,0
+varied,candle,test,clean,Normal/0923,0,0.12967,0
+varied,candle,test,clean,Normal/0755,0,0.12324,0
+varied,candle,test,clean,Normal/0013,0,0.13041,0
+varied,candle,test,clean,Normal/0297,0,0.07685,0
+varied,candle,test,clean,Normal/0768,0,0.10283,0
+varied,candle,test,clean,Normal/0457,0,0.12097,0
+varied,candle,test,clean,Normal/0520,0,0.09767,0
+varied,candle,test,clean,Normal/0952,0,0.1491,0
+varied,candle,test,clean,Normal/0871,0,0.10643,0
+varied,candle,test,clean,Normal/0811,0,0.11823,0
+varied,candle,test,clean,Normal/0174,0,0.10184,0
+varied,candle,test,clean,Normal/0648,0,0.09697,0
+varied,candle,test,clean,Normal/0261,0,0.11902,0
+varied,candle,test,clean,Normal/0784,0,0.10094,0
+varied,candle,test,clean,Normal/0935,0,0.11719,0
+varied,candle,test,clean,Normal/0286,0,0.08775,0
+varied,candle,test,clean,Normal/0779,0,0.14704,0
+varied,candle,test,clean,Normal/0363,0,0.12547,0
+varied,candle,test,clean,Normal/0619,0,0.08294,0
+varied,candle,test,clean,Normal/0024,0,0.12876,0
+varied,candle,test,clean,Normal/0735,0,0.1289,0
+varied,candle,test,clean,Normal/0688,0,0.11947,0
+varied,candle,test,clean,Normal/0796,0,0.11357,0
+varied,candle,test,clean,Normal/0178,0,0.11039,0
+varied,candle,test,clean,Normal/0797,0,0.10748,0
+varied,candle,test,clean,Normal/0920,0,0.09558,0
+varied,candle,test,clean,Normal/0479,0,0.16528,0
+varied,candle,test,clean,Normal/0684,0,0.10717,0
+varied,candle,test,clean,Normal/0739,0,0.10561,0
+varied,candle,test,clean,Normal/0569,0,0.0956,0
+varied,candle,test,clean,Normal/0196,0,0.10873,0
+varied,candle,test,clean,Normal/0892,0,0.13371,0
+varied,candle,test,clean,Normal/0964,0,0.14926,0
+varied,candle,test,clean,Normal/0187,0,0.10294,0
+varied,candle,test,clean,Normal/0488,0,0.16024,0
+varied,candle,test,clean,Normal/0994,0,0.0991,0
+varied,candle,test,clean,Normal/0545,0,0.10478,0
+varied,candle,test,clean,Normal/0615,0,0.10259,0
+varied,candle,test,clean,Normal/0974,0,0.11492,0
+varied,candle,test,clean,Normal/0490,0,0.14049,0
+varied,candle,test,clean,Normal/0168,0,0.10013,0
+varied,candle,test,clean,Anomaly/000,1,0.14093,0
+varied,candle,test,clean,Anomaly/001,1,0.26894,0
+varied,candle,test,clean,Anomaly/002,1,0.14717,0
+varied,candle,test,clean,Anomaly/003,1,0.24108,0
+varied,candle,test,clean,Anomaly/004,1,0.22443,0
+varied,candle,test,clean,Anomaly/005,1,0.21888,0
+varied,candle,test,clean,Anomaly/006,1,0.2437,0
+varied,candle,test,clean,Anomaly/007,1,0.20007,0
+varied,candle,test,clean,Anomaly/008,1,0.20266,0
+varied,candle,test,clean,Anomaly/009,1,0.29871,0
+varied,candle,test,clean,Anomaly/010,1,0.21116,0
+varied,candle,test,clean,Anomaly/011,1,0.13626,0
+varied,candle,test,clean,Anomaly/012,1,0.19626,0
+varied,candle,test,clean,Anomaly/013,1,0.1859,0
+varied,candle,test,clean,Anomaly/014,1,0.14214,0
+varied,candle,test,clean,Anomaly/015,1,0.14914,0
+varied,candle,test,clean,Anomaly/016,1,0.1592,0
+varied,candle,test,clean,Anomaly/017,1,0.12607,0
+varied,candle,test,clean,Anomaly/018,1,0.17051,0
+varied,candle,test,clean,Anomaly/019,1,0.16277,0
+varied,candle,test,clean,Anomaly/020,1,0.27967,0
+varied,candle,test,clean,Anomaly/021,1,0.20153,0
+varied,candle,test,clean,Anomaly/022,1,0.13873,0
+varied,candle,test,clean,Anomaly/023,1,0.18409,0
+varied,candle,test,clean,Anomaly/024,1,0.26649,0
+varied,candle,test,clean,Anomaly/025,1,0.22596,0
+varied,candle,test,clean,Anomaly/026,1,0.21703,0
+varied,candle,test,clean,Anomaly/027,1,0.14784,0
+varied,candle,test,clean,Anomaly/028,1,0.30238,0
+varied,candle,test,clean,Anomaly/029,1,0.17233,0
+varied,candle,test,clean,Anomaly/030,1,0.23808,0
+varied,candle,test,clean,Anomaly/031,1,0.12419,0
+varied,candle,test,clean,Anomaly/032,1,0.16649,0
+varied,candle,test,clean,Anomaly/033,1,0.1298,0
+varied,candle,test,clean,Anomaly/034,1,0.13859,0
+varied,candle,test,clean,Anomaly/035,1,0.16159,0
+varied,candle,test,clean,Anomaly/036,1,0.15847,0
+varied,candle,test,clean,Anomaly/037,1,0.13981,0
+varied,candle,test,clean,Anomaly/038,1,0.15652,0
+varied,candle,test,clean,Anomaly/039,1,0.16408,0
+varied,candle,test,clean,Anomaly/040,1,0.22115,0
+varied,candle,test,clean,Anomaly/041,1,0.20642,0
+varied,candle,test,clean,Anomaly/042,1,0.17505,0
+varied,candle,test,clean,Anomaly/043,1,0.19962,0
+varied,candle,test,clean,Anomaly/044,1,0.20567,0
+varied,candle,test,clean,Anomaly/045,1,0.16633,0
+varied,candle,test,clean,Anomaly/046,1,0.18635,0
+varied,candle,test,clean,Anomaly/047,1,0.23288,0
+varied,candle,test,clean,Anomaly/048,1,0.25179,0
+varied,candle,test,clean,Anomaly/049,1,0.26033,0
+varied,candle,test,clean,Anomaly/050,1,0.15183,0
+varied,candle,test,clean,Anomaly/051,1,0.14194,0
+varied,candle,test,clean,Anomaly/052,1,0.21205,0
+varied,candle,test,clean,Anomaly/053,1,0.22088,0
+varied,candle,test,clean,Anomaly/054,1,0.14171,0
+varied,candle,test,clean,Anomaly/055,1,0.19498,0
+varied,candle,test,clean,Anomaly/056,1,0.16999,0
+varied,candle,test,clean,Anomaly/057,1,0.17074,0
+varied,candle,test,clean,Anomaly/058,1,0.15316,0
+varied,candle,test,clean,Anomaly/059,1,0.13835,0
+varied,candle,test,clean,Anomaly/060,1,0.21716,0
+varied,candle,test,clean,Anomaly/061,1,0.40569,0
+varied,candle,test,clean,Anomaly/062,1,0.17644,0
+varied,candle,test,clean,Anomaly/063,1,0.34921,0
+varied,candle,test,clean,Anomaly/064,1,0.35265,0
+varied,candle,test,clean,Anomaly/065,1,0.34435,0
+varied,candle,test,clean,Anomaly/066,1,0.30149,0
+varied,candle,test,clean,Anomaly/067,1,0.24287,0
+varied,candle,test,clean,Anomaly/068,1,0.581,0
+varied,candle,test,clean,Anomaly/069,1,0.19954,0
+varied,candle,test,clean,Anomaly/070,1,0.40884,0
+varied,candle,test,clean,Anomaly/071,1,0.25684,0
+varied,candle,test,clean,Anomaly/072,1,0.22737,0
+varied,candle,test,clean,Anomaly/073,1,0.21913,0
+varied,candle,test,clean,Anomaly/074,1,0.31262,0
+varied,candle,test,clean,Anomaly/075,1,0.33059,0
+varied,candle,test,clean,Anomaly/076,1,0.29834,0
+varied,candle,test,clean,Anomaly/077,1,0.28812,0
+varied,candle,test,clean,Anomaly/078,1,0.33648,0
+varied,candle,test,clean,Anomaly/079,1,0.386,0
+varied,candle,test,clean,Anomaly/080,1,0.24659,0
+varied,candle,test,clean,Anomaly/081,1,0.40758,0
+varied,candle,test,clean,Anomaly/082,1,0.21528,0
+varied,candle,test,clean,Anomaly/083,1,0.29087,0
+varied,candle,test,clean,Anomaly/084,1,0.40967,0
+varied,candle,test,clean,Anomaly/085,1,0.35893,0
+varied,candle,test,clean,Anomaly/086,1,0.25431,0
+varied,candle,test,clean,Anomaly/087,1,0.13886,0
+varied,candle,test,clean,Anomaly/088,1,0.27075,0
+varied,candle,test,clean,Anomaly/089,1,0.29007,0
+varied,candle,test,clean,Anomaly/090,1,0.1957,0
+varied,candle,test,clean,Anomaly/091,1,0.21596,0
+varied,candle,test,clean,Anomaly/092,1,0.19686,0
+varied,candle,test,clean,Anomaly/093,1,0.30749,0
+varied,candle,test,clean,Anomaly/094,1,0.18352,0
+varied,candle,test,clean,Anomaly/095,1,0.20151,0
+varied,candle,test,clean,Anomaly/096,1,0.34912,0
+varied,candle,test,clean,Anomaly/097,1,0.34494,0
+varied,candle,test,clean,Anomaly/098,1,0.17785,0
+varied,candle,test,clean,Anomaly/099,1,0.25538,0
+plain,candle,test,brighter,Normal/0790,0,0.11229,0
+plain,candle,test,brighter,Normal/0690,0,0.1619,0
+plain,candle,test,brighter,Normal/0394,0,0.17392,0
+plain,candle,test,brighter,Normal/0377,0,0.214,0
+plain,candle,test,brighter,Normal/0617,0,0.15954,0
+plain,candle,test,brighter,Normal/0483,0,0.12561,0
+plain,candle,test,brighter,Normal/0469,0,0.14688,0
+plain,candle,test,brighter,Normal/0631,0,0.16557,0
+plain,candle,test,brighter,Normal/0423,0,0.10444,0
+plain,candle,test,brighter,Normal/0764,0,0.12322,0
+plain,candle,test,brighter,Normal/0011,0,0.15692,0
+plain,candle,test,brighter,Normal/0629,0,0.12704,0
+plain,candle,test,brighter,Normal/0026,0,0.12753,0
+plain,candle,test,brighter,Normal/0402,0,0.13897,0
+plain,candle,test,brighter,Normal/0016,0,0.13798,0
+plain,candle,test,brighter,Normal/0674,0,0.13966,0
+plain,candle,test,brighter,Normal/0804,0,0.12861,0
+plain,candle,test,brighter,Normal/0800,0,0.10789,0
+plain,candle,test,brighter,Normal/0013,0,0.13908,0
+plain,candle,test,brighter,Normal/0457,0,0.12791,0
+plain,candle,test,brighter,Normal/0811,0,0.1471,0
+plain,candle,test,brighter,Normal/0261,0,0.12995,0
+plain,candle,test,brighter,Normal/0779,0,0.16997,0
+plain,candle,test,brighter,Normal/0024,0,0.15038,0
+plain,candle,test,brighter,Normal/0796,0,0.13184,0
+plain,candle,test,brighter,Normal/0479,0,0.12096,0
+plain,candle,test,brighter,Normal/0569,0,0.12851,0
+plain,candle,test,brighter,Normal/0187,0,0.12791,0
+plain,candle,test,brighter,Normal/0545,0,0.12284,0
+plain,candle,test,brighter,Normal/0168,0,0.10505,0
+plain,candle,test,brighter,Anomaly/000,1,0.17949,0
+plain,candle,test,brighter,Anomaly/003,1,0.26214,0
+plain,candle,test,brighter,Anomaly/006,1,0.21302,0
+plain,candle,test,brighter,Anomaly/010,1,0.20783,0
+plain,candle,test,brighter,Anomaly/013,1,0.20812,0
+plain,candle,test,brighter,Anomaly/017,1,0.14047,0
+plain,candle,test,brighter,Anomaly/020,1,0.26438,0
+plain,candle,test,brighter,Anomaly/023,1,0.22733,0
+plain,candle,test,brighter,Anomaly/027,1,0.2433,0
+plain,candle,test,brighter,Anomaly/030,1,0.22053,0
+plain,candle,test,brighter,Anomaly/034,1,0.14648,0
+plain,candle,test,brighter,Anomaly/037,1,0.16119,0
+plain,candle,test,brighter,Anomaly/040,1,0.1663,0
+plain,candle,test,brighter,Anomaly/044,1,0.19542,0
+plain,candle,test,brighter,Anomaly/047,1,0.12629,0
+plain,candle,test,brighter,Anomaly/051,1,0.12504,0
+plain,candle,test,brighter,Anomaly/054,1,0.14498,0
+plain,candle,test,brighter,Anomaly/058,1,0.12896,0
+plain,candle,test,brighter,Anomaly/061,1,0.36861,0
+plain,candle,test,brighter,Anomaly/064,1,0.35723,0
+plain,candle,test,brighter,Anomaly/068,1,0.5063,0
+plain,candle,test,brighter,Anomaly/071,1,0.21823,0
+plain,candle,test,brighter,Anomaly/075,1,0.27398,0
+plain,candle,test,brighter,Anomaly/078,1,0.31296,0
+plain,candle,test,brighter,Anomaly/081,1,0.4151,0
+plain,candle,test,brighter,Anomaly/085,1,0.33029,0
+plain,candle,test,brighter,Anomaly/088,1,0.2793,0
+plain,candle,test,brighter,Anomaly/092,1,0.21957,0
+plain,candle,test,brighter,Anomaly/095,1,0.20522,0
+plain,candle,test,brighter,Anomaly/099,1,0.30227,0
+varied,candle,test,brighter,Normal/0790,0,0.13005,0
+varied,candle,test,brighter,Normal/0690,0,0.15783,0
+varied,candle,test,brighter,Normal/0394,0,0.17584,0
+varied,candle,test,brighter,Normal/0377,0,0.18971,0
+varied,candle,test,brighter,Normal/0617,0,0.14402,0
+varied,candle,test,brighter,Normal/0483,0,0.12266,0
+varied,candle,test,brighter,Normal/0469,0,0.13571,0
+varied,candle,test,brighter,Normal/0631,0,0.15657,0
+varied,candle,test,brighter,Normal/0423,0,0.10978,0
+varied,candle,test,brighter,Normal/0764,0,0.11706,0
+varied,candle,test,brighter,Normal/0011,0,0.13926,0
+varied,candle,test,brighter,Normal/0629,0,0.12814,0
+varied,candle,test,brighter,Normal/0026,0,0.11795,0
+varied,candle,test,brighter,Normal/0402,0,0.13609,0
+varied,candle,test,brighter,Normal/0016,0,0.13153,0
+varied,candle,test,brighter,Normal/0674,0,0.13666,0
+varied,candle,test,brighter,Normal/0804,0,0.12746,0
+varied,candle,test,brighter,Normal/0800,0,0.1037,0
+varied,candle,test,brighter,Normal/0013,0,0.13195,0
+varied,candle,test,brighter,Normal/0457,0,0.1072,0
+varied,candle,test,brighter,Normal/0811,0,0.14378,0
+varied,candle,test,brighter,Normal/0261,0,0.12727,0
+varied,candle,test,brighter,Normal/0779,0,0.17309,0
+varied,candle,test,brighter,Normal/0024,0,0.15078,0
+varied,candle,test,brighter,Normal/0796,0,0.13597,0
+varied,candle,test,brighter,Normal/0479,0,0.12532,0
+varied,candle,test,brighter,Normal/0569,0,0.11572,0
+varied,candle,test,brighter,Normal/0187,0,0.12494,0
+varied,candle,test,brighter,Normal/0545,0,0.12303,0
+varied,candle,test,brighter,Normal/0168,0,0.10824,0
+varied,candle,test,brighter,Anomaly/000,1,0.15241,0
+varied,candle,test,brighter,Anomaly/003,1,0.24755,0
+varied,candle,test,brighter,Anomaly/006,1,0.20465,0
+varied,candle,test,brighter,Anomaly/010,1,0.20695,0
+varied,candle,test,brighter,Anomaly/013,1,0.19859,0
+varied,candle,test,brighter,Anomaly/017,1,0.13855,0
+varied,candle,test,brighter,Anomaly/020,1,0.26344,0
+varied,candle,test,brighter,Anomaly/023,1,0.20751,0
+varied,candle,test,brighter,Anomaly/027,1,0.20463,0
+varied,candle,test,brighter,Anomaly/030,1,0.21753,0
+varied,candle,test,brighter,Anomaly/034,1,0.13956,0
+varied,candle,test,brighter,Anomaly/037,1,0.15484,0
+varied,candle,test,brighter,Anomaly/040,1,0.16038,0
+varied,candle,test,brighter,Anomaly/044,1,0.17673,0
+varied,candle,test,brighter,Anomaly/047,1,0.1263,0
+varied,candle,test,brighter,Anomaly/051,1,0.12273,0
+varied,candle,test,brighter,Anomaly/054,1,0.14528,0
+varied,candle,test,brighter,Anomaly/058,1,0.1214,0
+varied,candle,test,brighter,Anomaly/061,1,0.363,0
+varied,candle,test,brighter,Anomaly/064,1,0.35608,0
+varied,candle,test,brighter,Anomaly/068,1,0.49748,0
+varied,candle,test,brighter,Anomaly/071,1,0.24891,0
+varied,candle,test,brighter,Anomaly/075,1,0.2743,0
+varied,candle,test,brighter,Anomaly/078,1,0.33672,0
+varied,candle,test,brighter,Anomaly/081,1,0.39664,0
+varied,candle,test,brighter,Anomaly/085,1,0.33421,0
+varied,candle,test,brighter,Anomaly/088,1,0.27008,0
+varied,candle,test,brighter,Anomaly/092,1,0.21339,0
+varied,candle,test,brighter,Anomaly/095,1,0.20496,0
+varied,candle,test,brighter,Anomaly/099,1,0.29852,0
+plain,candle,test,camera moved,Normal/0790,0,0.09828,0
+plain,candle,test,camera moved,Normal/0690,0,0.09122,0
+plain,candle,test,camera moved,Normal/0394,0,0.13187,0
+plain,candle,test,camera moved,Normal/0377,0,0.11008,0
+plain,candle,test,camera moved,Normal/0617,0,0.15913,0
+plain,candle,test,camera moved,Normal/0483,0,0.11279,0
+plain,candle,test,camera moved,Normal/0469,0,0.12629,0
+plain,candle,test,camera moved,Normal/0631,0,0.08709,0
+plain,candle,test,camera moved,Normal/0423,0,0.09987,0
+plain,candle,test,camera moved,Normal/0764,0,0.08748,0
+plain,candle,test,camera moved,Normal/0011,0,0.124,0
+plain,candle,test,camera moved,Normal/0629,0,0.09368,0
+plain,candle,test,camera moved,Normal/0026,0,0.13052,0
+plain,candle,test,camera moved,Normal/0402,0,0.11705,0
+plain,candle,test,camera moved,Normal/0016,0,0.11938,0
+plain,candle,test,camera moved,Normal/0674,0,0.11752,0
+plain,candle,test,camera moved,Normal/0804,0,0.11568,0
+plain,candle,test,camera moved,Normal/0800,0,0.08423,0
+plain,candle,test,camera moved,Normal/0013,0,0.15426,0
+plain,candle,test,camera moved,Normal/0457,0,0.12574,0
+plain,candle,test,camera moved,Normal/0811,0,0.11876,0
+plain,candle,test,camera moved,Normal/0261,0,0.11862,0
+plain,candle,test,camera moved,Normal/0779,0,0.11524,0
+plain,candle,test,camera moved,Normal/0024,0,0.12693,0
+plain,candle,test,camera moved,Normal/0796,0,0.1129,0
+plain,candle,test,camera moved,Normal/0479,0,0.18131,0
+plain,candle,test,camera moved,Normal/0569,0,0.09522,0
+plain,candle,test,camera moved,Normal/0187,0,0.10151,0
+plain,candle,test,camera moved,Normal/0545,0,0.10163,0
+plain,candle,test,camera moved,Normal/0168,0,0.09964,0
+plain,candle,test,camera moved,Anomaly/000,1,0.13229,0
+plain,candle,test,camera moved,Anomaly/003,1,0.23233,0
+plain,candle,test,camera moved,Anomaly/006,1,0.24173,0
+plain,candle,test,camera moved,Anomaly/010,1,0.18091,0
+plain,candle,test,camera moved,Anomaly/013,1,0.17922,0
+plain,candle,test,camera moved,Anomaly/017,1,0.12555,0
+plain,candle,test,camera moved,Anomaly/020,1,0.26874,0
+plain,candle,test,camera moved,Anomaly/023,1,0.19023,0
+plain,candle,test,camera moved,Anomaly/027,1,0.1245,0
+plain,candle,test,camera moved,Anomaly/030,1,0.21829,0
+plain,candle,test,camera moved,Anomaly/034,1,0.14935,0
+plain,candle,test,camera moved,Anomaly/037,1,0.14476,0
+plain,candle,test,camera moved,Anomaly/040,1,0.25623,0
+plain,candle,test,camera moved,Anomaly/044,1,0.2164,0
+plain,candle,test,camera moved,Anomaly/047,1,0.23387,0
+plain,candle,test,camera moved,Anomaly/051,1,0.15767,0
+plain,candle,test,camera moved,Anomaly/054,1,0.14269,0
+plain,candle,test,camera moved,Anomaly/058,1,0.1818,0
+plain,candle,test,camera moved,Anomaly/061,1,0.40258,0
+plain,candle,test,camera moved,Anomaly/064,1,0.34199,0
+plain,candle,test,camera moved,Anomaly/068,1,0.57582,0
+plain,candle,test,camera moved,Anomaly/071,1,0.25207,0
+plain,candle,test,camera moved,Anomaly/075,1,0.31641,0
+plain,candle,test,camera moved,Anomaly/078,1,0.30215,0
+plain,candle,test,camera moved,Anomaly/081,1,0.39728,0
+plain,candle,test,camera moved,Anomaly/085,1,0.36946,0
+plain,candle,test,camera moved,Anomaly/088,1,0.26951,0
+plain,candle,test,camera moved,Anomaly/092,1,0.18332,0
+plain,candle,test,camera moved,Anomaly/095,1,0.2275,0
+plain,candle,test,camera moved,Anomaly/099,1,0.25908,0
+varied,candle,test,camera moved,Normal/0790,0,0.10176,0
+varied,candle,test,camera moved,Normal/0690,0,0.1009,0
+varied,candle,test,camera moved,Normal/0394,0,0.12908,0
+varied,candle,test,camera moved,Normal/0377,0,0.11209,0
+varied,candle,test,camera moved,Normal/0617,0,0.15702,0
+varied,candle,test,camera moved,Normal/0483,0,0.12268,0
+varied,candle,test,camera moved,Normal/0469,0,0.12887,0
+varied,candle,test,camera moved,Normal/0631,0,0.09409,0
+varied,candle,test,camera moved,Normal/0423,0,0.09128,0
+varied,candle,test,camera moved,Normal/0764,0,0.10384,0
+varied,candle,test,camera moved,Normal/0011,0,0.12496,0
+varied,candle,test,camera moved,Normal/0629,0,0.0957,0
+varied,candle,test,camera moved,Normal/0026,0,0.1257,0
+varied,candle,test,camera moved,Normal/0402,0,0.1177,0
+varied,candle,test,camera moved,Normal/0016,0,0.12228,0
+varied,candle,test,camera moved,Normal/0674,0,0.12035,0
+varied,candle,test,camera moved,Normal/0804,0,0.12644,0
+varied,candle,test,camera moved,Normal/0800,0,0.085,0
+varied,candle,test,camera moved,Normal/0013,0,0.15376,0
+varied,candle,test,camera moved,Normal/0457,0,0.12887,0
+varied,candle,test,camera moved,Normal/0811,0,0.1121,0
+varied,candle,test,camera moved,Normal/0261,0,0.12018,0
+varied,candle,test,camera moved,Normal/0779,0,0.13515,0
+varied,candle,test,camera moved,Normal/0024,0,0.13444,0
+varied,candle,test,camera moved,Normal/0796,0,0.11877,0
+varied,candle,test,camera moved,Normal/0479,0,0.17178,0
+varied,candle,test,camera moved,Normal/0569,0,0.09331,0
+varied,candle,test,camera moved,Normal/0187,0,0.09691,0
+varied,candle,test,camera moved,Normal/0545,0,0.10438,0
+varied,candle,test,camera moved,Normal/0168,0,0.10519,0
+varied,candle,test,camera moved,Anomaly/000,1,0.13761,0
+varied,candle,test,camera moved,Anomaly/003,1,0.24815,0
+varied,candle,test,camera moved,Anomaly/006,1,0.24002,0
+varied,candle,test,camera moved,Anomaly/010,1,0.18446,0
+varied,candle,test,camera moved,Anomaly/013,1,0.17811,0
+varied,candle,test,camera moved,Anomaly/017,1,0.12528,0
+varied,candle,test,camera moved,Anomaly/020,1,0.27522,0
+varied,candle,test,camera moved,Anomaly/023,1,0.18962,0
+varied,candle,test,camera moved,Anomaly/027,1,0.1428,0
+varied,candle,test,camera moved,Anomaly/030,1,0.22062,0
+varied,candle,test,camera moved,Anomaly/034,1,0.14869,0
+varied,candle,test,camera moved,Anomaly/037,1,0.14938,0
+varied,candle,test,camera moved,Anomaly/040,1,0.25151,0
+varied,candle,test,camera moved,Anomaly/044,1,0.19931,0
+varied,candle,test,camera moved,Anomaly/047,1,0.22,0
+varied,candle,test,camera moved,Anomaly/051,1,0.14646,0
+varied,candle,test,camera moved,Anomaly/054,1,0.1433,0
+varied,candle,test,camera moved,Anomaly/058,1,0.17852,0
+varied,candle,test,camera moved,Anomaly/061,1,0.40163,0
+varied,candle,test,camera moved,Anomaly/064,1,0.34685,0
+varied,candle,test,camera moved,Anomaly/068,1,0.56811,0
+varied,candle,test,camera moved,Anomaly/071,1,0.26558,0
+varied,candle,test,camera moved,Anomaly/075,1,0.3196,0
+varied,candle,test,camera moved,Anomaly/078,1,0.32967,0
+varied,candle,test,camera moved,Anomaly/081,1,0.39646,0
+varied,candle,test,camera moved,Anomaly/085,1,0.36853,0
+varied,candle,test,camera moved,Anomaly/088,1,0.26474,0
+varied,candle,test,camera moved,Anomaly/092,1,0.19004,0
+varied,candle,test,camera moved,Anomaly/095,1,0.22911,0
+varied,candle,test,camera moved,Anomaly/099,1,0.24797,0

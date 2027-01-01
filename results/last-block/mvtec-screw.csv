@@ -1,0 +1,761 @@
+setup,part,role,condition,image,defect,score,refused
+plain,screw,calibration,clean,good/208,0,0.15007,0
+plain,screw,calibration,clean,good/099,0,0.1332,0
+plain,screw,calibration,clean,good/027,0,0.15735,0
+plain,screw,calibration,clean,good/176,0,0.15066,0
+plain,screw,calibration,clean,good/264,0,0.1462,0
+plain,screw,calibration,clean,good/096,0,0.34814,0
+plain,screw,calibration,clean,good/217,0,0.15969,0
+plain,screw,calibration,clean,good/013,0,0.14239,0
+plain,screw,calibration,clean,good/271,0,0.14257,0
+plain,screw,calibration,clean,good/064,0,0.33357,0
+plain,screw,calibration,clean,good/014,0,0.18052,0
+plain,screw,calibration,clean,good/259,0,0.17951,0
+plain,screw,calibration,clean,good/143,0,0.16935,0
+plain,screw,calibration,clean,good/319,0,0.18425,0
+plain,screw,calibration,clean,good/185,0,0.13696,0
+plain,screw,calibration,clean,good/277,0,0.10457,0
+plain,screw,calibration,clean,good/103,0,0.13824,0
+plain,screw,calibration,clean,good/159,0,0.19477,0
+plain,screw,calibration,clean,good/034,0,0.18758,0
+plain,screw,calibration,clean,good/240,0,0.21746,0
+plain,screw,calibration,clean,good/294,0,0.3227,0
+plain,screw,calibration,clean,good/209,0,0.15452,0
+plain,screw,calibration,clean,good/285,0,0.13172,0
+plain,screw,calibration,clean,good/118,0,0.15515,0
+plain,screw,calibration,clean,good/268,0,0.16501,0
+plain,screw,calibration,clean,good/201,0,0.1801,0
+plain,screw,calibration,clean,good/153,0,0.15006,0
+plain,screw,calibration,clean,good/073,0,0.15581,0
+plain,screw,calibration,clean,good/140,0,0.19408,0
+plain,screw,calibration,clean,good/182,0,0.12579,0
+plain,screw,calibration,clean,good/307,0,0.20776,0
+plain,screw,calibration,clean,good/117,0,0.16219,0
+plain,screw,calibration,clean,good/054,0,0.15169,0
+plain,screw,calibration,clean,good/040,0,0.13857,0
+plain,screw,calibration,clean,good/220,0,0.27311,0
+plain,screw,calibration,clean,good/299,0,0.14147,0
+plain,screw,calibration,clean,good/242,0,0.19872,0
+plain,screw,calibration,clean,good/130,0,0.14337,0
+plain,screw,calibration,clean,good/192,0,0.18289,0
+plain,screw,calibration,clean,good/012,0,0.1256,0
+varied,screw,calibration,clean,good/208,0,0.14019,0
+varied,screw,calibration,clean,good/099,0,0.12918,0
+varied,screw,calibration,clean,good/027,0,0.16215,0
+varied,screw,calibration,clean,good/176,0,0.15695,0
+varied,screw,calibration,clean,good/264,0,0.13193,0
+varied,screw,calibration,clean,good/096,0,0.34256,0
+varied,screw,calibration,clean,good/217,0,0.15501,0
+varied,screw,calibration,clean,good/013,0,0.19953,0
+varied,screw,calibration,clean,good/271,0,0.12672,0
+varied,screw,calibration,clean,good/064,0,0.35887,0
+varied,screw,calibration,clean,good/014,0,0.22776,0
+varied,screw,calibration,clean,good/259,0,0.17095,0
+varied,screw,calibration,clean,good/143,0,0.15788,0
+varied,screw,calibration,clean,good/319,0,0.19392,0
+varied,screw,calibration,clean,good/185,0,0.16112,0
+varied,screw,calibration,clean,good/277,0,0.13557,0
+varied,screw,calibration,clean,good/103,0,0.1453,0
+varied,screw,calibration,clean,good/159,0,0.15124,0
+varied,screw,calibration,clean,good/034,0,0.18169,0
+varied,screw,calibration,clean,good/240,0,0.22535,0
+varied,screw,calibration,clean,good/294,0,0.34888,0
+varied,screw,calibration,clean,good/209,0,0.14812,0
+varied,screw,calibration,clean,good/285,0,0.13071,0
+varied,screw,calibration,clean,good/118,0,0.14632,0
+varied,screw,calibration,clean,good/268,0,0.13643,0
+varied,screw,calibration,clean,good/201,0,0.18459,0
+varied,screw,calibration,clean,good/153,0,0.15785,0
+varied,screw,calibration,clean,good/073,0,0.16058,0
+varied,screw,calibration,clean,good/140,0,0.18632,0
+varied,screw,calibration,clean,good/182,0,0.12712,0
+varied,screw,calibration,clean,good/307,0,0.1698,0
+varied,screw,calibration,clean,good/117,0,0.16039,0
+varied,screw,calibration,clean,good/054,0,0.16474,0
+varied,screw,calibration,clean,good/040,0,0.1537,0
+varied,screw,calibration,clean,good/220,0,0.21992,0
+varied,screw,calibration,clean,good/299,0,0.14241,0
+varied,screw,calibration,clean,good/242,0,0.22141,0
+varied,screw,calibration,clean,good/130,0,0.15778,0
+varied,screw,calibration,clean,good/192,0,0.18871,0
+varied,screw,calibration,clean,good/012,0,0.1336,0
+varied,screw,calibration,setup darker,good/208,0,0.14645,0
+varied,screw,calibration,setup darker,good/099,0,0.13157,0
+varied,screw,calibration,setup darker,good/027,0,0.14748,0
+varied,screw,calibration,setup darker,good/176,0,0.16579,0
+varied,screw,calibration,setup darker,good/264,0,0.13458,0
+varied,screw,calibration,setup darker,good/096,0,0.3427,0
+varied,screw,calibration,setup darker,good/217,0,0.15422,0
+varied,screw,calibration,setup darker,good/013,0,0.19895,0
+varied,screw,calibration,setup darker,good/271,0,0.14091,0
+varied,screw,calibration,setup darker,good/064,0,0.35747,0
+varied,screw,calibration,setup darker,good/014,0,0.22617,0
+varied,screw,calibration,setup darker,good/259,0,0.17667,0
+varied,screw,calibration,setup darker,good/143,0,0.14675,0
+varied,screw,calibration,setup darker,good/319,0,0.19392,0
+varied,screw,calibration,setup darker,good/185,0,0.16545,0
+varied,screw,calibration,setup darker,good/277,0,0.14535,0
+varied,screw,calibration,setup darker,good/103,0,0.14052,0
+varied,screw,calibration,setup darker,good/159,0,0.16012,0
+varied,screw,calibration,setup darker,good/034,0,0.18286,0
+varied,screw,calibration,setup darker,good/240,0,0.24009,0
+varied,screw,calibration,setup darker,good/294,0,0.33094,0
+varied,screw,calibration,setup darker,good/209,0,0.15467,0
+varied,screw,calibration,setup darker,good/285,0,0.13181,0
+varied,screw,calibration,setup darker,good/118,0,0.15394,0
+varied,screw,calibration,setup darker,good/268,0,0.1405,0
+varied,screw,calibration,setup darker,good/201,0,0.17937,0
+varied,screw,calibration,setup darker,good/153,0,0.15424,0
+varied,screw,calibration,setup darker,good/073,0,0.15696,0
+varied,screw,calibration,setup darker,good/140,0,0.18007,0
+varied,screw,calibration,setup darker,good/182,0,0.13376,0
+varied,screw,calibration,setup darker,good/307,0,0.17148,0
+varied,screw,calibration,setup darker,good/117,0,0.16167,0
+varied,screw,calibration,setup darker,good/054,0,0.18394,0
+varied,screw,calibration,setup darker,good/040,0,0.15659,0
+varied,screw,calibration,setup darker,good/220,0,0.22129,0
+varied,screw,calibration,setup darker,good/299,0,0.14593,0
+varied,screw,calibration,setup darker,good/242,0,0.23305,0
+varied,screw,calibration,setup darker,good/130,0,0.17189,0
+varied,screw,calibration,setup darker,good/192,0,0.18498,0
+varied,screw,calibration,setup darker,good/012,0,0.13541,0
+varied,screw,calibration,setup brighter,good/208,0,0.13752,0
+varied,screw,calibration,setup brighter,good/099,0,0.12883,0
+varied,screw,calibration,setup brighter,good/027,0,0.1564,0
+varied,screw,calibration,setup brighter,good/176,0,0.15403,0
+varied,screw,calibration,setup brighter,good/264,0,0.14052,0
+varied,screw,calibration,setup brighter,good/096,0,0.33936,0
+varied,screw,calibration,setup brighter,good/217,0,0.15542,0
+varied,screw,calibration,setup brighter,good/013,0,0.19068,0
+varied,screw,calibration,setup brighter,good/271,0,0.1521,0
+varied,screw,calibration,setup brighter,good/064,0,0.35745,0
+varied,screw,calibration,setup brighter,good/014,0,0.22731,0
+varied,screw,calibration,setup brighter,good/259,0,0.1742,0
+varied,screw,calibration,setup brighter,good/143,0,0.16688,0
+varied,screw,calibration,setup brighter,good/319,0,0.19302,0
+varied,screw,calibration,setup brighter,good/185,0,0.16149,0
+varied,screw,calibration,setup brighter,good/277,0,0.13017,0
+varied,screw,calibration,setup brighter,good/103,0,0.14443,0
+varied,screw,calibration,setup brighter,good/159,0,0.16411,0
+varied,screw,calibration,setup brighter,good/034,0,0.17531,0
+varied,screw,calibration,setup brighter,good/240,0,0.22331,0
+varied,screw,calibration,setup brighter,good/294,0,0.34552,0
+varied,screw,calibration,setup brighter,good/209,0,0.14705,0
+varied,screw,calibration,setup brighter,good/285,0,0.14535,0
+varied,screw,calibration,setup brighter,good/118,0,0.14506,0
+varied,screw,calibration,setup brighter,good/268,0,0.14347,0
+varied,screw,calibration,setup brighter,good/201,0,0.18244,0
+varied,screw,calibration,setup brighter,good/153,0,0.16822,0
+varied,screw,calibration,setup brighter,good/073,0,0.15021,0
+varied,screw,calibration,setup brighter,good/140,0,0.18258,0
+varied,screw,calibration,setup brighter,good/182,0,0.14209,0
+varied,screw,calibration,setup brighter,good/307,0,0.17364,0
+varied,screw,calibration,setup brighter,good/117,0,0.1646,0
+varied,screw,calibration,setup brighter,good/054,0,0.1644,0
+varied,screw,calibration,setup brighter,good/040,0,0.14595,0
+varied,screw,calibration,setup brighter,good/220,0,0.21959,0
+varied,screw,calibration,setup brighter,good/299,0,0.14112,0
+varied,screw,calibration,setup brighter,good/242,0,0.219,0
+varied,screw,calibration,setup brighter,good/130,0,0.1432,0
+varied,screw,calibration,setup brighter,good/192,0,0.19977,0
+varied,screw,calibration,setup brighter,good/012,0,0.13099,0
+varied,screw,calibration,setup defocus,good/208,0,0.1435,1
+varied,screw,calibration,setup defocus,good/099,0,0.14431,1
+varied,screw,calibration,setup defocus,good/027,0,0.14289,1
+varied,screw,calibration,setup defocus,good/176,0,0.14404,1
+varied,screw,calibration,setup defocus,good/264,0,0.16513,1
+varied,screw,calibration,setup defocus,good/096,0,0.35229,1
+varied,screw,calibration,setup defocus,good/217,0,0.18339,1
+varied,screw,calibration,setup defocus,good/013,0,0.19428,1
+varied,screw,calibration,setup defocus,good/271,0,0.15599,1
+varied,screw,calibration,setup defocus,good/064,0,0.38904,1
+varied,screw,calibration,setup defocus,good/014,0,0.22517,1
+varied,screw,calibration,setup defocus,good/259,0,0.20467,1
+varied,screw,calibration,setup defocus,good/143,0,0.15245,1
+varied,screw,calibration,setup defocus,good/319,0,0.19112,1
+varied,screw,calibration,setup defocus,good/185,0,0.14299,1
+varied,screw,calibration,setup defocus,good/277,0,0.13047,1
+varied,screw,calibration,setup defocus,good/103,0,0.12633,1
+varied,screw,calibration,setup defocus,good/159,0,0.15951,1
+varied,screw,calibration,setup defocus,good/034,0,0.16212,1
+varied,screw,calibration,setup defocus,good/240,0,0.22107,1
+varied,screw,calibration,setup defocus,good/294,0,0.34375,1
+varied,screw,calibration,setup defocus,good/209,0,0.14724,1
+varied,screw,calibration,setup defocus,good/285,0,0.13871,1
+varied,screw,calibration,setup defocus,good/118,0,0.14744,1
+varied,screw,calibration,setup defocus,good/268,0,0.16124,1
+varied,screw,calibration,setup defocus,good/201,0,0.1763,1
+varied,screw,calibration,setup defocus,good/153,0,0.18103,1
+varied,screw,calibration,setup defocus,good/073,0,0.12947,1
+varied,screw,calibration,setup defocus,good/140,0,0.20238,1
+varied,screw,calibration,setup defocus,good/182,0,0.15025,1
+varied,screw,calibration,setup defocus,good/307,0,0.19365,1
+varied,screw,calibration,setup defocus,good/117,0,0.17352,1
+varied,screw,calibration,setup defocus,good/054,0,0.1747,1
+varied,screw,calibration,setup defocus,good/040,0,0.1424,1
+varied,screw,calibration,setup defocus,good/220,0,0.22147,1
+varied,screw,calibration,setup defocus,good/299,0,0.12537,1
+varied,screw,calibration,setup defocus,good/242,0,0.19731,1
+varied,screw,calibration,setup defocus,good/130,0,0.12616,1
+varied,screw,calibration,setup defocus,good/192,0,0.1733,1
+varied,screw,calibration,setup defocus,good/012,0,0.11136,1
+plain,screw,test,clean,good/000,0,0.13798,0
+plain,screw,test,clean,good/001,0,0.18625,0
+plain,screw,test,clean,good/002,0,0.15691,0
+plain,screw,test,clean,good/003,0,0.1777,0
+plain,screw,test,clean,good/004,0,0.31172,0
+plain,screw,test,clean,good/005,0,0.2831,0
+plain,screw,test,clean,good/006,0,0.22716,0
+plain,screw,test,clean,good/007,0,0.15163,0
+plain,screw,test,clean,good/008,0,0.25795,0
+plain,screw,test,clean,good/009,0,0.16771,0
+plain,screw,test,clean,good/010,0,0.13786,0
+plain,screw,test,clean,good/011,0,0.12983,0
+plain,screw,test,clean,good/012,0,0.23526,0
+plain,screw,test,clean,good/013,0,0.13589,0
+plain,screw,test,clean,good/014,0,0.24872,0
+plain,screw,test,clean,good/015,0,0.18688,0
+plain,screw,test,clean,good/016,0,0.17337,0
+plain,screw,test,clean,good/017,0,0.13439,0
+plain,screw,test,clean,good/018,0,0.1323,0
+plain,screw,test,clean,good/019,0,0.1679,0
+plain,screw,test,clean,good/020,0,0.18123,0
+plain,screw,test,clean,good/021,0,0.15555,0
+plain,screw,test,clean,good/022,0,0.19462,0
+plain,screw,test,clean,good/023,0,0.213,0
+plain,screw,test,clean,good/024,0,0.14142,0
+plain,screw,test,clean,good/025,0,0.27365,0
+plain,screw,test,clean,good/026,0,0.15267,0
+plain,screw,test,clean,good/027,0,0.12597,0
+plain,screw,test,clean,good/028,0,0.15501,0
+plain,screw,test,clean,good/029,0,0.19343,0
+plain,screw,test,clean,good/030,0,0.1521,0
+plain,screw,test,clean,good/031,0,0.16796,0
+plain,screw,test,clean,good/032,0,0.1857,0
+plain,screw,test,clean,good/033,0,0.13134,0
+plain,screw,test,clean,good/034,0,0.14964,0
+plain,screw,test,clean,good/035,0,0.18338,0
+plain,screw,test,clean,good/036,0,0.18234,0
+plain,screw,test,clean,good/037,0,0.20575,0
+plain,screw,test,clean,good/038,0,0.18318,0
+plain,screw,test,clean,good/039,0,0.12015,0
+plain,screw,test,clean,good/040,0,0.13749,0
+plain,screw,test,clean,manipulated_front/000,1,0.17725,0
+plain,screw,test,clean,manipulated_front/001,1,0.25987,0
+plain,screw,test,clean,manipulated_front/002,1,0.19493,0
+plain,screw,test,clean,manipulated_front/003,1,0.30862,0
+plain,screw,test,clean,manipulated_front/004,1,0.28886,0
+plain,screw,test,clean,manipulated_front/005,1,0.24874,0
+plain,screw,test,clean,manipulated_front/006,1,0.1999,0
+plain,screw,test,clean,manipulated_front/007,1,0.28299,0
+plain,screw,test,clean,manipulated_front/008,1,0.23914,0
+plain,screw,test,clean,manipulated_front/009,1,0.20106,0
+plain,screw,test,clean,manipulated_front/010,1,0.1524,0
+plain,screw,test,clean,manipulated_front/011,1,0.16877,0
+plain,screw,test,clean,manipulated_front/012,1,0.22463,0
+plain,screw,test,clean,manipulated_front/013,1,0.23699,0
+plain,screw,test,clean,manipulated_front/014,1,0.17417,0
+plain,screw,test,clean,manipulated_front/015,1,0.27543,0
+plain,screw,test,clean,manipulated_front/016,1,0.30317,0
+plain,screw,test,clean,manipulated_front/017,1,0.13422,0
+plain,screw,test,clean,manipulated_front/018,1,0.23055,0
+plain,screw,test,clean,manipulated_front/019,1,0.2339,0
+plain,screw,test,clean,manipulated_front/020,1,0.14758,0
+plain,screw,test,clean,manipulated_front/021,1,0.22185,0
+plain,screw,test,clean,manipulated_front/022,1,0.19131,0
+plain,screw,test,clean,manipulated_front/023,1,0.19434,0
+plain,screw,test,clean,scratch_head/000,1,0.21686,0
+plain,screw,test,clean,scratch_head/001,1,0.28245,0
+plain,screw,test,clean,scratch_head/002,1,0.23947,0
+plain,screw,test,clean,scratch_head/003,1,0.312,0
+plain,screw,test,clean,scratch_head/004,1,0.30539,0
+plain,screw,test,clean,scratch_head/005,1,0.3746,0
+plain,screw,test,clean,scratch_head/006,1,0.30375,0
+plain,screw,test,clean,scratch_head/007,1,0.26027,0
+plain,screw,test,clean,scratch_head/008,1,0.33201,0
+plain,screw,test,clean,scratch_head/009,1,0.28411,0
+plain,screw,test,clean,scratch_head/010,1,0.23631,0
+plain,screw,test,clean,scratch_head/011,1,0.28479,0
+plain,screw,test,clean,scratch_head/012,1,0.25436,0
+plain,screw,test,clean,scratch_head/013,1,0.24781,0
+plain,screw,test,clean,scratch_head/014,1,0.19138,0
+plain,screw,test,clean,scratch_head/015,1,0.33707,0
+plain,screw,test,clean,scratch_head/016,1,0.23442,0
+plain,screw,test,clean,scratch_head/017,1,0.31321,0
+plain,screw,test,clean,scratch_head/018,1,0.26947,0
+plain,screw,test,clean,scratch_head/019,1,0.32589,0
+plain,screw,test,clean,scratch_head/020,1,0.26843,0
+plain,screw,test,clean,scratch_head/021,1,0.24242,0
+plain,screw,test,clean,scratch_head/022,1,0.23939,0
+plain,screw,test,clean,scratch_head/023,1,0.18782,0
+plain,screw,test,clean,scratch_neck/000,1,0.24622,0
+plain,screw,test,clean,scratch_neck/001,1,0.29222,0
+plain,screw,test,clean,scratch_neck/002,1,0.2529,0
+plain,screw,test,clean,scratch_neck/003,1,0.48783,0
+plain,screw,test,clean,scratch_neck/004,1,0.34893,0
+plain,screw,test,clean,scratch_neck/005,1,0.16385,0
+plain,screw,test,clean,scratch_neck/006,1,0.42626,0
+plain,screw,test,clean,scratch_neck/007,1,0.36971,0
+plain,screw,test,clean,scratch_neck/008,1,0.43625,0
+plain,screw,test,clean,scratch_neck/009,1,0.43297,0
+plain,screw,test,clean,scratch_neck/010,1,0.32634,0
+plain,screw,test,clean,scratch_neck/011,1,0.40402,0
+plain,screw,test,clean,scratch_neck/012,1,0.28068,0
+plain,screw,test,clean,scratch_neck/013,1,0.35969,0
+plain,screw,test,clean,scratch_neck/014,1,0.3318,0
+plain,screw,test,clean,scratch_neck/015,1,0.42356,0
+plain,screw,test,clean,scratch_neck/016,1,0.32596,0
+plain,screw,test,clean,scratch_neck/017,1,0.26888,0
+plain,screw,test,clean,scratch_neck/018,1,0.40304,0
+plain,screw,test,clean,scratch_neck/019,1,0.44897,0
+plain,screw,test,clean,scratch_neck/020,1,0.37557,0
+plain,screw,test,clean,scratch_neck/021,1,0.30759,0
+plain,screw,test,clean,scratch_neck/022,1,0.43276,0
+plain,screw,test,clean,scratch_neck/023,1,0.27593,0
+plain,screw,test,clean,scratch_neck/024,1,0.39826,0
+plain,screw,test,clean,thread_side/000,1,0.12093,0
+plain,screw,test,clean,thread_side/001,1,0.34436,0
+plain,screw,test,clean,thread_side/002,1,0.24651,0
+plain,screw,test,clean,thread_side/003,1,0.3271,0
+plain,screw,test,clean,thread_side/004,1,0.17927,0
+plain,screw,test,clean,thread_side/005,1,0.31933,0
+plain,screw,test,clean,thread_side/006,1,0.37328,0
+plain,screw,test,clean,thread_side/007,1,0.30386,0
+plain,screw,test,clean,thread_side/008,1,0.26802,0
+plain,screw,test,clean,thread_side/009,1,0.20972,0
+plain,screw,test,clean,thread_side/010,1,0.29313,0
+plain,screw,test,clean,thread_side/011,1,0.22143,0
+plain,screw,test,clean,thread_side/012,1,0.18757,0
+plain,screw,test,clean,thread_side/013,1,0.34084,0
+plain,screw,test,clean,thread_side/014,1,0.28765,0
+plain,screw,test,clean,thread_side/015,1,0.24076,0
+plain,screw,test,clean,thread_side/016,1,0.24273,0
+plain,screw,test,clean,thread_side/017,1,0.29688,0
+plain,screw,test,clean,thread_side/018,1,0.27376,0
+plain,screw,test,clean,thread_side/019,1,0.14245,0
+plain,screw,test,clean,thread_side/020,1,0.22664,0
+plain,screw,test,clean,thread_side/021,1,0.25834,0
+plain,screw,test,clean,thread_side/022,1,0.34726,0
+plain,screw,test,clean,thread_top/000,1,0.30525,0
+plain,screw,test,clean,thread_top/001,1,0.39933,0
+plain,screw,test,clean,thread_top/002,1,0.27797,0
+plain,screw,test,clean,thread_top/003,1,0.22404,0
+plain,screw,test,clean,thread_top/004,1,0.35571,0
+plain,screw,test,clean,thread_top/005,1,0.28865,0
+plain,screw,test,clean,thread_top/006,1,0.32311,0
+plain,screw,test,clean,thread_top/007,1,0.30078,0
+plain,screw,test,clean,thread_top/008,1,0.24786,0
+plain,screw,test,clean,thread_top/009,1,0.24825,0
+plain,screw,test,clean,thread_top/010,1,0.36911,0
+plain,screw,test,clean,thread_top/011,1,0.26786,0
+plain,screw,test,clean,thread_top/012,1,0.20158,0
+plain,screw,test,clean,thread_top/013,1,0.39432,0
+plain,screw,test,clean,thread_top/014,1,0.30096,0
+plain,screw,test,clean,thread_top/015,1,0.28937,0
+plain,screw,test,clean,thread_top/016,1,0.23256,0
+plain,screw,test,clean,thread_top/017,1,0.26337,0
+plain,screw,test,clean,thread_top/018,1,0.28126,0
+plain,screw,test,clean,thread_top/019,1,0.30584,0
+plain,screw,test,clean,thread_top/020,1,0.395,0
+plain,screw,test,clean,thread_top/021,1,0.27929,0
+plain,screw,test,clean,thread_top/022,1,0.24611,0
+varied,screw,test,clean,good/000,0,0.16284,0
+varied,screw,test,clean,good/001,0,0.19984,0
+varied,screw,test,clean,good/002,0,0.16391,0
+varied,screw,test,clean,good/003,0,0.16031,0
+varied,screw,test,clean,good/004,0,0.26068,0
+varied,screw,test,clean,good/005,0,0.29876,0
+varied,screw,test,clean,good/006,0,0.22985,0
+varied,screw,test,clean,good/007,0,0.16371,0
+varied,screw,test,clean,good/008,0,0.2724,0
+varied,screw,test,clean,good/009,0,0.17083,0
+varied,screw,test,clean,good/010,0,0.14579,0
+varied,screw,test,clean,good/011,0,0.13013,0
+varied,screw,test,clean,good/012,0,0.27877,0
+varied,screw,test,clean,good/013,0,0.14757,0
+varied,screw,test,clean,good/014,0,0.20991,0
+varied,screw,test,clean,good/015,0,0.14175,0
+varied,screw,test,clean,good/016,0,0.16675,0
+varied,screw,test,clean,good/017,0,0.13151,0
+varied,screw,test,clean,good/018,0,0.14586,0
+varied,screw,test,clean,good/019,0,0.16827,0
+varied,screw,test,clean,good/020,0,0.2383,0
+varied,screw,test,clean,good/021,0,0.1513,0
+varied,screw,test,clean,good/022,0,0.17185,0
+varied,screw,test,clean,good/023,0,0.16803,0
+varied,screw,test,clean,good/024,0,0.1525,0
+varied,screw,test,clean,good/025,0,0.25872,0
+varied,screw,test,clean,good/026,0,0.1598,0
+varied,screw,test,clean,good/027,0,0.11871,0
+varied,screw,test,clean,good/028,0,0.16366,0
+varied,screw,test,clean,good/029,0,0.16677,0
+varied,screw,test,clean,good/030,0,0.1524,0
+varied,screw,test,clean,good/031,0,0.16998,0
+varied,screw,test,clean,good/032,0,0.24918,0
+varied,screw,test,clean,good/033,0,0.14269,0
+varied,screw,test,clean,good/034,0,0.13886,0
+varied,screw,test,clean,good/035,0,0.17441,0
+varied,screw,test,clean,good/036,0,0.17685,0
+varied,screw,test,clean,good/037,0,0.18646,0
+varied,screw,test,clean,good/038,0,0.20383,0
+varied,screw,test,clean,good/039,0,0.13036,0
+varied,screw,test,clean,good/040,0,0.14833,0
+varied,screw,test,clean,manipulated_front/000,1,0.20335,0
+varied,screw,test,clean,manipulated_front/001,1,0.20385,0
+varied,screw,test,clean,manipulated_front/002,1,0.20048,0
+varied,screw,test,clean,manipulated_front/003,1,0.31833,0
+varied,screw,test,clean,manipulated_front/004,1,0.29728,0
+varied,screw,test,clean,manipulated_front/005,1,0.24006,0
+varied,screw,test,clean,manipulated_front/006,1,0.22475,0
+varied,screw,test,clean,manipulated_front/007,1,0.3061,0
+varied,screw,test,clean,manipulated_front/008,1,0.27071,0
+varied,screw,test,clean,manipulated_front/009,1,0.21225,0
+varied,screw,test,clean,manipulated_front/010,1,0.21486,0
+varied,screw,test,clean,manipulated_front/011,1,0.19843,0
+varied,screw,test,clean,manipulated_front/012,1,0.18426,0
+varied,screw,test,clean,manipulated_front/013,1,0.22345,0
+varied,screw,test,clean,manipulated_front/014,1,0.17173,0
+varied,screw,test,clean,manipulated_front/015,1,0.28616,0
+varied,screw,test,clean,manipulated_front/016,1,0.31874,0
+varied,screw,test,clean,manipulated_front/017,1,0.17229,0
+varied,screw,test,clean,manipulated_front/018,1,0.2374,0
+varied,screw,test,clean,manipulated_front/019,1,0.24306,0
+varied,screw,test,clean,manipulated_front/020,1,0.15693,0
+varied,screw,test,clean,manipulated_front/021,1,0.2491,0
+varied,screw,test,clean,manipulated_front/022,1,0.18039,0
+varied,screw,test,clean,manipulated_front/023,1,0.23648,0
+varied,screw,test,clean,scratch_head/000,1,0.2183,0
+varied,screw,test,clean,scratch_head/001,1,0.26795,0
+varied,screw,test,clean,scratch_head/002,1,0.24108,0
+varied,screw,test,clean,scratch_head/003,1,0.36372,0
+varied,screw,test,clean,scratch_head/004,1,0.3253,0
+varied,screw,test,clean,scratch_head/005,1,0.36627,0
+varied,screw,test,clean,scratch_head/006,1,0.30185,0
+varied,screw,test,clean,scratch_head/007,1,0.26674,0
+varied,screw,test,clean,scratch_head/008,1,0.34822,0
+varied,screw,test,clean,scratch_head/009,1,0.28641,0
+varied,screw,test,clean,scratch_head/010,1,0.22748,0
+varied,screw,test,clean,scratch_head/011,1,0.30772,0
+varied,screw,test,clean,scratch_head/012,1,0.28678,0
+varied,screw,test,clean,scratch_head/013,1,0.27772,0
+varied,screw,test,clean,scratch_head/014,1,0.21985,0
+varied,screw,test,clean,scratch_head/015,1,0.35794,0
+varied,screw,test,clean,scratch_head/016,1,0.21467,0
+varied,screw,test,clean,scratch_head/017,1,0.30185,0
+varied,screw,test,clean,scratch_head/018,1,0.23923,0
+varied,screw,test,clean,scratch_head/019,1,0.32848,0
+varied,screw,test,clean,scratch_head/020,1,0.28857,0
+varied,screw,test,clean,scratch_head/021,1,0.26287,0
+varied,screw,test,clean,scratch_head/022,1,0.26608,0
+varied,screw,test,clean,scratch_head/023,1,0.19604,0
+varied,screw,test,clean,scratch_neck/000,1,0.25464,0
+varied,screw,test,clean,scratch_neck/001,1,0.31374,0
+varied,screw,test,clean,scratch_neck/002,1,0.26456,0
+varied,screw,test,clean,scratch_neck/003,1,0.43635,0
+varied,screw,test,clean,scratch_neck/004,1,0.33947,0
+varied,screw,test,clean,scratch_neck/005,1,0.16906,0
+varied,screw,test,clean,scratch_neck/006,1,0.44598,0
+varied,screw,test,clean,scratch_neck/007,1,0.31242,0
+varied,screw,test,clean,scratch_neck/008,1,0.42823,0
+varied,screw,test,clean,scratch_neck/009,1,0.45036,0
+varied,screw,test,clean,scratch_neck/010,1,0.27205,0
+varied,screw,test,clean,scratch_neck/011,1,0.37915,0
+varied,screw,test,clean,scratch_neck/012,1,0.26287,0
+varied,screw,test,clean,scratch_neck/013,1,0.38458,0
+varied,screw,test,clean,scratch_neck/014,1,0.36411,0
+varied,screw,test,clean,scratch_neck/015,1,0.44995,0
+varied,screw,test,clean,scratch_neck/016,1,0.36925,0
+varied,screw,test,clean,scratch_neck/017,1,0.26826,0
+varied,screw,test,clean,scratch_neck/018,1,0.41554,0
+varied,screw,test,clean,scratch_neck/019,1,0.43841,0
+varied,screw,test,clean,scratch_neck/020,1,0.37612,0
+varied,screw,test,clean,scratch_neck/021,1,0.32601,0
+varied,screw,test,clean,scratch_neck/022,1,0.4356,0
+varied,screw,test,clean,scratch_neck/023,1,0.22234,0
+varied,screw,test,clean,scratch_neck/024,1,0.39368,0
+varied,screw,test,clean,thread_side/000,1,0.13776,0
+varied,screw,test,clean,thread_side/001,1,0.33932,0
+varied,screw,test,clean,thread_side/002,1,0.23258,0
+varied,screw,test,clean,thread_side/003,1,0.3397,0
+varied,screw,test,clean,thread_side/004,1,0.19627,0
+varied,screw,test,clean,thread_side/005,1,0.30343,0
+varied,screw,test,clean,thread_side/006,1,0.36065,0
+varied,screw,test,clean,thread_side/007,1,0.30141,0
+varied,screw,test,clean,thread_side/008,1,0.28026,0
+varied,screw,test,clean,thread_side/009,1,0.19709,0
+varied,screw,test,clean,thread_side/010,1,0.33322,0
+varied,screw,test,clean,thread_side/011,1,0.28418,0
+varied,screw,test,clean,thread_side/012,1,0.20573,0
+varied,screw,test,clean,thread_side/013,1,0.3474,0
+varied,screw,test,clean,thread_side/014,1,0.30282,0
+varied,screw,test,clean,thread_side/015,1,0.24301,0
+varied,screw,test,clean,thread_side/016,1,0.27232,0
+varied,screw,test,clean,thread_side/017,1,0.30435,0
+varied,screw,test,clean,thread_side/018,1,0.33983,0
+varied,screw,test,clean,thread_side/019,1,0.14515,0
+varied,screw,test,clean,thread_side/020,1,0.22664,0
+varied,screw,test,clean,thread_side/021,1,0.25526,0
+varied,screw,test,clean,thread_side/022,1,0.36614,0
+varied,screw,test,clean,thread_top/000,1,0.29389,0
+varied,screw,test,clean,thread_top/001,1,0.38597,0
+varied,screw,test,clean,thread_top/002,1,0.29537,0
+varied,screw,test,clean,thread_top/003,1,0.24597,0
+varied,screw,test,clean,thread_top/004,1,0.33862,0
+varied,screw,test,clean,thread_top/005,1,0.27939,0
+varied,screw,test,clean,thread_top/006,1,0.33813,0
+varied,screw,test,clean,thread_top/007,1,0.29026,0
+varied,screw,test,clean,thread_top/008,1,0.26419,0
+varied,screw,test,clean,thread_top/009,1,0.25378,0
+varied,screw,test,clean,thread_top/010,1,0.35007,0
+varied,screw,test,clean,thread_top/011,1,0.27111,0
+varied,screw,test,clean,thread_top/012,1,0.22417,0
+varied,screw,test,clean,thread_top/013,1,0.3106,0
+varied,screw,test,clean,thread_top/014,1,0.30271,0
+varied,screw,test,clean,thread_top/015,1,0.23774,0
+varied,screw,test,clean,thread_top/016,1,0.19656,0
+varied,screw,test,clean,thread_top/017,1,0.26306,0
+varied,screw,test,clean,thread_top/018,1,0.3257,0
+varied,screw,test,clean,thread_top/019,1,0.30096,0
+varied,screw,test,clean,thread_top/020,1,0.39677,0
+varied,screw,test,clean,thread_top/021,1,0.26388,0
+varied,screw,test,clean,thread_top/022,1,0.195,0
+plain,screw,test,brighter,good/000,0,0.18532,0
+plain,screw,test,brighter,good/001,0,0.2249,0
+plain,screw,test,brighter,good/002,0,0.18977,1
+plain,screw,test,brighter,good/004,0,0.30854,1
+plain,screw,test,brighter,good/005,0,0.28841,1
+plain,screw,test,brighter,good/006,0,0.22143,0
+plain,screw,test,brighter,good/008,0,0.25658,0
+plain,screw,test,brighter,good/009,0,0.14569,0
+plain,screw,test,brighter,good/011,0,0.14786,0
+plain,screw,test,brighter,good/012,0,0.24873,1
+plain,screw,test,brighter,good/013,0,0.16661,0
+plain,screw,test,brighter,good/015,0,0.19283,0
+plain,screw,test,brighter,good/016,0,0.18313,0
+plain,screw,test,brighter,good/017,0,0.15481,1
+plain,screw,test,brighter,good/019,0,0.16092,1
+plain,screw,test,brighter,good/020,0,0.19569,0
+plain,screw,test,brighter,good/022,0,0.19515,1
+plain,screw,test,brighter,good/023,0,0.21059,1
+plain,screw,test,brighter,good/024,0,0.16491,0
+plain,screw,test,brighter,good/026,0,0.14065,0
+plain,screw,test,brighter,good/027,0,0.14489,0
+plain,screw,test,brighter,good/028,0,0.17252,0
+plain,screw,test,brighter,good/030,0,0.17319,0
+plain,screw,test,brighter,good/031,0,0.17293,0
+plain,screw,test,brighter,good/033,0,0.1547,0
+plain,screw,test,brighter,good/034,0,0.16194,1
+plain,screw,test,brighter,good/035,0,0.21493,0
+plain,screw,test,brighter,good/037,0,0.21611,0
+plain,screw,test,brighter,good/038,0,0.16785,1
+plain,screw,test,brighter,good/040,0,0.16644,0
+plain,screw,test,brighter,manipulated_front/000,1,0.22597,1
+plain,screw,test,brighter,manipulated_front/004,1,0.29671,1
+plain,screw,test,brighter,manipulated_front/008,1,0.2415,1
+plain,screw,test,brighter,manipulated_front/012,1,0.20953,1
+plain,screw,test,brighter,manipulated_front/016,1,0.29864,1
+plain,screw,test,brighter,manipulated_front/020,1,0.19598,1
+plain,screw,test,brighter,scratch_head/000,1,0.23664,0
+plain,screw,test,brighter,scratch_head/004,1,0.30742,1
+plain,screw,test,brighter,scratch_head/008,1,0.33035,1
+plain,screw,test,brighter,scratch_head/012,1,0.24606,0
+plain,screw,test,brighter,scratch_head/016,1,0.23743,1
+plain,screw,test,brighter,scratch_head/020,1,0.26271,0
+plain,screw,test,brighter,scratch_neck/000,1,0.23453,1
+plain,screw,test,brighter,scratch_neck/004,1,0.33601,1
+plain,screw,test,brighter,scratch_neck/008,1,0.43492,0
+plain,screw,test,brighter,scratch_neck/013,1,0.32785,1
+plain,screw,test,brighter,scratch_neck/017,1,0.27793,0
+plain,screw,test,brighter,scratch_neck/021,1,0.35148,1
+plain,screw,test,brighter,thread_side/000,1,0.25589,1
+plain,screw,test,brighter,thread_side/004,1,0.21405,1
+plain,screw,test,brighter,thread_side/008,1,0.25691,0
+plain,screw,test,brighter,thread_side/012,1,0.21781,1
+plain,screw,test,brighter,thread_side/016,1,0.23406,1
+plain,screw,test,brighter,thread_side/020,1,0.23202,0
+plain,screw,test,brighter,thread_top/001,1,0.39524,1
+plain,screw,test,brighter,thread_top/005,1,0.28535,0
+plain,screw,test,brighter,thread_top/009,1,0.23594,1
+plain,screw,test,brighter,thread_top/013,1,0.34681,1
+plain,screw,test,brighter,thread_top/017,1,0.27885,0
+plain,screw,test,brighter,thread_top/022,1,0.2218,1
+varied,screw,test,brighter,good/000,0,0.16321,0
+varied,screw,test,brighter,good/001,0,0.22533,0
+varied,screw,test,brighter,good/002,0,0.17746,1
+varied,screw,test,brighter,good/004,0,0.25951,1
+varied,screw,test,brighter,good/005,0,0.29173,1
+varied,screw,test,brighter,good/006,0,0.22452,0
+varied,screw,test,brighter,good/008,0,0.32009,0
+varied,screw,test,brighter,good/009,0,0.17163,0
+varied,screw,test,brighter,good/011,0,0.13975,0
+varied,screw,test,brighter,good/012,0,0.30192,1
+varied,screw,test,brighter,good/013,0,0.18689,0
+varied,screw,test,brighter,good/015,0,0.16288,0
+varied,screw,test,brighter,good/016,0,0.17906,0
+varied,screw,test,brighter,good/017,0,0.15302,1
+varied,screw,test,brighter,good/019,0,0.16531,1
+varied,screw,test,brighter,good/020,0,0.23987,0
+varied,screw,test,brighter,good/022,0,0.17482,1
+varied,screw,test,brighter,good/023,0,0.17141,1
+varied,screw,test,brighter,good/024,0,0.15493,0
+varied,screw,test,brighter,good/026,0,0.14987,0
+varied,screw,test,brighter,good/027,0,0.14457,0
+varied,screw,test,brighter,good/028,0,0.1632,0
+varied,screw,test,brighter,good/030,0,0.16898,0
+varied,screw,test,brighter,good/031,0,0.14785,0
+varied,screw,test,brighter,good/033,0,0.15905,0
+varied,screw,test,brighter,good/034,0,0.12951,1
+varied,screw,test,brighter,good/035,0,0.19084,0
+varied,screw,test,brighter,good/037,0,0.22114,0
+varied,screw,test,brighter,good/038,0,0.18273,1
+varied,screw,test,brighter,good/040,0,0.16224,0
+varied,screw,test,brighter,manipulated_front/000,1,0.22074,1
+varied,screw,test,brighter,manipulated_front/004,1,0.31818,1
+varied,screw,test,brighter,manipulated_front/008,1,0.26657,1
+varied,screw,test,brighter,manipulated_front/012,1,0.20033,1
+varied,screw,test,brighter,manipulated_front/016,1,0.3194,1
+varied,screw,test,brighter,manipulated_front/020,1,0.17202,1
+varied,screw,test,brighter,scratch_head/000,1,0.2185,0
+varied,screw,test,brighter,scratch_head/004,1,0.31749,1
+varied,screw,test,brighter,scratch_head/008,1,0.3362,1
+varied,screw,test,brighter,scratch_head/012,1,0.25863,0
+varied,screw,test,brighter,scratch_head/016,1,0.21747,1
+varied,screw,test,brighter,scratch_head/020,1,0.26961,0
+varied,screw,test,brighter,scratch_neck/000,1,0.2388,1
+varied,screw,test,brighter,scratch_neck/004,1,0.31709,1
+varied,screw,test,brighter,scratch_neck/008,1,0.43081,0
+varied,screw,test,brighter,scratch_neck/013,1,0.35222,1
+varied,screw,test,brighter,scratch_neck/017,1,0.25545,0
+varied,screw,test,brighter,scratch_neck/021,1,0.36708,1
+varied,screw,test,brighter,thread_side/000,1,0.23627,1
+varied,screw,test,brighter,thread_side/004,1,0.21205,1
+varied,screw,test,brighter,thread_side/008,1,0.26326,0
+varied,screw,test,brighter,thread_side/012,1,0.19684,1
+varied,screw,test,brighter,thread_side/016,1,0.25994,1
+varied,screw,test,brighter,thread_side/020,1,0.2295,0
+varied,screw,test,brighter,thread_top/001,1,0.37879,1
+varied,screw,test,brighter,thread_top/005,1,0.28321,0
+varied,screw,test,brighter,thread_top/009,1,0.26981,1
+varied,screw,test,brighter,thread_top/013,1,0.29086,1
+varied,screw,test,brighter,thread_top/017,1,0.27718,0
+varied,screw,test,brighter,thread_top/022,1,0.21288,1
+plain,screw,test,camera moved,good/000,0,0.1191,0
+plain,screw,test,camera moved,good/001,0,0.17808,0
+plain,screw,test,camera moved,good/002,0,0.25424,0
+plain,screw,test,camera moved,good/004,0,0.30763,0
+plain,screw,test,camera moved,good/005,0,0.2914,0
+plain,screw,test,camera moved,good/006,0,0.25016,0
+plain,screw,test,camera moved,good/008,0,0.25227,0
+plain,screw,test,camera moved,good/009,0,0.14753,0
+plain,screw,test,camera moved,good/011,0,0.16061,0
+plain,screw,test,camera moved,good/012,0,0.28083,0
+plain,screw,test,camera moved,good/013,0,0.16831,0
+plain,screw,test,camera moved,good/015,0,0.2379,0
+plain,screw,test,camera moved,good/016,0,0.30602,0
+plain,screw,test,camera moved,good/017,0,0.31278,0
+plain,screw,test,camera moved,good/019,0,0.34736,0
+plain,screw,test,camera moved,good/020,0,0.18802,0
+plain,screw,test,camera moved,good/022,0,0.23,0
+plain,screw,test,camera moved,good/023,0,0.19984,0
+plain,screw,test,camera moved,good/024,0,0.22346,0
+plain,screw,test,camera moved,good/026,0,0.14437,0
+plain,screw,test,camera moved,good/027,0,0.34451,0
+plain,screw,test,camera moved,good/028,0,0.20793,0
+plain,screw,test,camera moved,good/030,0,0.17178,0
+plain,screw,test,camera moved,good/031,0,0.24261,0
+plain,screw,test,camera moved,good/033,0,0.3247,0
+plain,screw,test,camera moved,good/034,0,0.16406,0
+plain,screw,test,camera moved,good/035,0,0.27596,0
+plain,screw,test,camera moved,good/037,0,0.30092,0
+plain,screw,test,camera moved,good/038,0,0.23771,0
+plain,screw,test,camera moved,good/040,0,0.13505,0
+plain,screw,test,camera moved,manipulated_front/000,1,0.34174,0
+plain,screw,test,camera moved,manipulated_front/004,1,0.30651,0
+plain,screw,test,camera moved,manipulated_front/008,1,0.21363,0
+plain,screw,test,camera moved,manipulated_front/012,1,0.17883,0
+plain,screw,test,camera moved,manipulated_front/016,1,0.293,0
+plain,screw,test,camera moved,manipulated_front/020,1,0.37765,0
+plain,screw,test,camera moved,scratch_head/000,1,0.22276,0
+plain,screw,test,camera moved,scratch_head/004,1,0.36457,0
+plain,screw,test,camera moved,scratch_head/008,1,0.24984,0
+plain,screw,test,camera moved,scratch_head/012,1,0.2751,0
+plain,screw,test,camera moved,scratch_head/016,1,0.30372,0
+plain,screw,test,camera moved,scratch_head/020,1,0.23171,0
+plain,screw,test,camera moved,scratch_neck/000,1,0.26066,0
+plain,screw,test,camera moved,scratch_neck/004,1,0.34809,0
+plain,screw,test,camera moved,scratch_neck/008,1,0.46514,0
+plain,screw,test,camera moved,scratch_neck/013,1,0.39432,0
+plain,screw,test,camera moved,scratch_neck/017,1,0.2468,0
+plain,screw,test,camera moved,scratch_neck/021,1,0.36658,0
+plain,screw,test,camera moved,thread_side/000,1,0.21236,0
+plain,screw,test,camera moved,thread_side/004,1,0.19557,0
+plain,screw,test,camera moved,thread_side/008,1,0.27128,0
+plain,screw,test,camera moved,thread_side/012,1,0.35071,0
+plain,screw,test,camera moved,thread_side/016,1,0.28926,0
+plain,screw,test,camera moved,thread_side/020,1,0.37033,0
+plain,screw,test,camera moved,thread_top/001,1,0.34137,0
+plain,screw,test,camera moved,thread_top/005,1,0.29985,0
+plain,screw,test,camera moved,thread_top/009,1,0.26776,0
+plain,screw,test,camera moved,thread_top/013,1,0.33627,0
+plain,screw,test,camera moved,thread_top/017,1,0.27022,0
+plain,screw,test,camera moved,thread_top/022,1,0.351,0
+varied,screw,test,camera moved,good/000,0,0.11607,0
+varied,screw,test,camera moved,good/001,0,0.15471,0
+varied,screw,test,camera moved,good/002,0,0.23651,0
+varied,screw,test,camera moved,good/004,0,0.34812,0
+varied,screw,test,camera moved,good/005,0,0.31661,0
+varied,screw,test,camera moved,good/006,0,0.25726,0
+varied,screw,test,camera moved,good/008,0,0.26497,0
+varied,screw,test,camera moved,good/009,0,0.1548,0
+varied,screw,test,camera moved,good/011,0,0.15997,0
+varied,screw,test,camera moved,good/012,0,0.33253,0
+varied,screw,test,camera moved,good/013,0,0.16632,0
+varied,screw,test,camera moved,good/015,0,0.25613,0
+varied,screw,test,camera moved,good/016,0,0.30313,0
+varied,screw,test,camera moved,good/017,0,0.32009,0
+varied,screw,test,camera moved,good/019,0,0.3434,0
+varied,screw,test,camera moved,good/020,0,0.16559,0
+varied,screw,test,camera moved,good/022,0,0.19882,0
+varied,screw,test,camera moved,good/023,0,0.17538,0
+varied,screw,test,camera moved,good/024,0,0.20307,0
+varied,screw,test,camera moved,good/026,0,0.14239,0
+varied,screw,test,camera moved,good/027,0,0.34131,0
+varied,screw,test,camera moved,good/028,0,0.19194,0
+varied,screw,test,camera moved,good/030,0,0.16087,0
+varied,screw,test,camera moved,good/031,0,0.21774,0
+varied,screw,test,camera moved,good/033,0,0.33251,0
+varied,screw,test,camera moved,good/034,0,0.17717,0
+varied,screw,test,camera moved,good/035,0,0.28351,0
+varied,screw,test,camera moved,good/037,0,0.28791,0
+varied,screw,test,camera moved,good/038,0,0.23624,0
+varied,screw,test,camera moved,good/040,0,0.1539,0
+varied,screw,test,camera moved,manipulated_front/000,1,0.31846,0
+varied,screw,test,camera moved,manipulated_front/004,1,0.30936,0
+varied,screw,test,camera moved,manipulated_front/008,1,0.22755,0
+varied,screw,test,camera moved,manipulated_front/012,1,0.18289,0
+varied,screw,test,camera moved,manipulated_front/016,1,0.33988,0
+varied,screw,test,camera moved,manipulated_front/020,1,0.34579,0
+varied,screw,test,camera moved,scratch_head/000,1,0.23225,0
+varied,screw,test,camera moved,scratch_head/004,1,0.39424,0
+varied,screw,test,camera moved,scratch_head/008,1,0.28696,0
+varied,screw,test,camera moved,scratch_head/012,1,0.29814,0
+varied,screw,test,camera moved,scratch_head/016,1,0.28785,0
+varied,screw,test,camera moved,scratch_head/020,1,0.24673,0
+varied,screw,test,camera moved,scratch_neck/000,1,0.25192,0
+varied,screw,test,camera moved,scratch_neck/004,1,0.3441,0
+varied,screw,test,camera moved,scratch_neck/008,1,0.45302,0
+varied,screw,test,camera moved,scratch_neck/013,1,0.42088,0
+varied,screw,test,camera moved,scratch_neck/017,1,0.26868,0
+varied,screw,test,camera moved,scratch_neck/021,1,0.35949,0
+varied,screw,test,camera moved,thread_side/000,1,0.21053,0
+varied,screw,test,camera moved,thread_side/004,1,0.19302,0
+varied,screw,test,camera moved,thread_side/008,1,0.28016,0
+varied,screw,test,camera moved,thread_side/012,1,0.35094,0
+varied,screw,test,camera moved,thread_side/016,1,0.28207,0
+varied,screw,test,camera moved,thread_side/020,1,0.36719,0
+varied,screw,test,camera moved,thread_top/001,1,0.35472,0
+varied,screw,test,camera moved,thread_top/005,1,0.30671,0
+varied,screw,test,camera moved,thread_top/009,1,0.28295,0
+varied,screw,test,camera moved,thread_top/013,1,0.32897,0
+varied,screw,test,camera moved,thread_top/017,1,0.28408,0
+varied,screw,test,camera moved,thread_top/022,1,0.30419,0

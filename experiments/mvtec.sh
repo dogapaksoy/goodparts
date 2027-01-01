@@ -9,8 +9,8 @@ one() {
 }
 export -f one
 changed="--conditions clean brighter camera\ moved"
-echo $parts | tr ' ' '\n' | xargs -P 4 -I{} bash -c "one ours {} --find $changed"
+echo $parts | tr ' ' '\n' | xargs -P 4 -I{} bash -c "one ours {} --find --backbone dinov2-s --top 0.05 $changed"
 echo $parts | tr ' ' '\n' | xargs -P 4 -I{} bash -c \
   "one baseline {} --backbone dinov2-s-last --top 0.01 $changed"
 grep -l "whole photos" results/mvtec-ours-*.log | sed 's/.*ours-//; s/.log//' |
-  xargs -P 4 -I{} bash -c "one nocheck {} --find --always-find --conditions clean"
+  xargs -P 4 -I{} bash -c "one nocheck {} --find --always-find --backbone dinov2-s --top 0.05 --conditions clean"

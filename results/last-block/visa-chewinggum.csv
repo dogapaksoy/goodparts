@@ -1,0 +1,741 @@
+setup,part,role,condition,image,defect,score,refused
+plain,chewinggum,calibration,clean,Normal/278,0,0.09645,0
+plain,chewinggum,calibration,clean,Normal/230,0,0.09762,0
+plain,chewinggum,calibration,clean,Normal/340,0,0.08288,0
+plain,chewinggum,calibration,clean,Normal/045,0,0.08771,0
+plain,chewinggum,calibration,clean,Normal/224,0,0.09035,0
+plain,chewinggum,calibration,clean,Normal/452,0,0.09197,0
+plain,chewinggum,calibration,clean,Normal/368,0,0.09102,0
+plain,chewinggum,calibration,clean,Normal/373,0,0.09128,0
+plain,chewinggum,calibration,clean,Normal/341,0,0.09306,0
+plain,chewinggum,calibration,clean,Normal/322,0,0.10207,0
+plain,chewinggum,calibration,clean,Normal/343,0,0.07806,0
+plain,chewinggum,calibration,clean,Normal/438,0,0.08645,0
+plain,chewinggum,calibration,clean,Normal/407,0,0.09107,0
+plain,chewinggum,calibration,clean,Normal/108,0,0.09072,0
+plain,chewinggum,calibration,clean,Normal/092,0,0.08759,0
+plain,chewinggum,calibration,clean,Normal/172,0,0.13959,0
+plain,chewinggum,calibration,clean,Normal/390,0,0.09223,0
+plain,chewinggum,calibration,clean,Normal/207,0,0.07159,0
+plain,chewinggum,calibration,clean,Normal/069,0,0.07899,0
+plain,chewinggum,calibration,clean,Normal/335,0,0.07521,0
+plain,chewinggum,calibration,clean,Normal/028,0,0.10047,0
+plain,chewinggum,calibration,clean,Normal/059,0,0.08938,0
+plain,chewinggum,calibration,clean,Normal/470,0,0.09157,0
+plain,chewinggum,calibration,clean,Normal/001,0,0.0874,0
+plain,chewinggum,calibration,clean,Normal/102,0,0.09251,0
+plain,chewinggum,calibration,clean,Normal/116,0,0.10343,0
+plain,chewinggum,calibration,clean,Normal/396,0,0.09917,0
+plain,chewinggum,calibration,clean,Normal/229,0,0.11958,0
+plain,chewinggum,calibration,clean,Normal/163,0,0.07032,0
+plain,chewinggum,calibration,clean,Normal/319,0,0.07553,0
+plain,chewinggum,calibration,clean,Normal/366,0,0.06598,0
+plain,chewinggum,calibration,clean,Normal/071,0,0.09179,0
+plain,chewinggum,calibration,clean,Normal/206,0,0.11089,0
+plain,chewinggum,calibration,clean,Normal/445,0,0.08352,0
+plain,chewinggum,calibration,clean,Normal/048,0,0.11496,0
+plain,chewinggum,calibration,clean,Normal/378,0,0.13401,0
+plain,chewinggum,calibration,clean,Normal/075,0,0.08781,0
+plain,chewinggum,calibration,clean,Normal/371,0,0.08457,0
+plain,chewinggum,calibration,clean,Normal/399,0,0.17674,0
+plain,chewinggum,calibration,clean,Normal/447,0,0.10501,0
+varied,chewinggum,calibration,clean,Normal/278,0,0.09632,0
+varied,chewinggum,calibration,clean,Normal/230,0,0.10605,0
+varied,chewinggum,calibration,clean,Normal/340,0,0.08534,0
+varied,chewinggum,calibration,clean,Normal/045,0,0.09397,0
+varied,chewinggum,calibration,clean,Normal/224,0,0.09292,0
+varied,chewinggum,calibration,clean,Normal/452,0,0.09488,0
+varied,chewinggum,calibration,clean,Normal/368,0,0.10548,0
+varied,chewinggum,calibration,clean,Normal/373,0,0.10148,0
+varied,chewinggum,calibration,clean,Normal/341,0,0.09777,0
+varied,chewinggum,calibration,clean,Normal/322,0,0.10347,0
+varied,chewinggum,calibration,clean,Normal/343,0,0.08018,0
+varied,chewinggum,calibration,clean,Normal/438,0,0.09519,0
+varied,chewinggum,calibration,clean,Normal/407,0,0.08941,0
+varied,chewinggum,calibration,clean,Normal/108,0,0.09091,0
+varied,chewinggum,calibration,clean,Normal/092,0,0.10178,0
+varied,chewinggum,calibration,clean,Normal/172,0,0.13496,0
+varied,chewinggum,calibration,clean,Normal/390,0,0.09719,0
+varied,chewinggum,calibration,clean,Normal/207,0,0.08312,0
+varied,chewinggum,calibration,clean,Normal/069,0,0.09597,0
+varied,chewinggum,calibration,clean,Normal/335,0,0.08754,0
+varied,chewinggum,calibration,clean,Normal/028,0,0.10998,0
+varied,chewinggum,calibration,clean,Normal/059,0,0.08165,0
+varied,chewinggum,calibration,clean,Normal/470,0,0.09502,0
+varied,chewinggum,calibration,clean,Normal/001,0,0.0838,0
+varied,chewinggum,calibration,clean,Normal/102,0,0.10442,0
+varied,chewinggum,calibration,clean,Normal/116,0,0.11167,0
+varied,chewinggum,calibration,clean,Normal/396,0,0.10255,0
+varied,chewinggum,calibration,clean,Normal/229,0,0.12927,0
+varied,chewinggum,calibration,clean,Normal/163,0,0.07527,0
+varied,chewinggum,calibration,clean,Normal/319,0,0.08172,0
+varied,chewinggum,calibration,clean,Normal/366,0,0.0746,0
+varied,chewinggum,calibration,clean,Normal/071,0,0.1016,0
+varied,chewinggum,calibration,clean,Normal/206,0,0.11447,0
+varied,chewinggum,calibration,clean,Normal/445,0,0.0798,0
+varied,chewinggum,calibration,clean,Normal/048,0,0.11746,0
+varied,chewinggum,calibration,clean,Normal/378,0,0.16196,0
+varied,chewinggum,calibration,clean,Normal/075,0,0.08474,0
+varied,chewinggum,calibration,clean,Normal/371,0,0.09399,0
+varied,chewinggum,calibration,clean,Normal/399,0,0.18952,0
+varied,chewinggum,calibration,clean,Normal/447,0,0.11422,0
+varied,chewinggum,calibration,setup darker,Normal/278,0,0.10171,0
+varied,chewinggum,calibration,setup darker,Normal/230,0,0.10453,0
+varied,chewinggum,calibration,setup darker,Normal/340,0,0.09489,0
+varied,chewinggum,calibration,setup darker,Normal/045,0,0.09476,0
+varied,chewinggum,calibration,setup darker,Normal/224,0,0.08996,0
+varied,chewinggum,calibration,setup darker,Normal/452,0,0.09367,0
+varied,chewinggum,calibration,setup darker,Normal/368,0,0.10015,0
+varied,chewinggum,calibration,setup darker,Normal/373,0,0.0896,0
+varied,chewinggum,calibration,setup darker,Normal/341,0,0.09694,0
+varied,chewinggum,calibration,setup darker,Normal/322,0,0.09806,0
+varied,chewinggum,calibration,setup darker,Normal/343,0,0.07775,0
+varied,chewinggum,calibration,setup darker,Normal/438,0,0.08823,0
+varied,chewinggum,calibration,setup darker,Normal/407,0,0.09587,0
+varied,chewinggum,calibration,setup darker,Normal/108,0,0.08695,0
+varied,chewinggum,calibration,setup darker,Normal/092,0,0.0937,0
+varied,chewinggum,calibration,setup darker,Normal/172,0,0.13508,0
+varied,chewinggum,calibration,setup darker,Normal/390,0,0.09931,0
+varied,chewinggum,calibration,setup darker,Normal/207,0,0.08537,0
+varied,chewinggum,calibration,setup darker,Normal/069,0,0.09089,0
+varied,chewinggum,calibration,setup darker,Normal/335,0,0.08836,0
+varied,chewinggum,calibration,setup darker,Normal/028,0,0.11297,0
+varied,chewinggum,calibration,setup darker,Normal/059,0,0.08334,0
+varied,chewinggum,calibration,setup darker,Normal/470,0,0.09096,0
+varied,chewinggum,calibration,setup darker,Normal/001,0,0.08696,0
+varied,chewinggum,calibration,setup darker,Normal/102,0,0.10766,0
+varied,chewinggum,calibration,setup darker,Normal/116,0,0.11709,0
+varied,chewinggum,calibration,setup darker,Normal/396,0,0.0948,0
+varied,chewinggum,calibration,setup darker,Normal/229,0,0.11224,0
+varied,chewinggum,calibration,setup darker,Normal/163,0,0.07459,0
+varied,chewinggum,calibration,setup darker,Normal/319,0,0.08046,0
+varied,chewinggum,calibration,setup darker,Normal/366,0,0.07423,0
+varied,chewinggum,calibration,setup darker,Normal/071,0,0.09832,0
+varied,chewinggum,calibration,setup darker,Normal/206,0,0.11768,0
+varied,chewinggum,calibration,setup darker,Normal/445,0,0.08522,0
+varied,chewinggum,calibration,setup darker,Normal/048,0,0.11772,0
+varied,chewinggum,calibration,setup darker,Normal/378,0,0.15487,0
+varied,chewinggum,calibration,setup darker,Normal/075,0,0.08512,0
+varied,chewinggum,calibration,setup darker,Normal/371,0,0.09539,0
+varied,chewinggum,calibration,setup darker,Normal/399,0,0.17916,0
+varied,chewinggum,calibration,setup darker,Normal/447,0,0.13467,0
+varied,chewinggum,calibration,setup brighter,Normal/278,0,0.10141,0
+varied,chewinggum,calibration,setup brighter,Normal/230,0,0.10327,0
+varied,chewinggum,calibration,setup brighter,Normal/340,0,0.09276,0
+varied,chewinggum,calibration,setup brighter,Normal/045,0,0.09582,0
+varied,chewinggum,calibration,setup brighter,Normal/224,0,0.09954,0
+varied,chewinggum,calibration,setup brighter,Normal/452,0,0.09921,0
+varied,chewinggum,calibration,setup brighter,Normal/368,0,0.09558,0
+varied,chewinggum,calibration,setup brighter,Normal/373,0,0.08998,0
+varied,chewinggum,calibration,setup brighter,Normal/341,0,0.09895,0
+varied,chewinggum,calibration,setup brighter,Normal/322,0,0.09351,0
+varied,chewinggum,calibration,setup brighter,Normal/343,0,0.08549,0
+varied,chewinggum,calibration,setup brighter,Normal/438,0,0.08983,0
+varied,chewinggum,calibration,setup brighter,Normal/407,0,0.07765,0
+varied,chewinggum,calibration,setup brighter,Normal/108,0,0.09718,0
+varied,chewinggum,calibration,setup brighter,Normal/092,0,0.10379,0
+varied,chewinggum,calibration,setup brighter,Normal/172,0,0.12071,0
+varied,chewinggum,calibration,setup brighter,Normal/390,0,0.08985,0
+varied,chewinggum,calibration,setup brighter,Normal/207,0,0.08039,0
+varied,chewinggum,calibration,setup brighter,Normal/069,0,0.08802,0
+varied,chewinggum,calibration,setup brighter,Normal/335,0,0.09112,0
+varied,chewinggum,calibration,setup brighter,Normal/028,0,0.10519,0
+varied,chewinggum,calibration,setup brighter,Normal/059,0,0.10496,0
+varied,chewinggum,calibration,setup brighter,Normal/470,0,0.09071,0
+varied,chewinggum,calibration,setup brighter,Normal/001,0,0.09272,0
+varied,chewinggum,calibration,setup brighter,Normal/102,0,0.10078,0
+varied,chewinggum,calibration,setup brighter,Normal/116,0,0.10567,0
+varied,chewinggum,calibration,setup brighter,Normal/396,0,0.10829,0
+varied,chewinggum,calibration,setup brighter,Normal/229,0,0.10911,0
+varied,chewinggum,calibration,setup brighter,Normal/163,0,0.08028,0
+varied,chewinggum,calibration,setup brighter,Normal/319,0,0.08278,0
+varied,chewinggum,calibration,setup brighter,Normal/366,0,0.07414,0
+varied,chewinggum,calibration,setup brighter,Normal/071,0,0.11317,0
+varied,chewinggum,calibration,setup brighter,Normal/206,0,0.11174,0
+varied,chewinggum,calibration,setup brighter,Normal/445,0,0.0836,0
+varied,chewinggum,calibration,setup brighter,Normal/048,0,0.11805,0
+varied,chewinggum,calibration,setup brighter,Normal/378,0,0.15993,0
+varied,chewinggum,calibration,setup brighter,Normal/075,0,0.08499,0
+varied,chewinggum,calibration,setup brighter,Normal/371,0,0.08325,0
+varied,chewinggum,calibration,setup brighter,Normal/399,0,0.09181,0
+varied,chewinggum,calibration,setup brighter,Normal/447,0,0.08913,0
+varied,chewinggum,calibration,setup defocus,Normal/278,0,0.08763,1
+varied,chewinggum,calibration,setup defocus,Normal/230,0,0.1032,1
+varied,chewinggum,calibration,setup defocus,Normal/340,0,0.0894,1
+varied,chewinggum,calibration,setup defocus,Normal/045,0,0.08462,1
+varied,chewinggum,calibration,setup defocus,Normal/224,0,0.11313,1
+varied,chewinggum,calibration,setup defocus,Normal/452,0,0.08975,1
+varied,chewinggum,calibration,setup defocus,Normal/368,0,0.08654,1
+varied,chewinggum,calibration,setup defocus,Normal/373,0,0.09044,1
+varied,chewinggum,calibration,setup defocus,Normal/341,0,0.10235,1
+varied,chewinggum,calibration,setup defocus,Normal/322,0,0.10816,1
+varied,chewinggum,calibration,setup defocus,Normal/343,0,0.09147,1
+varied,chewinggum,calibration,setup defocus,Normal/438,0,0.08034,1
+varied,chewinggum,calibration,setup defocus,Normal/407,0,0.08527,1
+varied,chewinggum,calibration,setup defocus,Normal/108,0,0.08789,1
+varied,chewinggum,calibration,setup defocus,Normal/092,0,0.09109,1
+varied,chewinggum,calibration,setup defocus,Normal/172,0,0.1188,1
+varied,chewinggum,calibration,setup defocus,Normal/390,0,0.07879,1
+varied,chewinggum,calibration,setup defocus,Normal/207,0,0.08203,1
+varied,chewinggum,calibration,setup defocus,Normal/069,0,0.09616,1
+varied,chewinggum,calibration,setup defocus,Normal/335,0,0.08161,1
+varied,chewinggum,calibration,setup defocus,Normal/028,0,0.10721,1
+varied,chewinggum,calibration,setup defocus,Normal/059,0,0.10035,1
+varied,chewinggum,calibration,setup defocus,Normal/470,0,0.08851,1
+varied,chewinggum,calibration,setup defocus,Normal/001,0,0.09303,1
+varied,chewinggum,calibration,setup defocus,Normal/102,0,0.10824,1
+varied,chewinggum,calibration,setup defocus,Normal/116,0,0.12228,1
+varied,chewinggum,calibration,setup defocus,Normal/396,0,0.09676,1
+varied,chewinggum,calibration,setup defocus,Normal/229,0,0.1066,1
+varied,chewinggum,calibration,setup defocus,Normal/163,0,0.07336,1
+varied,chewinggum,calibration,setup defocus,Normal/319,0,0.08148,1
+varied,chewinggum,calibration,setup defocus,Normal/366,0,0.0838,1
+varied,chewinggum,calibration,setup defocus,Normal/071,0,0.09176,1
+varied,chewinggum,calibration,setup defocus,Normal/206,0,0.11303,1
+varied,chewinggum,calibration,setup defocus,Normal/445,0,0.0937,1
+varied,chewinggum,calibration,setup defocus,Normal/048,0,0.12608,1
+varied,chewinggum,calibration,setup defocus,Normal/378,0,0.16112,1
+varied,chewinggum,calibration,setup defocus,Normal/075,0,0.08698,1
+varied,chewinggum,calibration,setup defocus,Normal/371,0,0.09089,1
+varied,chewinggum,calibration,setup defocus,Normal/399,0,0.19991,1
+varied,chewinggum,calibration,setup defocus,Normal/447,0,0.1187,1
+plain,chewinggum,test,clean,Normal/352,0,0.10822,0
+plain,chewinggum,test,clean,Normal/104,0,0.09896,0
+plain,chewinggum,test,clean,Normal/337,0,0.08366,0
+plain,chewinggum,test,clean,Normal/213,0,0.09205,0
+plain,chewinggum,test,clean,Normal/276,0,0.10949,0
+plain,chewinggum,test,clean,Normal/402,0,0.08931,0
+plain,chewinggum,test,clean,Normal/166,0,0.0895,0
+plain,chewinggum,test,clean,Normal/013,0,0.10224,0
+plain,chewinggum,test,clean,Normal/050,0,0.08703,0
+plain,chewinggum,test,clean,Normal/400,0,0.07702,0
+plain,chewinggum,test,clean,Normal/461,0,0.13819,0
+plain,chewinggum,test,clean,Normal/377,0,0.08131,0
+plain,chewinggum,test,clean,Normal/006,0,0.10517,0
+plain,chewinggum,test,clean,Normal/148,0,0.11758,0
+plain,chewinggum,test,clean,Normal/384,0,0.07766,0
+plain,chewinggum,test,clean,Normal/228,0,0.12269,0
+plain,chewinggum,test,clean,Normal/260,0,0.10317,0
+plain,chewinggum,test,clean,Normal/435,0,0.07534,0
+plain,chewinggum,test,clean,Normal/405,0,0.09088,0
+plain,chewinggum,test,clean,Normal/087,0,0.09973,0
+plain,chewinggum,test,clean,Normal/324,0,0.08435,0
+plain,chewinggum,test,clean,Normal/130,0,0.07517,0
+plain,chewinggum,test,clean,Normal/392,0,0.09522,0
+plain,chewinggum,test,clean,Normal/467,0,0.1697,0
+plain,chewinggum,test,clean,Normal/143,0,0.07688,0
+plain,chewinggum,test,clean,Normal/389,0,0.10323,0
+plain,chewinggum,test,clean,Normal/181,0,0.07731,0
+plain,chewinggum,test,clean,Normal/309,0,0.07532,0
+plain,chewinggum,test,clean,Normal/012,0,0.11733,0
+plain,chewinggum,test,clean,Normal/367,0,0.09117,0
+plain,chewinggum,test,clean,Normal/344,0,0.07796,0
+plain,chewinggum,test,clean,Normal/486,0,0.11429,0
+plain,chewinggum,test,clean,Normal/089,0,0.08323,0
+plain,chewinggum,test,clean,Normal/398,0,0.10341,0
+plain,chewinggum,test,clean,Normal/460,0,0.10022,0
+plain,chewinggum,test,clean,Normal/239,0,0.09052,0
+plain,chewinggum,test,clean,Normal/342,0,0.28934,0
+plain,chewinggum,test,clean,Normal/369,0,0.18982,0
+plain,chewinggum,test,clean,Normal/284,0,0.09671,0
+plain,chewinggum,test,clean,Normal/098,0,0.09245,0
+plain,chewinggum,test,clean,Normal/446,0,0.11268,0
+plain,chewinggum,test,clean,Normal/482,0,0.1051,0
+plain,chewinggum,test,clean,Normal/093,0,0.08759,0
+plain,chewinggum,test,clean,Normal/244,0,0.08549,0
+plain,chewinggum,test,clean,Normal/497,0,0.08986,0
+plain,chewinggum,test,clean,Normal/272,0,0.07841,0
+plain,chewinggum,test,clean,Normal/307,0,0.10068,0
+plain,chewinggum,test,clean,Normal/487,0,0.12313,0
+plain,chewinggum,test,clean,Normal/245,0,0.08426,0
+plain,chewinggum,test,clean,Normal/084,0,0.08277,0
+plain,chewinggum,test,clean,Anomaly/000,1,0.64046,0
+plain,chewinggum,test,clean,Anomaly/001,1,0.54687,0
+plain,chewinggum,test,clean,Anomaly/002,1,0.49796,0
+plain,chewinggum,test,clean,Anomaly/003,1,0.35751,0
+plain,chewinggum,test,clean,Anomaly/004,1,0.53771,0
+plain,chewinggum,test,clean,Anomaly/005,1,0.5137,0
+plain,chewinggum,test,clean,Anomaly/006,1,0.48083,0
+plain,chewinggum,test,clean,Anomaly/007,1,0.54207,0
+plain,chewinggum,test,clean,Anomaly/008,1,0.42261,0
+plain,chewinggum,test,clean,Anomaly/009,1,0.59699,0
+plain,chewinggum,test,clean,Anomaly/010,1,0.5179,0
+plain,chewinggum,test,clean,Anomaly/011,1,0.57258,0
+plain,chewinggum,test,clean,Anomaly/012,1,0.56919,0
+plain,chewinggum,test,clean,Anomaly/013,1,0.53609,0
+plain,chewinggum,test,clean,Anomaly/014,1,0.5731,0
+plain,chewinggum,test,clean,Anomaly/015,1,0.55445,0
+plain,chewinggum,test,clean,Anomaly/016,1,0.45173,0
+plain,chewinggum,test,clean,Anomaly/017,1,0.57711,0
+plain,chewinggum,test,clean,Anomaly/018,1,0.55925,0
+plain,chewinggum,test,clean,Anomaly/019,1,0.56394,0
+plain,chewinggum,test,clean,Anomaly/020,1,0.57878,0
+plain,chewinggum,test,clean,Anomaly/021,1,0.62509,0
+plain,chewinggum,test,clean,Anomaly/022,1,0.51159,0
+plain,chewinggum,test,clean,Anomaly/023,1,0.33373,0
+plain,chewinggum,test,clean,Anomaly/024,1,0.60433,0
+plain,chewinggum,test,clean,Anomaly/025,1,0.16119,0
+plain,chewinggum,test,clean,Anomaly/026,1,0.21799,0
+plain,chewinggum,test,clean,Anomaly/027,1,0.28801,0
+plain,chewinggum,test,clean,Anomaly/028,1,0.14211,0
+plain,chewinggum,test,clean,Anomaly/029,1,0.22628,0
+plain,chewinggum,test,clean,Anomaly/030,1,0.39412,0
+plain,chewinggum,test,clean,Anomaly/031,1,0.12329,0
+plain,chewinggum,test,clean,Anomaly/032,1,0.11354,0
+plain,chewinggum,test,clean,Anomaly/033,1,0.09758,0
+plain,chewinggum,test,clean,Anomaly/034,1,0.1558,0
+plain,chewinggum,test,clean,Anomaly/035,1,0.37175,0
+plain,chewinggum,test,clean,Anomaly/036,1,0.38789,0
+plain,chewinggum,test,clean,Anomaly/037,1,0.14293,0
+plain,chewinggum,test,clean,Anomaly/038,1,0.34659,0
+plain,chewinggum,test,clean,Anomaly/039,1,0.32743,0
+plain,chewinggum,test,clean,Anomaly/040,1,0.47506,0
+plain,chewinggum,test,clean,Anomaly/041,1,0.3572,0
+plain,chewinggum,test,clean,Anomaly/042,1,0.40912,0
+plain,chewinggum,test,clean,Anomaly/043,1,0.47452,0
+plain,chewinggum,test,clean,Anomaly/044,1,0.42278,0
+plain,chewinggum,test,clean,Anomaly/045,1,0.51464,0
+plain,chewinggum,test,clean,Anomaly/046,1,0.54406,0
+plain,chewinggum,test,clean,Anomaly/047,1,0.56055,0
+plain,chewinggum,test,clean,Anomaly/048,1,0.55185,0
+plain,chewinggum,test,clean,Anomaly/049,1,0.55008,0
+plain,chewinggum,test,clean,Anomaly/050,1,0.63544,0
+plain,chewinggum,test,clean,Anomaly/051,1,0.44102,0
+plain,chewinggum,test,clean,Anomaly/052,1,0.60973,0
+plain,chewinggum,test,clean,Anomaly/053,1,0.562,0
+plain,chewinggum,test,clean,Anomaly/054,1,0.41997,0
+plain,chewinggum,test,clean,Anomaly/055,1,0.59293,0
+plain,chewinggum,test,clean,Anomaly/056,1,0.51036,0
+plain,chewinggum,test,clean,Anomaly/057,1,0.43464,0
+plain,chewinggum,test,clean,Anomaly/058,1,0.4738,0
+plain,chewinggum,test,clean,Anomaly/059,1,0.46115,0
+plain,chewinggum,test,clean,Anomaly/060,1,0.51958,0
+plain,chewinggum,test,clean,Anomaly/061,1,0.53273,0
+plain,chewinggum,test,clean,Anomaly/062,1,0.47248,0
+plain,chewinggum,test,clean,Anomaly/063,1,0.55528,0
+plain,chewinggum,test,clean,Anomaly/064,1,0.51654,0
+plain,chewinggum,test,clean,Anomaly/065,1,0.34888,0
+plain,chewinggum,test,clean,Anomaly/066,1,0.33963,0
+plain,chewinggum,test,clean,Anomaly/067,1,0.2924,0
+plain,chewinggum,test,clean,Anomaly/068,1,0.29813,0
+plain,chewinggum,test,clean,Anomaly/069,1,0.26903,0
+plain,chewinggum,test,clean,Anomaly/070,1,0.31459,0
+plain,chewinggum,test,clean,Anomaly/071,1,0.29925,0
+plain,chewinggum,test,clean,Anomaly/072,1,0.28024,0
+plain,chewinggum,test,clean,Anomaly/073,1,0.28086,0
+plain,chewinggum,test,clean,Anomaly/074,1,0.31214,0
+plain,chewinggum,test,clean,Anomaly/075,1,0.25529,0
+plain,chewinggum,test,clean,Anomaly/076,1,0.31768,0
+plain,chewinggum,test,clean,Anomaly/077,1,0.34479,0
+plain,chewinggum,test,clean,Anomaly/078,1,0.34142,0
+plain,chewinggum,test,clean,Anomaly/079,1,0.32957,0
+plain,chewinggum,test,clean,Anomaly/080,1,0.41327,0
+plain,chewinggum,test,clean,Anomaly/081,1,0.29555,0
+plain,chewinggum,test,clean,Anomaly/082,1,0.3629,0
+plain,chewinggum,test,clean,Anomaly/083,1,0.32864,0
+plain,chewinggum,test,clean,Anomaly/084,1,0.34242,0
+plain,chewinggum,test,clean,Anomaly/085,1,0.33223,0
+plain,chewinggum,test,clean,Anomaly/086,1,0.22696,0
+plain,chewinggum,test,clean,Anomaly/087,1,0.3082,0
+plain,chewinggum,test,clean,Anomaly/088,1,0.32382,0
+plain,chewinggum,test,clean,Anomaly/089,1,0.28392,0
+plain,chewinggum,test,clean,Anomaly/090,1,0.37089,0
+plain,chewinggum,test,clean,Anomaly/091,1,0.37054,0
+plain,chewinggum,test,clean,Anomaly/092,1,0.38212,0
+plain,chewinggum,test,clean,Anomaly/093,1,0.43889,0
+plain,chewinggum,test,clean,Anomaly/094,1,0.27677,0
+plain,chewinggum,test,clean,Anomaly/095,1,0.33291,0
+plain,chewinggum,test,clean,Anomaly/096,1,0.35392,0
+plain,chewinggum,test,clean,Anomaly/097,1,0.31961,0
+plain,chewinggum,test,clean,Anomaly/098,1,0.45021,0
+plain,chewinggum,test,clean,Anomaly/099,1,0.3469,0
+varied,chewinggum,test,clean,Normal/352,0,0.11379,0
+varied,chewinggum,test,clean,Normal/104,0,0.11587,0
+varied,chewinggum,test,clean,Normal/337,0,0.09029,0
+varied,chewinggum,test,clean,Normal/213,0,0.09737,0
+varied,chewinggum,test,clean,Normal/276,0,0.1187,0
+varied,chewinggum,test,clean,Normal/402,0,0.091,0
+varied,chewinggum,test,clean,Normal/166,0,0.0958,0
+varied,chewinggum,test,clean,Normal/013,0,0.11458,0
+varied,chewinggum,test,clean,Normal/050,0,0.08864,0
+varied,chewinggum,test,clean,Normal/400,0,0.08335,0
+varied,chewinggum,test,clean,Normal/461,0,0.16542,0
+varied,chewinggum,test,clean,Normal/377,0,0.08479,0
+varied,chewinggum,test,clean,Normal/006,0,0.11572,0
+varied,chewinggum,test,clean,Normal/148,0,0.11344,0
+varied,chewinggum,test,clean,Normal/384,0,0.08853,0
+varied,chewinggum,test,clean,Normal/228,0,0.1288,0
+varied,chewinggum,test,clean,Normal/260,0,0.10218,0
+varied,chewinggum,test,clean,Normal/435,0,0.07639,0
+varied,chewinggum,test,clean,Normal/405,0,0.109,0
+varied,chewinggum,test,clean,Normal/087,0,0.10951,0
+varied,chewinggum,test,clean,Normal/324,0,0.08877,0
+varied,chewinggum,test,clean,Normal/130,0,0.07619,0
+varied,chewinggum,test,clean,Normal/392,0,0.09576,0
+varied,chewinggum,test,clean,Normal/467,0,0.18416,0
+varied,chewinggum,test,clean,Normal/143,0,0.08267,0
+varied,chewinggum,test,clean,Normal/389,0,0.11351,0
+varied,chewinggum,test,clean,Normal/181,0,0.07868,0
+varied,chewinggum,test,clean,Normal/309,0,0.07853,0
+varied,chewinggum,test,clean,Normal/012,0,0.12401,0
+varied,chewinggum,test,clean,Normal/367,0,0.09662,0
+varied,chewinggum,test,clean,Normal/344,0,0.08606,0
+varied,chewinggum,test,clean,Normal/486,0,0.13222,0
+varied,chewinggum,test,clean,Normal/089,0,0.08368,0
+varied,chewinggum,test,clean,Normal/398,0,0.1103,0
+varied,chewinggum,test,clean,Normal/460,0,0.10617,0
+varied,chewinggum,test,clean,Normal/239,0,0.09361,0
+varied,chewinggum,test,clean,Normal/342,0,0.29037,0
+varied,chewinggum,test,clean,Normal/369,0,0.18704,0
+varied,chewinggum,test,clean,Normal/284,0,0.10454,0
+varied,chewinggum,test,clean,Normal/098,0,0.10306,0
+varied,chewinggum,test,clean,Normal/446,0,0.12367,0
+varied,chewinggum,test,clean,Normal/482,0,0.11159,0
+varied,chewinggum,test,clean,Normal/093,0,0.09149,0
+varied,chewinggum,test,clean,Normal/244,0,0.08987,0
+varied,chewinggum,test,clean,Normal/497,0,0.1034,0
+varied,chewinggum,test,clean,Normal/272,0,0.08401,0
+varied,chewinggum,test,clean,Normal/307,0,0.09962,0
+varied,chewinggum,test,clean,Normal/487,0,0.13647,0
+varied,chewinggum,test,clean,Normal/245,0,0.08636,0
+varied,chewinggum,test,clean,Normal/084,0,0.09363,0
+varied,chewinggum,test,clean,Anomaly/000,1,0.63626,0
+varied,chewinggum,test,clean,Anomaly/001,1,0.55137,0
+varied,chewinggum,test,clean,Anomaly/002,1,0.49535,0
+varied,chewinggum,test,clean,Anomaly/003,1,0.34184,0
+varied,chewinggum,test,clean,Anomaly/004,1,0.54479,0
+varied,chewinggum,test,clean,Anomaly/005,1,0.5061,0
+varied,chewinggum,test,clean,Anomaly/006,1,0.48852,0
+varied,chewinggum,test,clean,Anomaly/007,1,0.53764,0
+varied,chewinggum,test,clean,Anomaly/008,1,0.42594,0
+varied,chewinggum,test,clean,Anomaly/009,1,0.59732,0
+varied,chewinggum,test,clean,Anomaly/010,1,0.52001,0
+varied,chewinggum,test,clean,Anomaly/011,1,0.5686,0
+varied,chewinggum,test,clean,Anomaly/012,1,0.57295,0
+varied,chewinggum,test,clean,Anomaly/013,1,0.56113,0
+varied,chewinggum,test,clean,Anomaly/014,1,0.57399,0
+varied,chewinggum,test,clean,Anomaly/015,1,0.55173,0
+varied,chewinggum,test,clean,Anomaly/016,1,0.44929,0
+varied,chewinggum,test,clean,Anomaly/017,1,0.58698,0
+varied,chewinggum,test,clean,Anomaly/018,1,0.55905,0
+varied,chewinggum,test,clean,Anomaly/019,1,0.56908,0
+varied,chewinggum,test,clean,Anomaly/020,1,0.58547,0
+varied,chewinggum,test,clean,Anomaly/021,1,0.62184,0
+varied,chewinggum,test,clean,Anomaly/022,1,0.54057,0
+varied,chewinggum,test,clean,Anomaly/023,1,0.33098,0
+varied,chewinggum,test,clean,Anomaly/024,1,0.60865,0
+varied,chewinggum,test,clean,Anomaly/025,1,0.19711,0
+varied,chewinggum,test,clean,Anomaly/026,1,0.23488,0
+varied,chewinggum,test,clean,Anomaly/027,1,0.29047,0
+varied,chewinggum,test,clean,Anomaly/028,1,0.16181,0
+varied,chewinggum,test,clean,Anomaly/029,1,0.25063,0
+varied,chewinggum,test,clean,Anomaly/030,1,0.39277,0
+varied,chewinggum,test,clean,Anomaly/031,1,0.13915,0
+varied,chewinggum,test,clean,Anomaly/032,1,0.1075,0
+varied,chewinggum,test,clean,Anomaly/033,1,0.11023,0
+varied,chewinggum,test,clean,Anomaly/034,1,0.15457,0
+varied,chewinggum,test,clean,Anomaly/035,1,0.36985,0
+varied,chewinggum,test,clean,Anomaly/036,1,0.3877,0
+varied,chewinggum,test,clean,Anomaly/037,1,0.14211,0
+varied,chewinggum,test,clean,Anomaly/038,1,0.39641,0
+varied,chewinggum,test,clean,Anomaly/039,1,0.33959,0
+varied,chewinggum,test,clean,Anomaly/040,1,0.48033,0
+varied,chewinggum,test,clean,Anomaly/041,1,0.38393,0
+varied,chewinggum,test,clean,Anomaly/042,1,0.42582,0
+varied,chewinggum,test,clean,Anomaly/043,1,0.49586,0
+varied,chewinggum,test,clean,Anomaly/044,1,0.42181,0
+varied,chewinggum,test,clean,Anomaly/045,1,0.51339,0
+varied,chewinggum,test,clean,Anomaly/046,1,0.54892,0
+varied,chewinggum,test,clean,Anomaly/047,1,0.56571,0
+varied,chewinggum,test,clean,Anomaly/048,1,0.5442,0
+varied,chewinggum,test,clean,Anomaly/049,1,0.54881,0
+varied,chewinggum,test,clean,Anomaly/050,1,0.63448,0
+varied,chewinggum,test,clean,Anomaly/051,1,0.44543,0
+varied,chewinggum,test,clean,Anomaly/052,1,0.60744,0
+varied,chewinggum,test,clean,Anomaly/053,1,0.56841,0
+varied,chewinggum,test,clean,Anomaly/054,1,0.42753,0
+varied,chewinggum,test,clean,Anomaly/055,1,0.58197,0
+varied,chewinggum,test,clean,Anomaly/056,1,0.51711,0
+varied,chewinggum,test,clean,Anomaly/057,1,0.44428,0
+varied,chewinggum,test,clean,Anomaly/058,1,0.47754,0
+varied,chewinggum,test,clean,Anomaly/059,1,0.47752,0
+varied,chewinggum,test,clean,Anomaly/060,1,0.52638,0
+varied,chewinggum,test,clean,Anomaly/061,1,0.53816,0
+varied,chewinggum,test,clean,Anomaly/062,1,0.47736,0
+varied,chewinggum,test,clean,Anomaly/063,1,0.55209,0
+varied,chewinggum,test,clean,Anomaly/064,1,0.52276,0
+varied,chewinggum,test,clean,Anomaly/065,1,0.34732,0
+varied,chewinggum,test,clean,Anomaly/066,1,0.32944,0
+varied,chewinggum,test,clean,Anomaly/067,1,0.28054,0
+varied,chewinggum,test,clean,Anomaly/068,1,0.30449,0
+varied,chewinggum,test,clean,Anomaly/069,1,0.27075,0
+varied,chewinggum,test,clean,Anomaly/070,1,0.31784,0
+varied,chewinggum,test,clean,Anomaly/071,1,0.28857,0
+varied,chewinggum,test,clean,Anomaly/072,1,0.26837,0
+varied,chewinggum,test,clean,Anomaly/073,1,0.26629,0
+varied,chewinggum,test,clean,Anomaly/074,1,0.30261,0
+varied,chewinggum,test,clean,Anomaly/075,1,0.22877,0
+varied,chewinggum,test,clean,Anomaly/076,1,0.32644,0
+varied,chewinggum,test,clean,Anomaly/077,1,0.34515,0
+varied,chewinggum,test,clean,Anomaly/078,1,0.34321,0
+varied,chewinggum,test,clean,Anomaly/079,1,0.33916,0
+varied,chewinggum,test,clean,Anomaly/080,1,0.45081,0
+varied,chewinggum,test,clean,Anomaly/081,1,0.31256,0
+varied,chewinggum,test,clean,Anomaly/082,1,0.40109,0
+varied,chewinggum,test,clean,Anomaly/083,1,0.33609,0
+varied,chewinggum,test,clean,Anomaly/084,1,0.38322,0
+varied,chewinggum,test,clean,Anomaly/085,1,0.33638,0
+varied,chewinggum,test,clean,Anomaly/086,1,0.24648,0
+varied,chewinggum,test,clean,Anomaly/087,1,0.30124,0
+varied,chewinggum,test,clean,Anomaly/088,1,0.30074,0
+varied,chewinggum,test,clean,Anomaly/089,1,0.28137,0
+varied,chewinggum,test,clean,Anomaly/090,1,0.35047,0
+varied,chewinggum,test,clean,Anomaly/091,1,0.36446,0
+varied,chewinggum,test,clean,Anomaly/092,1,0.33288,0
+varied,chewinggum,test,clean,Anomaly/093,1,0.43675,0
+varied,chewinggum,test,clean,Anomaly/094,1,0.28291,0
+varied,chewinggum,test,clean,Anomaly/095,1,0.33321,0
+varied,chewinggum,test,clean,Anomaly/096,1,0.37031,0
+varied,chewinggum,test,clean,Anomaly/097,1,0.36714,0
+varied,chewinggum,test,clean,Anomaly/098,1,0.46423,0
+varied,chewinggum,test,clean,Anomaly/099,1,0.35818,0
+plain,chewinggum,test,brighter,Normal/352,0,0.1229,0
+plain,chewinggum,test,brighter,Normal/104,0,0.13862,0
+plain,chewinggum,test,brighter,Normal/213,0,0.11986,0
+plain,chewinggum,test,brighter,Normal/402,0,0.1303,0
+plain,chewinggum,test,brighter,Normal/166,0,0.12744,0
+plain,chewinggum,test,brighter,Normal/050,0,0.11586,0
+plain,chewinggum,test,brighter,Normal/461,0,0.14342,0
+plain,chewinggum,test,brighter,Normal/377,0,0.13142,0
+plain,chewinggum,test,brighter,Normal/148,0,0.16039,0
+plain,chewinggum,test,brighter,Normal/228,0,0.14835,0
+plain,chewinggum,test,brighter,Normal/260,0,0.12422,0
+plain,chewinggum,test,brighter,Normal/405,0,0.17824,0
+plain,chewinggum,test,brighter,Normal/324,0,0.12801,0
+plain,chewinggum,test,brighter,Normal/130,0,0.11973,0
+plain,chewinggum,test,brighter,Normal/467,0,0.1531,0
+plain,chewinggum,test,brighter,Normal/389,0,0.13778,0
+plain,chewinggum,test,brighter,Normal/309,0,0.12119,0
+plain,chewinggum,test,brighter,Normal/012,0,0.13351,0
+plain,chewinggum,test,brighter,Normal/344,0,0.11213,0
+plain,chewinggum,test,brighter,Normal/089,0,0.11628,0
+plain,chewinggum,test,brighter,Normal/398,0,0.14422,0
+plain,chewinggum,test,brighter,Normal/239,0,0.11935,0
+plain,chewinggum,test,brighter,Normal/369,0,0.14403,0
+plain,chewinggum,test,brighter,Normal/284,0,0.17253,0
+plain,chewinggum,test,brighter,Normal/446,0,0.12589,0
+plain,chewinggum,test,brighter,Normal/093,0,0.12483,0
+plain,chewinggum,test,brighter,Normal/244,0,0.13133,0
+plain,chewinggum,test,brighter,Normal/272,0,0.11774,0
+plain,chewinggum,test,brighter,Normal/487,0,0.13382,0
+plain,chewinggum,test,brighter,Normal/084,0,0.13426,0
+plain,chewinggum,test,brighter,Anomaly/000,1,0.58699,0
+plain,chewinggum,test,brighter,Anomaly/003,1,0.31524,0
+plain,chewinggum,test,brighter,Anomaly/006,1,0.50867,0
+plain,chewinggum,test,brighter,Anomaly/010,1,0.50925,0
+plain,chewinggum,test,brighter,Anomaly/013,1,0.4766,0
+plain,chewinggum,test,brighter,Anomaly/017,1,0.51726,0
+plain,chewinggum,test,brighter,Anomaly/020,1,0.37565,0
+plain,chewinggum,test,brighter,Anomaly/023,1,0.33682,0
+plain,chewinggum,test,brighter,Anomaly/027,1,0.25291,0
+plain,chewinggum,test,brighter,Anomaly/030,1,0.3133,0
+plain,chewinggum,test,brighter,Anomaly/034,1,0.17625,0
+plain,chewinggum,test,brighter,Anomaly/037,1,0.12496,0
+plain,chewinggum,test,brighter,Anomaly/040,1,0.43389,0
+plain,chewinggum,test,brighter,Anomaly/044,1,0.2543,0
+plain,chewinggum,test,brighter,Anomaly/047,1,0.48835,0
+plain,chewinggum,test,brighter,Anomaly/051,1,0.44556,0
+plain,chewinggum,test,brighter,Anomaly/054,1,0.30144,0
+plain,chewinggum,test,brighter,Anomaly/058,1,0.41488,0
+plain,chewinggum,test,brighter,Anomaly/061,1,0.50859,0
+plain,chewinggum,test,brighter,Anomaly/064,1,0.52768,0
+plain,chewinggum,test,brighter,Anomaly/068,1,0.27397,0
+plain,chewinggum,test,brighter,Anomaly/071,1,0.15125,0
+plain,chewinggum,test,brighter,Anomaly/075,1,0.17431,0
+plain,chewinggum,test,brighter,Anomaly/078,1,0.27969,0
+plain,chewinggum,test,brighter,Anomaly/081,1,0.30993,0
+plain,chewinggum,test,brighter,Anomaly/085,1,0.32386,0
+plain,chewinggum,test,brighter,Anomaly/088,1,0.33952,0
+plain,chewinggum,test,brighter,Anomaly/092,1,0.36868,0
+plain,chewinggum,test,brighter,Anomaly/095,1,0.30102,0
+plain,chewinggum,test,brighter,Anomaly/099,1,0.16566,0
+varied,chewinggum,test,brighter,Normal/352,0,0.10625,0
+varied,chewinggum,test,brighter,Normal/104,0,0.12122,0
+varied,chewinggum,test,brighter,Normal/213,0,0.10335,0
+varied,chewinggum,test,brighter,Normal/402,0,0.09904,0
+varied,chewinggum,test,brighter,Normal/166,0,0.11016,0
+varied,chewinggum,test,brighter,Normal/050,0,0.09706,0
+varied,chewinggum,test,brighter,Normal/461,0,0.13969,0
+varied,chewinggum,test,brighter,Normal/377,0,0.10077,0
+varied,chewinggum,test,brighter,Normal/148,0,0.13215,0
+varied,chewinggum,test,brighter,Normal/228,0,0.13608,0
+varied,chewinggum,test,brighter,Normal/260,0,0.10598,0
+varied,chewinggum,test,brighter,Normal/405,0,0.127,0
+varied,chewinggum,test,brighter,Normal/324,0,0.09271,0
+varied,chewinggum,test,brighter,Normal/130,0,0.10417,0
+varied,chewinggum,test,brighter,Normal/467,0,0.15375,0
+varied,chewinggum,test,brighter,Normal/389,0,0.12331,0
+varied,chewinggum,test,brighter,Normal/309,0,0.10087,0
+varied,chewinggum,test,brighter,Normal/012,0,0.10105,0
+varied,chewinggum,test,brighter,Normal/344,0,0.0919,0
+varied,chewinggum,test,brighter,Normal/089,0,0.0904,0
+varied,chewinggum,test,brighter,Normal/398,0,0.11365,0
+varied,chewinggum,test,brighter,Normal/239,0,0.09356,0
+varied,chewinggum,test,brighter,Normal/369,0,0.11994,0
+varied,chewinggum,test,brighter,Normal/284,0,0.10252,0
+varied,chewinggum,test,brighter,Normal/446,0,0.09844,0
+varied,chewinggum,test,brighter,Normal/093,0,0.09477,0
+varied,chewinggum,test,brighter,Normal/244,0,0.12806,0
+varied,chewinggum,test,brighter,Normal/272,0,0.09624,0
+varied,chewinggum,test,brighter,Normal/487,0,0.12416,0
+varied,chewinggum,test,brighter,Normal/084,0,0.10925,0
+varied,chewinggum,test,brighter,Anomaly/000,1,0.58439,0
+varied,chewinggum,test,brighter,Anomaly/003,1,0.27186,0
+varied,chewinggum,test,brighter,Anomaly/006,1,0.51341,0
+varied,chewinggum,test,brighter,Anomaly/010,1,0.51121,0
+varied,chewinggum,test,brighter,Anomaly/013,1,0.48093,0
+varied,chewinggum,test,brighter,Anomaly/017,1,0.52078,0
+varied,chewinggum,test,brighter,Anomaly/020,1,0.33754,0
+varied,chewinggum,test,brighter,Anomaly/023,1,0.31905,0
+varied,chewinggum,test,brighter,Anomaly/027,1,0.24479,0
+varied,chewinggum,test,brighter,Anomaly/030,1,0.29714,0
+varied,chewinggum,test,brighter,Anomaly/034,1,0.17372,0
+varied,chewinggum,test,brighter,Anomaly/037,1,0.11423,0
+varied,chewinggum,test,brighter,Anomaly/040,1,0.43226,0
+varied,chewinggum,test,brighter,Anomaly/044,1,0.24504,0
+varied,chewinggum,test,brighter,Anomaly/047,1,0.49662,0
+varied,chewinggum,test,brighter,Anomaly/051,1,0.43782,0
+varied,chewinggum,test,brighter,Anomaly/054,1,0.3081,0
+varied,chewinggum,test,brighter,Anomaly/058,1,0.41421,0
+varied,chewinggum,test,brighter,Anomaly/061,1,0.5057,0
+varied,chewinggum,test,brighter,Anomaly/064,1,0.53101,0
+varied,chewinggum,test,brighter,Anomaly/068,1,0.26142,0
+varied,chewinggum,test,brighter,Anomaly/071,1,0.14431,0
+varied,chewinggum,test,brighter,Anomaly/075,1,0.17896,0
+varied,chewinggum,test,brighter,Anomaly/078,1,0.29157,0
+varied,chewinggum,test,brighter,Anomaly/081,1,0.29191,0
+varied,chewinggum,test,brighter,Anomaly/085,1,0.32315,0
+varied,chewinggum,test,brighter,Anomaly/088,1,0.28932,0
+varied,chewinggum,test,brighter,Anomaly/092,1,0.31487,0
+varied,chewinggum,test,brighter,Anomaly/095,1,0.30098,0
+varied,chewinggum,test,brighter,Anomaly/099,1,0.14666,0
+plain,chewinggum,test,camera moved,Normal/352,0,0.11482,0
+plain,chewinggum,test,camera moved,Normal/104,0,0.10372,0
+plain,chewinggum,test,camera moved,Normal/213,0,0.08538,0
+plain,chewinggum,test,camera moved,Normal/402,0,0.08753,0
+plain,chewinggum,test,camera moved,Normal/166,0,0.07573,0
+plain,chewinggum,test,camera moved,Normal/050,0,0.09503,0
+plain,chewinggum,test,camera moved,Normal/461,0,0.12399,0
+plain,chewinggum,test,camera moved,Normal/377,0,0.07216,0
+plain,chewinggum,test,camera moved,Normal/148,0,0.12929,0
+plain,chewinggum,test,camera moved,Normal/228,0,0.12468,0
+plain,chewinggum,test,camera moved,Normal/260,0,0.09846,0
+plain,chewinggum,test,camera moved,Normal/405,0,0.09094,0
+plain,chewinggum,test,camera moved,Normal/324,0,0.09124,0
+plain,chewinggum,test,camera moved,Normal/130,0,0.07758,0
+plain,chewinggum,test,camera moved,Normal/467,0,0.16857,0
+plain,chewinggum,test,camera moved,Normal/389,0,0.10453,0
+plain,chewinggum,test,camera moved,Normal/309,0,0.07791,0
+plain,chewinggum,test,camera moved,Normal/012,0,0.1188,0
+plain,chewinggum,test,camera moved,Normal/344,0,0.0814,0
+plain,chewinggum,test,camera moved,Normal/089,0,0.077,0
+plain,chewinggum,test,camera moved,Normal/398,0,0.10453,0
+plain,chewinggum,test,camera moved,Normal/239,0,0.09466,0
+plain,chewinggum,test,camera moved,Normal/369,0,0.19206,0
+plain,chewinggum,test,camera moved,Normal/284,0,0.08719,0
+plain,chewinggum,test,camera moved,Normal/446,0,0.10455,0
+plain,chewinggum,test,camera moved,Normal/093,0,0.09047,0
+plain,chewinggum,test,camera moved,Normal/244,0,0.0957,0
+plain,chewinggum,test,camera moved,Normal/272,0,0.08329,0
+plain,chewinggum,test,camera moved,Normal/487,0,0.11107,0
+plain,chewinggum,test,camera moved,Normal/084,0,0.09216,0
+plain,chewinggum,test,camera moved,Anomaly/000,1,0.62788,0
+plain,chewinggum,test,camera moved,Anomaly/003,1,0.35554,0
+plain,chewinggum,test,camera moved,Anomaly/006,1,0.4795,0
+plain,chewinggum,test,camera moved,Anomaly/010,1,0.5134,0
+plain,chewinggum,test,camera moved,Anomaly/013,1,0.51455,0
+plain,chewinggum,test,camera moved,Anomaly/017,1,0.57689,0
+plain,chewinggum,test,camera moved,Anomaly/020,1,0.57099,0
+plain,chewinggum,test,camera moved,Anomaly/023,1,0.33224,0
+plain,chewinggum,test,camera moved,Anomaly/027,1,0.27981,0
+plain,chewinggum,test,camera moved,Anomaly/030,1,0.38747,0
+plain,chewinggum,test,camera moved,Anomaly/034,1,0.14936,0
+plain,chewinggum,test,camera moved,Anomaly/037,1,0.13609,0
+plain,chewinggum,test,camera moved,Anomaly/040,1,0.47767,0
+plain,chewinggum,test,camera moved,Anomaly/044,1,0.42866,0
+plain,chewinggum,test,camera moved,Anomaly/047,1,0.56721,0
+plain,chewinggum,test,camera moved,Anomaly/051,1,0.44298,0
+plain,chewinggum,test,camera moved,Anomaly/054,1,0.42075,0
+plain,chewinggum,test,camera moved,Anomaly/058,1,0.47335,0
+plain,chewinggum,test,camera moved,Anomaly/061,1,0.53227,0
+plain,chewinggum,test,camera moved,Anomaly/064,1,0.52522,0
+plain,chewinggum,test,camera moved,Anomaly/068,1,0.30522,0
+plain,chewinggum,test,camera moved,Anomaly/071,1,0.28408,0
+plain,chewinggum,test,camera moved,Anomaly/075,1,0.24877,0
+plain,chewinggum,test,camera moved,Anomaly/078,1,0.32591,0
+plain,chewinggum,test,camera moved,Anomaly/081,1,0.29507,0
+plain,chewinggum,test,camera moved,Anomaly/085,1,0.33486,0
+plain,chewinggum,test,camera moved,Anomaly/088,1,0.31571,0
+plain,chewinggum,test,camera moved,Anomaly/092,1,0.37828,0
+plain,chewinggum,test,camera moved,Anomaly/095,1,0.32979,0
+plain,chewinggum,test,camera moved,Anomaly/099,1,0.32893,0
+varied,chewinggum,test,camera moved,Normal/352,0,0.11521,0
+varied,chewinggum,test,camera moved,Normal/104,0,0.11878,0
+varied,chewinggum,test,camera moved,Normal/213,0,0.09342,0
+varied,chewinggum,test,camera moved,Normal/402,0,0.08896,0
+varied,chewinggum,test,camera moved,Normal/166,0,0.08122,0
+varied,chewinggum,test,camera moved,Normal/050,0,0.09261,0
+varied,chewinggum,test,camera moved,Normal/461,0,0.15982,0
+varied,chewinggum,test,camera moved,Normal/377,0,0.07978,0
+varied,chewinggum,test,camera moved,Normal/148,0,0.12255,0
+varied,chewinggum,test,camera moved,Normal/228,0,0.12669,0
+varied,chewinggum,test,camera moved,Normal/260,0,0.0985,0
+varied,chewinggum,test,camera moved,Normal/405,0,0.10678,0
+varied,chewinggum,test,camera moved,Normal/324,0,0.09761,0
+varied,chewinggum,test,camera moved,Normal/130,0,0.08019,0
+varied,chewinggum,test,camera moved,Normal/467,0,0.18025,0
+varied,chewinggum,test,camera moved,Normal/389,0,0.11734,0
+varied,chewinggum,test,camera moved,Normal/309,0,0.09127,0
+varied,chewinggum,test,camera moved,Normal/012,0,0.12558,0
+varied,chewinggum,test,camera moved,Normal/344,0,0.08996,0
+varied,chewinggum,test,camera moved,Normal/089,0,0.07678,0
+varied,chewinggum,test,camera moved,Normal/398,0,0.11635,0
+varied,chewinggum,test,camera moved,Normal/239,0,0.0968,0
+varied,chewinggum,test,camera moved,Normal/369,0,0.19151,0
+varied,chewinggum,test,camera moved,Normal/284,0,0.09718,0
+varied,chewinggum,test,camera moved,Normal/446,0,0.11004,0
+varied,chewinggum,test,camera moved,Normal/093,0,0.09184,0
+varied,chewinggum,test,camera moved,Normal/244,0,0.10303,0
+varied,chewinggum,test,camera moved,Normal/272,0,0.08549,0
+varied,chewinggum,test,camera moved,Normal/487,0,0.12731,0
+varied,chewinggum,test,camera moved,Normal/084,0,0.09508,0
+varied,chewinggum,test,camera moved,Anomaly/000,1,0.62432,0
+varied,chewinggum,test,camera moved,Anomaly/003,1,0.34391,0
+varied,chewinggum,test,camera moved,Anomaly/006,1,0.48424,0
+varied,chewinggum,test,camera moved,Anomaly/010,1,0.51517,0
+varied,chewinggum,test,camera moved,Anomaly/013,1,0.53591,0
+varied,chewinggum,test,camera moved,Anomaly/017,1,0.58532,0
+varied,chewinggum,test,camera moved,Anomaly/020,1,0.57798,0
+varied,chewinggum,test,camera moved,Anomaly/023,1,0.33234,0
+varied,chewinggum,test,camera moved,Anomaly/027,1,0.2855,0
+varied,chewinggum,test,camera moved,Anomaly/030,1,0.38517,0
+varied,chewinggum,test,camera moved,Anomaly/034,1,0.14835,0
+varied,chewinggum,test,camera moved,Anomaly/037,1,0.13749,0
+varied,chewinggum,test,camera moved,Anomaly/040,1,0.48144,0
+varied,chewinggum,test,camera moved,Anomaly/044,1,0.42559,0
+varied,chewinggum,test,camera moved,Anomaly/047,1,0.5702,0
+varied,chewinggum,test,camera moved,Anomaly/051,1,0.4471,0
+varied,chewinggum,test,camera moved,Anomaly/054,1,0.42714,0
+varied,chewinggum,test,camera moved,Anomaly/058,1,0.4793,0
+varied,chewinggum,test,camera moved,Anomaly/061,1,0.53887,0
+varied,chewinggum,test,camera moved,Anomaly/064,1,0.53069,0
+varied,chewinggum,test,camera moved,Anomaly/068,1,0.3093,0
+varied,chewinggum,test,camera moved,Anomaly/071,1,0.26765,0
+varied,chewinggum,test,camera moved,Anomaly/075,1,0.22683,0
+varied,chewinggum,test,camera moved,Anomaly/078,1,0.32725,0
+varied,chewinggum,test,camera moved,Anomaly/081,1,0.30742,0
+varied,chewinggum,test,camera moved,Anomaly/085,1,0.34089,0
+varied,chewinggum,test,camera moved,Anomaly/088,1,0.29224,0
+varied,chewinggum,test,camera moved,Anomaly/092,1,0.32835,0
+varied,chewinggum,test,camera moved,Anomaly/095,1,0.33113,0
+varied,chewinggum,test,camera moved,Anomaly/099,1,0.34235,0
