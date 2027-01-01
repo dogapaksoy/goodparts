@@ -1,0 +1,689 @@
+setup,part,role,condition,image,defect,score,refused
+plain,leather,calibration,clean,good/001,0,0.08023,0
+plain,leather,calibration,clean,good/053,0,0.08247,0
+plain,leather,calibration,clean,good/174,0,0.09881,0
+plain,leather,calibration,clean,good/076,0,0.09203,0
+plain,leather,calibration,clean,good/049,0,0.08051,0
+plain,leather,calibration,clean,good/213,0,0.08723,0
+plain,leather,calibration,clean,good/224,0,0.08393,0
+plain,leather,calibration,clean,good/223,0,0.08023,0
+plain,leather,calibration,clean,good/039,0,0.08161,0
+plain,leather,calibration,clean,good/182,0,0.08929,0
+plain,leather,calibration,clean,good/058,0,0.09313,0
+plain,leather,calibration,clean,good/071,0,0.09785,0
+plain,leather,calibration,clean,good/094,0,0.09124,0
+plain,leather,calibration,clean,good/205,0,0.07947,0
+plain,leather,calibration,clean,good/092,0,0.09099,0
+plain,leather,calibration,clean,good/051,0,0.09211,0
+plain,leather,calibration,clean,good/069,0,0.09984,0
+plain,leather,calibration,clean,good/043,0,0.07879,0
+plain,leather,calibration,clean,good/157,0,0.0934,0
+plain,leather,calibration,clean,good/166,0,0.08789,0
+plain,leather,calibration,clean,good/162,0,0.09839,0
+plain,leather,calibration,clean,good/046,0,0.09699,0
+plain,leather,calibration,clean,good/110,0,0.08002,0
+plain,leather,calibration,clean,good/242,0,0.08047,0
+plain,leather,calibration,clean,good/086,0,0.0903,0
+plain,leather,calibration,clean,good/105,0,0.0813,0
+plain,leather,calibration,clean,good/095,0,0.08451,0
+plain,leather,calibration,clean,good/040,0,0.08248,0
+plain,leather,calibration,clean,good/099,0,0.09433,0
+plain,leather,calibration,clean,good/127,0,0.07759,0
+plain,leather,calibration,clean,good/183,0,0.09296,0
+plain,leather,calibration,clean,good/226,0,0.08656,0
+plain,leather,calibration,clean,good/106,0,0.07909,0
+plain,leather,calibration,clean,good/067,0,0.0825,0
+plain,leather,calibration,clean,good/119,0,0.07943,0
+plain,leather,calibration,clean,good/165,0,0.08153,0
+plain,leather,calibration,clean,good/132,0,0.08331,0
+plain,leather,calibration,clean,good/116,0,0.08301,0
+plain,leather,calibration,clean,good/059,0,0.08563,0
+plain,leather,calibration,clean,good/065,0,0.10693,0
+varied,leather,calibration,clean,good/001,0,0.08176,0
+varied,leather,calibration,clean,good/053,0,0.0853,0
+varied,leather,calibration,clean,good/174,0,0.10558,0
+varied,leather,calibration,clean,good/076,0,0.09166,0
+varied,leather,calibration,clean,good/049,0,0.08457,0
+varied,leather,calibration,clean,good/213,0,0.08837,0
+varied,leather,calibration,clean,good/224,0,0.08373,0
+varied,leather,calibration,clean,good/223,0,0.08118,0
+varied,leather,calibration,clean,good/039,0,0.08669,0
+varied,leather,calibration,clean,good/182,0,0.08939,0
+varied,leather,calibration,clean,good/058,0,0.09411,0
+varied,leather,calibration,clean,good/071,0,0.10016,0
+varied,leather,calibration,clean,good/094,0,0.09543,0
+varied,leather,calibration,clean,good/205,0,0.08256,0
+varied,leather,calibration,clean,good/092,0,0.09194,0
+varied,leather,calibration,clean,good/051,0,0.09398,0
+varied,leather,calibration,clean,good/069,0,0.09946,0
+varied,leather,calibration,clean,good/043,0,0.07818,0
+varied,leather,calibration,clean,good/157,0,0.09229,0
+varied,leather,calibration,clean,good/166,0,0.09344,0
+varied,leather,calibration,clean,good/162,0,0.10069,0
+varied,leather,calibration,clean,good/046,0,0.103,0
+varied,leather,calibration,clean,good/110,0,0.08352,0
+varied,leather,calibration,clean,good/242,0,0.08274,0
+varied,leather,calibration,clean,good/086,0,0.09216,0
+varied,leather,calibration,clean,good/105,0,0.08416,0
+varied,leather,calibration,clean,good/095,0,0.08515,0
+varied,leather,calibration,clean,good/040,0,0.08435,0
+varied,leather,calibration,clean,good/099,0,0.10324,0
+varied,leather,calibration,clean,good/127,0,0.07845,0
+varied,leather,calibration,clean,good/183,0,0.10098,0
+varied,leather,calibration,clean,good/226,0,0.09194,0
+varied,leather,calibration,clean,good/106,0,0.08144,0
+varied,leather,calibration,clean,good/067,0,0.08711,0
+varied,leather,calibration,clean,good/119,0,0.07946,0
+varied,leather,calibration,clean,good/165,0,0.08294,0
+varied,leather,calibration,clean,good/132,0,0.08429,0
+varied,leather,calibration,clean,good/116,0,0.08452,0
+varied,leather,calibration,clean,good/059,0,0.09087,0
+varied,leather,calibration,clean,good/065,0,0.11027,0
+varied,leather,calibration,setup darker,good/001,0,0.0807,0
+varied,leather,calibration,setup darker,good/053,0,0.08462,0
+varied,leather,calibration,setup darker,good/174,0,0.10508,0
+varied,leather,calibration,setup darker,good/076,0,0.09167,0
+varied,leather,calibration,setup darker,good/049,0,0.08444,0
+varied,leather,calibration,setup darker,good/213,0,0.08741,0
+varied,leather,calibration,setup darker,good/224,0,0.08257,0
+varied,leather,calibration,setup darker,good/223,0,0.08045,0
+varied,leather,calibration,setup darker,good/039,0,0.08651,0
+varied,leather,calibration,setup darker,good/182,0,0.09008,0
+varied,leather,calibration,setup darker,good/058,0,0.09337,0
+varied,leather,calibration,setup darker,good/071,0,0.09962,0
+varied,leather,calibration,setup darker,good/094,0,0.09403,0
+varied,leather,calibration,setup darker,good/205,0,0.08117,0
+varied,leather,calibration,setup darker,good/092,0,0.09156,0
+varied,leather,calibration,setup darker,good/051,0,0.09282,0
+varied,leather,calibration,setup darker,good/069,0,0.09795,0
+varied,leather,calibration,setup darker,good/043,0,0.07702,0
+varied,leather,calibration,setup darker,good/157,0,0.0915,0
+varied,leather,calibration,setup darker,good/166,0,0.0924,0
+varied,leather,calibration,setup darker,good/162,0,0.0997,0
+varied,leather,calibration,setup darker,good/046,0,0.10146,0
+varied,leather,calibration,setup darker,good/110,0,0.08281,0
+varied,leather,calibration,setup darker,good/242,0,0.08193,0
+varied,leather,calibration,setup darker,good/086,0,0.09032,0
+varied,leather,calibration,setup darker,good/105,0,0.0832,0
+varied,leather,calibration,setup darker,good/095,0,0.08444,0
+varied,leather,calibration,setup darker,good/040,0,0.08305,0
+varied,leather,calibration,setup darker,good/099,0,0.10244,0
+varied,leather,calibration,setup darker,good/127,0,0.07764,0
+varied,leather,calibration,setup darker,good/183,0,0.10004,0
+varied,leather,calibration,setup darker,good/226,0,0.08989,0
+varied,leather,calibration,setup darker,good/106,0,0.08049,0
+varied,leather,calibration,setup darker,good/067,0,0.08617,0
+varied,leather,calibration,setup darker,good/119,0,0.07864,0
+varied,leather,calibration,setup darker,good/165,0,0.08253,0
+varied,leather,calibration,setup darker,good/132,0,0.08401,0
+varied,leather,calibration,setup darker,good/116,0,0.08305,0
+varied,leather,calibration,setup darker,good/059,0,0.09176,0
+varied,leather,calibration,setup darker,good/065,0,0.10896,0
+varied,leather,calibration,setup brighter,good/001,0,0.08263,0
+varied,leather,calibration,setup brighter,good/053,0,0.08607,0
+varied,leather,calibration,setup brighter,good/174,0,0.10597,0
+varied,leather,calibration,setup brighter,good/076,0,0.09271,0
+varied,leather,calibration,setup brighter,good/049,0,0.08592,0
+varied,leather,calibration,setup brighter,good/213,0,0.08971,0
+varied,leather,calibration,setup brighter,good/224,0,0.08626,0
+varied,leather,calibration,setup brighter,good/223,0,0.08231,0
+varied,leather,calibration,setup brighter,good/039,0,0.08727,0
+varied,leather,calibration,setup brighter,good/182,0,0.08941,0
+varied,leather,calibration,setup brighter,good/058,0,0.09517,0
+varied,leather,calibration,setup brighter,good/071,0,0.10173,0
+varied,leather,calibration,setup brighter,good/094,0,0.09671,0
+varied,leather,calibration,setup brighter,good/205,0,0.0837,0
+varied,leather,calibration,setup brighter,good/092,0,0.09218,0
+varied,leather,calibration,setup brighter,good/051,0,0.09559,0
+varied,leather,calibration,setup brighter,good/069,0,0.10008,0
+varied,leather,calibration,setup brighter,good/043,0,0.0787,0
+varied,leather,calibration,setup brighter,good/157,0,0.09271,0
+varied,leather,calibration,setup brighter,good/166,0,0.09389,0
+varied,leather,calibration,setup brighter,good/162,0,0.10091,0
+varied,leather,calibration,setup brighter,good/046,0,0.10439,0
+varied,leather,calibration,setup brighter,good/110,0,0.08385,0
+varied,leather,calibration,setup brighter,good/242,0,0.08383,0
+varied,leather,calibration,setup brighter,good/086,0,0.0939,0
+varied,leather,calibration,setup brighter,good/105,0,0.08543,0
+varied,leather,calibration,setup brighter,good/095,0,0.08586,0
+varied,leather,calibration,setup brighter,good/040,0,0.08553,0
+varied,leather,calibration,setup brighter,good/099,0,0.10447,0
+varied,leather,calibration,setup brighter,good/127,0,0.07837,0
+varied,leather,calibration,setup brighter,good/183,0,0.10215,0
+varied,leather,calibration,setup brighter,good/226,0,0.09392,0
+varied,leather,calibration,setup brighter,good/106,0,0.08167,0
+varied,leather,calibration,setup brighter,good/067,0,0.08751,0
+varied,leather,calibration,setup brighter,good/119,0,0.08031,0
+varied,leather,calibration,setup brighter,good/165,0,0.08441,0
+varied,leather,calibration,setup brighter,good/132,0,0.08549,0
+varied,leather,calibration,setup brighter,good/116,0,0.08453,0
+varied,leather,calibration,setup brighter,good/059,0,0.0907,0
+varied,leather,calibration,setup brighter,good/065,0,0.1109,0
+varied,leather,calibration,setup defocus,good/001,0,0.08008,1
+varied,leather,calibration,setup defocus,good/053,0,0.08804,1
+varied,leather,calibration,setup defocus,good/174,0,0.101,1
+varied,leather,calibration,setup defocus,good/076,0,0.09348,1
+varied,leather,calibration,setup defocus,good/049,0,0.0849,1
+varied,leather,calibration,setup defocus,good/213,0,0.08792,1
+varied,leather,calibration,setup defocus,good/224,0,0.085,1
+varied,leather,calibration,setup defocus,good/223,0,0.07804,1
+varied,leather,calibration,setup defocus,good/039,0,0.08801,1
+varied,leather,calibration,setup defocus,good/182,0,0.08811,1
+varied,leather,calibration,setup defocus,good/058,0,0.09533,1
+varied,leather,calibration,setup defocus,good/071,0,0.097,1
+varied,leather,calibration,setup defocus,good/094,0,0.09453,1
+varied,leather,calibration,setup defocus,good/205,0,0.08068,1
+varied,leather,calibration,setup defocus,good/092,0,0.09109,1
+varied,leather,calibration,setup defocus,good/051,0,0.09099,1
+varied,leather,calibration,setup defocus,good/069,0,0.09787,1
+varied,leather,calibration,setup defocus,good/043,0,0.07729,1
+varied,leather,calibration,setup defocus,good/157,0,0.09114,1
+varied,leather,calibration,setup defocus,good/166,0,0.09341,1
+varied,leather,calibration,setup defocus,good/162,0,0.10036,1
+varied,leather,calibration,setup defocus,good/046,0,0.10491,1
+varied,leather,calibration,setup defocus,good/110,0,0.0819,1
+varied,leather,calibration,setup defocus,good/242,0,0.07986,1
+varied,leather,calibration,setup defocus,good/086,0,0.09443,1
+varied,leather,calibration,setup defocus,good/105,0,0.08282,1
+varied,leather,calibration,setup defocus,good/095,0,0.08607,1
+varied,leather,calibration,setup defocus,good/040,0,0.08219,1
+varied,leather,calibration,setup defocus,good/099,0,0.10522,1
+varied,leather,calibration,setup defocus,good/127,0,0.07721,1
+varied,leather,calibration,setup defocus,good/183,0,0.09976,1
+varied,leather,calibration,setup defocus,good/226,0,0.0885,1
+varied,leather,calibration,setup defocus,good/106,0,0.08046,1
+varied,leather,calibration,setup defocus,good/067,0,0.0854,1
+varied,leather,calibration,setup defocus,good/119,0,0.07946,1
+varied,leather,calibration,setup defocus,good/165,0,0.08314,1
+varied,leather,calibration,setup defocus,good/132,0,0.08559,1
+varied,leather,calibration,setup defocus,good/116,0,0.08117,1
+varied,leather,calibration,setup defocus,good/059,0,0.09342,1
+varied,leather,calibration,setup defocus,good/065,0,0.11275,1
+plain,leather,test,clean,good/000,0,0.09828,0
+plain,leather,test,clean,good/001,0,0.09442,0
+plain,leather,test,clean,good/002,0,0.09701,0
+plain,leather,test,clean,good/003,0,0.09754,0
+plain,leather,test,clean,good/004,0,0.0954,0
+plain,leather,test,clean,good/005,0,0.1021,0
+plain,leather,test,clean,good/006,0,0.09145,0
+plain,leather,test,clean,good/007,0,0.0916,0
+plain,leather,test,clean,good/008,0,0.09337,0
+plain,leather,test,clean,good/009,0,0.09742,0
+plain,leather,test,clean,good/010,0,0.08864,0
+plain,leather,test,clean,good/011,0,0.09485,0
+plain,leather,test,clean,good/012,0,0.09601,0
+plain,leather,test,clean,good/013,0,0.11201,0
+plain,leather,test,clean,good/014,0,0.09226,0
+plain,leather,test,clean,good/015,0,0.09901,0
+plain,leather,test,clean,good/016,0,0.10222,0
+plain,leather,test,clean,good/017,0,0.08673,0
+plain,leather,test,clean,good/018,0,0.09446,0
+plain,leather,test,clean,good/019,0,0.08686,0
+plain,leather,test,clean,good/020,0,0.09174,0
+plain,leather,test,clean,good/021,0,0.08967,0
+plain,leather,test,clean,good/022,0,0.09248,0
+plain,leather,test,clean,good/023,0,0.0902,0
+plain,leather,test,clean,good/024,0,0.10688,0
+plain,leather,test,clean,good/025,0,0.10362,0
+plain,leather,test,clean,good/026,0,0.09754,0
+plain,leather,test,clean,good/027,0,0.09066,0
+plain,leather,test,clean,good/028,0,0.09852,0
+plain,leather,test,clean,good/029,0,0.09409,0
+plain,leather,test,clean,good/030,0,0.09336,0
+plain,leather,test,clean,good/031,0,0.09448,0
+plain,leather,test,clean,color/000,1,0.16264,0
+plain,leather,test,clean,color/001,1,0.15648,0
+plain,leather,test,clean,color/002,1,0.14888,0
+plain,leather,test,clean,color/003,1,0.16591,0
+plain,leather,test,clean,color/004,1,0.15029,0
+plain,leather,test,clean,color/005,1,0.16617,0
+plain,leather,test,clean,color/006,1,0.12631,0
+plain,leather,test,clean,color/007,1,0.15171,0
+plain,leather,test,clean,color/008,1,0.19655,0
+plain,leather,test,clean,color/009,1,0.16344,0
+plain,leather,test,clean,color/010,1,0.13734,0
+plain,leather,test,clean,color/011,1,0.1596,0
+plain,leather,test,clean,color/012,1,0.15199,0
+plain,leather,test,clean,color/013,1,0.15056,0
+plain,leather,test,clean,color/014,1,0.14972,0
+plain,leather,test,clean,color/015,1,0.18862,0
+plain,leather,test,clean,color/016,1,0.1243,0
+plain,leather,test,clean,color/017,1,0.16925,0
+plain,leather,test,clean,color/018,1,0.14307,0
+plain,leather,test,clean,cut/000,1,0.16498,0
+plain,leather,test,clean,cut/001,1,0.19214,0
+plain,leather,test,clean,cut/002,1,0.20649,0
+plain,leather,test,clean,cut/003,1,0.29808,0
+plain,leather,test,clean,cut/004,1,0.32068,0
+plain,leather,test,clean,cut/005,1,0.2227,0
+plain,leather,test,clean,cut/006,1,0.21559,0
+plain,leather,test,clean,cut/007,1,0.22822,0
+plain,leather,test,clean,cut/008,1,0.20367,0
+plain,leather,test,clean,cut/009,1,0.17152,0
+plain,leather,test,clean,cut/010,1,0.16179,0
+plain,leather,test,clean,cut/011,1,0.15223,0
+plain,leather,test,clean,cut/012,1,0.18073,0
+plain,leather,test,clean,cut/013,1,0.17365,0
+plain,leather,test,clean,cut/014,1,0.19013,0
+plain,leather,test,clean,cut/015,1,0.17715,0
+plain,leather,test,clean,cut/016,1,0.25204,1
+plain,leather,test,clean,cut/017,1,0.26805,0
+plain,leather,test,clean,cut/018,1,0.25876,0
+plain,leather,test,clean,fold/000,1,0.26009,0
+plain,leather,test,clean,fold/001,1,0.23379,0
+plain,leather,test,clean,fold/002,1,0.24742,0
+plain,leather,test,clean,fold/003,1,0.24481,0
+plain,leather,test,clean,fold/004,1,0.31912,0
+plain,leather,test,clean,fold/005,1,0.32691,0
+plain,leather,test,clean,fold/006,1,0.28343,0
+plain,leather,test,clean,fold/007,1,0.27503,0
+plain,leather,test,clean,fold/008,1,0.24485,0
+plain,leather,test,clean,fold/009,1,0.28797,0
+plain,leather,test,clean,fold/010,1,0.27517,0
+plain,leather,test,clean,fold/011,1,0.24804,0
+plain,leather,test,clean,fold/012,1,0.2507,0
+plain,leather,test,clean,fold/013,1,0.25031,0
+plain,leather,test,clean,fold/014,1,0.25656,0
+plain,leather,test,clean,fold/015,1,0.31356,0
+plain,leather,test,clean,fold/016,1,0.28179,0
+plain,leather,test,clean,glue/000,1,0.32559,0
+plain,leather,test,clean,glue/001,1,0.17028,0
+plain,leather,test,clean,glue/002,1,0.17758,0
+plain,leather,test,clean,glue/003,1,0.25326,0
+plain,leather,test,clean,glue/004,1,0.12424,0
+plain,leather,test,clean,glue/005,1,0.26398,0
+plain,leather,test,clean,glue/006,1,0.21729,0
+plain,leather,test,clean,glue/007,1,0.23277,0
+plain,leather,test,clean,glue/008,1,0.26206,0
+plain,leather,test,clean,glue/009,1,0.17928,0
+plain,leather,test,clean,glue/010,1,0.14638,0
+plain,leather,test,clean,glue/011,1,0.16417,0
+plain,leather,test,clean,glue/012,1,0.18003,0
+plain,leather,test,clean,glue/013,1,0.33745,0
+plain,leather,test,clean,glue/014,1,0.23338,0
+plain,leather,test,clean,glue/015,1,0.24171,0
+plain,leather,test,clean,glue/016,1,0.20491,0
+plain,leather,test,clean,glue/017,1,0.2847,0
+plain,leather,test,clean,glue/018,1,0.19834,0
+plain,leather,test,clean,poke/000,1,0.22398,0
+plain,leather,test,clean,poke/001,1,0.17995,0
+plain,leather,test,clean,poke/002,1,0.19995,0
+plain,leather,test,clean,poke/003,1,0.22505,0
+plain,leather,test,clean,poke/004,1,0.24448,0
+plain,leather,test,clean,poke/005,1,0.21249,0
+plain,leather,test,clean,poke/006,1,0.23681,0
+plain,leather,test,clean,poke/007,1,0.20914,0
+plain,leather,test,clean,poke/008,1,0.22766,0
+plain,leather,test,clean,poke/009,1,0.22178,0
+plain,leather,test,clean,poke/010,1,0.21995,0
+plain,leather,test,clean,poke/011,1,0.21474,0
+plain,leather,test,clean,poke/012,1,0.21192,0
+plain,leather,test,clean,poke/013,1,0.23159,0
+plain,leather,test,clean,poke/014,1,0.23068,0
+plain,leather,test,clean,poke/015,1,0.18708,0
+plain,leather,test,clean,poke/016,1,0.21281,0
+plain,leather,test,clean,poke/017,1,0.21856,0
+varied,leather,test,clean,good/000,0,0.09979,0
+varied,leather,test,clean,good/001,0,0.0967,0
+varied,leather,test,clean,good/002,0,0.10028,0
+varied,leather,test,clean,good/003,0,0.1014,0
+varied,leather,test,clean,good/004,0,0.0977,0
+varied,leather,test,clean,good/005,0,0.10399,0
+varied,leather,test,clean,good/006,0,0.09433,0
+varied,leather,test,clean,good/007,0,0.09522,0
+varied,leather,test,clean,good/008,0,0.09538,0
+varied,leather,test,clean,good/009,0,0.1009,0
+varied,leather,test,clean,good/010,0,0.093,0
+varied,leather,test,clean,good/011,0,0.09752,0
+varied,leather,test,clean,good/012,0,0.09825,0
+varied,leather,test,clean,good/013,0,0.11359,0
+varied,leather,test,clean,good/014,0,0.09801,0
+varied,leather,test,clean,good/015,0,0.0989,0
+varied,leather,test,clean,good/016,0,0.10179,0
+varied,leather,test,clean,good/017,0,0.08896,0
+varied,leather,test,clean,good/018,0,0.09718,0
+varied,leather,test,clean,good/019,0,0.08949,0
+varied,leather,test,clean,good/020,0,0.09438,0
+varied,leather,test,clean,good/021,0,0.09748,0
+varied,leather,test,clean,good/022,0,0.09396,0
+varied,leather,test,clean,good/023,0,0.09067,0
+varied,leather,test,clean,good/024,0,0.11241,0
+varied,leather,test,clean,good/025,0,0.10511,0
+varied,leather,test,clean,good/026,0,0.09731,0
+varied,leather,test,clean,good/027,0,0.09489,0
+varied,leather,test,clean,good/028,0,0.10273,0
+varied,leather,test,clean,good/029,0,0.09697,0
+varied,leather,test,clean,good/030,0,0.09892,0
+varied,leather,test,clean,good/031,0,0.09481,0
+varied,leather,test,clean,color/000,1,0.16684,0
+varied,leather,test,clean,color/001,1,0.15888,0
+varied,leather,test,clean,color/002,1,0.15573,0
+varied,leather,test,clean,color/003,1,0.16339,0
+varied,leather,test,clean,color/004,1,0.15236,0
+varied,leather,test,clean,color/005,1,0.17002,0
+varied,leather,test,clean,color/006,1,0.13056,0
+varied,leather,test,clean,color/007,1,0.15383,0
+varied,leather,test,clean,color/008,1,0.19766,0
+varied,leather,test,clean,color/009,1,0.16409,0
+varied,leather,test,clean,color/010,1,0.14162,0
+varied,leather,test,clean,color/011,1,0.16304,0
+varied,leather,test,clean,color/012,1,0.15712,0
+varied,leather,test,clean,color/013,1,0.15261,0
+varied,leather,test,clean,color/014,1,0.14445,0
+varied,leather,test,clean,color/015,1,0.19609,0
+varied,leather,test,clean,color/016,1,0.12519,0
+varied,leather,test,clean,color/017,1,0.169,0
+varied,leather,test,clean,color/018,1,0.14523,0
+varied,leather,test,clean,cut/000,1,0.17277,0
+varied,leather,test,clean,cut/001,1,0.19204,0
+varied,leather,test,clean,cut/002,1,0.20927,0
+varied,leather,test,clean,cut/003,1,0.30394,0
+varied,leather,test,clean,cut/004,1,0.32435,0
+varied,leather,test,clean,cut/005,1,0.22621,0
+varied,leather,test,clean,cut/006,1,0.2136,0
+varied,leather,test,clean,cut/007,1,0.23045,0
+varied,leather,test,clean,cut/008,1,0.20715,0
+varied,leather,test,clean,cut/009,1,0.1721,0
+varied,leather,test,clean,cut/010,1,0.16443,0
+varied,leather,test,clean,cut/011,1,0.15722,0
+varied,leather,test,clean,cut/012,1,0.18603,0
+varied,leather,test,clean,cut/013,1,0.17608,0
+varied,leather,test,clean,cut/014,1,0.18959,0
+varied,leather,test,clean,cut/015,1,0.17846,0
+varied,leather,test,clean,cut/016,1,0.25468,1
+varied,leather,test,clean,cut/017,1,0.27618,0
+varied,leather,test,clean,cut/018,1,0.26946,0
+varied,leather,test,clean,fold/000,1,0.25591,0
+varied,leather,test,clean,fold/001,1,0.23548,0
+varied,leather,test,clean,fold/002,1,0.24746,0
+varied,leather,test,clean,fold/003,1,0.24878,0
+varied,leather,test,clean,fold/004,1,0.31601,0
+varied,leather,test,clean,fold/005,1,0.32784,0
+varied,leather,test,clean,fold/006,1,0.29093,0
+varied,leather,test,clean,fold/007,1,0.28703,0
+varied,leather,test,clean,fold/008,1,0.24877,0
+varied,leather,test,clean,fold/009,1,0.3003,0
+varied,leather,test,clean,fold/010,1,0.27072,0
+varied,leather,test,clean,fold/011,1,0.24152,0
+varied,leather,test,clean,fold/012,1,0.25535,0
+varied,leather,test,clean,fold/013,1,0.2494,0
+varied,leather,test,clean,fold/014,1,0.26202,0
+varied,leather,test,clean,fold/015,1,0.31259,0
+varied,leather,test,clean,fold/016,1,0.27815,0
+varied,leather,test,clean,glue/000,1,0.33331,0
+varied,leather,test,clean,glue/001,1,0.17176,0
+varied,leather,test,clean,glue/002,1,0.17985,0
+varied,leather,test,clean,glue/003,1,0.25437,0
+varied,leather,test,clean,glue/004,1,0.12639,0
+varied,leather,test,clean,glue/005,1,0.2658,0
+varied,leather,test,clean,glue/006,1,0.22109,0
+varied,leather,test,clean,glue/007,1,0.23487,0
+varied,leather,test,clean,glue/008,1,0.26578,0
+varied,leather,test,clean,glue/009,1,0.1827,0
+varied,leather,test,clean,glue/010,1,0.1496,0
+varied,leather,test,clean,glue/011,1,0.16457,0
+varied,leather,test,clean,glue/012,1,0.1801,0
+varied,leather,test,clean,glue/013,1,0.3337,0
+varied,leather,test,clean,glue/014,1,0.23239,0
+varied,leather,test,clean,glue/015,1,0.24534,0
+varied,leather,test,clean,glue/016,1,0.20722,0
+varied,leather,test,clean,glue/017,1,0.2857,0
+varied,leather,test,clean,glue/018,1,0.20334,0
+varied,leather,test,clean,poke/000,1,0.22285,0
+varied,leather,test,clean,poke/001,1,0.17894,0
+varied,leather,test,clean,poke/002,1,0.19912,0
+varied,leather,test,clean,poke/003,1,0.22609,0
+varied,leather,test,clean,poke/004,1,0.24558,0
+varied,leather,test,clean,poke/005,1,0.21441,0
+varied,leather,test,clean,poke/006,1,0.23391,0
+varied,leather,test,clean,poke/007,1,0.21232,0
+varied,leather,test,clean,poke/008,1,0.22286,0
+varied,leather,test,clean,poke/009,1,0.22714,0
+varied,leather,test,clean,poke/010,1,0.22347,0
+varied,leather,test,clean,poke/011,1,0.20778,0
+varied,leather,test,clean,poke/012,1,0.2147,0
+varied,leather,test,clean,poke/013,1,0.23691,0
+varied,leather,test,clean,poke/014,1,0.23377,0
+varied,leather,test,clean,poke/015,1,0.19125,0
+varied,leather,test,clean,poke/016,1,0.21541,0
+varied,leather,test,clean,poke/017,1,0.21232,0
+plain,leather,test,brighter,good/000,0,0.09867,0
+plain,leather,test,brighter,good/001,0,0.09799,0
+plain,leather,test,brighter,good/002,0,0.10005,0
+plain,leather,test,brighter,good/003,0,0.09954,0
+plain,leather,test,brighter,good/004,0,0.09699,0
+plain,leather,test,brighter,good/005,0,0.10527,0
+plain,leather,test,brighter,good/006,0,0.09334,0
+plain,leather,test,brighter,good/007,0,0.09417,0
+plain,leather,test,brighter,good/008,0,0.09607,0
+plain,leather,test,brighter,good/009,0,0.10062,0
+plain,leather,test,brighter,good/010,0,0.09069,0
+plain,leather,test,brighter,good/011,0,0.09823,0
+plain,leather,test,brighter,good/012,0,0.09818,0
+plain,leather,test,brighter,good/013,0,0.1154,0
+plain,leather,test,brighter,good/014,0,0.09424,0
+plain,leather,test,brighter,good/016,0,0.10449,0
+plain,leather,test,brighter,good/017,0,0.08954,0
+plain,leather,test,brighter,good/018,0,0.09623,0
+plain,leather,test,brighter,good/019,0,0.08875,0
+plain,leather,test,brighter,good/020,0,0.0947,0
+plain,leather,test,brighter,good/021,0,0.09004,0
+plain,leather,test,brighter,good/022,0,0.09524,0
+plain,leather,test,brighter,good/023,0,0.09378,0
+plain,leather,test,brighter,good/024,0,0.11015,0
+plain,leather,test,brighter,good/025,0,0.1063,0
+plain,leather,test,brighter,good/026,0,0.10204,0
+plain,leather,test,brighter,good/027,0,0.09128,0
+plain,leather,test,brighter,good/028,0,0.09768,0
+plain,leather,test,brighter,good/029,0,0.095,0
+plain,leather,test,brighter,good/031,0,0.09655,0
+plain,leather,test,brighter,color/000,1,0.1655,0
+plain,leather,test,brighter,color/003,1,0.16826,0
+plain,leather,test,brighter,color/006,1,0.12818,0
+plain,leather,test,brighter,color/009,1,0.16506,0
+plain,leather,test,brighter,color/012,1,0.15415,0
+plain,leather,test,brighter,color/015,1,0.18891,0
+plain,leather,test,brighter,color/018,1,0.14374,0
+plain,leather,test,brighter,cut/002,1,0.20685,0
+plain,leather,test,brighter,cut/006,1,0.21574,0
+plain,leather,test,brighter,cut/009,1,0.1704,0
+plain,leather,test,brighter,cut/012,1,0.1835,0
+plain,leather,test,brighter,cut/015,1,0.17903,0
+plain,leather,test,brighter,cut/018,1,0.25545,0
+plain,leather,test,brighter,fold/002,1,0.24561,0
+plain,leather,test,brighter,fold/005,1,0.32686,0
+plain,leather,test,brighter,fold/009,1,0.2867,0
+plain,leather,test,brighter,fold/012,1,0.24896,0
+plain,leather,test,brighter,fold/015,1,0.31074,0
+plain,leather,test,brighter,glue/001,1,0.17107,0
+plain,leather,test,brighter,glue/004,1,0.12692,0
+plain,leather,test,brighter,glue/007,1,0.23211,0
+plain,leather,test,brighter,glue/010,1,0.14776,0
+plain,leather,test,brighter,glue/014,1,0.23304,0
+plain,leather,test,brighter,glue/017,1,0.28003,0
+plain,leather,test,brighter,poke/001,1,0.17966,0
+plain,leather,test,brighter,poke/004,1,0.23941,0
+plain,leather,test,brighter,poke/007,1,0.20624,0
+plain,leather,test,brighter,poke/010,1,0.21933,0
+plain,leather,test,brighter,poke/013,1,0.22548,0
+plain,leather,test,brighter,poke/017,1,0.21871,0
+varied,leather,test,brighter,good/000,0,0.10122,0
+varied,leather,test,brighter,good/001,0,0.0997,0
+varied,leather,test,brighter,good/002,0,0.1039,0
+varied,leather,test,brighter,good/003,0,0.10403,0
+varied,leather,test,brighter,good/004,0,0.10011,0
+varied,leather,test,brighter,good/005,0,0.10726,0
+varied,leather,test,brighter,good/006,0,0.09641,0
+varied,leather,test,brighter,good/007,0,0.09811,0
+varied,leather,test,brighter,good/008,0,0.09817,0
+varied,leather,test,brighter,good/009,0,0.10379,0
+varied,leather,test,brighter,good/010,0,0.09454,0
+varied,leather,test,brighter,good/011,0,0.09993,0
+varied,leather,test,brighter,good/012,0,0.10028,0
+varied,leather,test,brighter,good/013,0,0.11767,0
+varied,leather,test,brighter,good/014,0,0.10121,0
+varied,leather,test,brighter,good/016,0,0.10425,0
+varied,leather,test,brighter,good/017,0,0.09103,0
+varied,leather,test,brighter,good/018,0,0.09815,0
+varied,leather,test,brighter,good/019,0,0.09097,0
+varied,leather,test,brighter,good/020,0,0.09702,0
+varied,leather,test,brighter,good/021,0,0.09717,0
+varied,leather,test,brighter,good/022,0,0.09676,0
+varied,leather,test,brighter,good/023,0,0.09395,0
+varied,leather,test,brighter,good/024,0,0.1156,0
+varied,leather,test,brighter,good/025,0,0.10791,0
+varied,leather,test,brighter,good/026,0,0.10068,0
+varied,leather,test,brighter,good/027,0,0.0963,0
+varied,leather,test,brighter,good/028,0,0.10213,0
+varied,leather,test,brighter,good/029,0,0.09792,0
+varied,leather,test,brighter,good/031,0,0.09668,0
+varied,leather,test,brighter,color/000,1,0.16942,0
+varied,leather,test,brighter,color/003,1,0.16582,0
+varied,leather,test,brighter,color/006,1,0.13284,0
+varied,leather,test,brighter,color/009,1,0.16515,0
+varied,leather,test,brighter,color/012,1,0.15966,0
+varied,leather,test,brighter,color/015,1,0.19642,0
+varied,leather,test,brighter,color/018,1,0.14647,0
+varied,leather,test,brighter,cut/002,1,0.21084,0
+varied,leather,test,brighter,cut/006,1,0.21443,0
+varied,leather,test,brighter,cut/009,1,0.17131,0
+varied,leather,test,brighter,cut/012,1,0.18855,0
+varied,leather,test,brighter,cut/015,1,0.17985,0
+varied,leather,test,brighter,cut/018,1,0.26749,0
+varied,leather,test,brighter,fold/002,1,0.24538,0
+varied,leather,test,brighter,fold/005,1,0.32704,0
+varied,leather,test,brighter,fold/009,1,0.29637,0
+varied,leather,test,brighter,fold/012,1,0.25367,0
+varied,leather,test,brighter,fold/015,1,0.31052,0
+varied,leather,test,brighter,glue/001,1,0.17302,0
+varied,leather,test,brighter,glue/004,1,0.12873,0
+varied,leather,test,brighter,glue/007,1,0.23395,0
+varied,leather,test,brighter,glue/010,1,0.14972,0
+varied,leather,test,brighter,glue/014,1,0.23146,0
+varied,leather,test,brighter,glue/017,1,0.28078,0
+varied,leather,test,brighter,poke/001,1,0.17959,0
+varied,leather,test,brighter,poke/004,1,0.24089,0
+varied,leather,test,brighter,poke/007,1,0.20987,0
+varied,leather,test,brighter,poke/010,1,0.2233,0
+varied,leather,test,brighter,poke/013,1,0.23163,0
+varied,leather,test,brighter,poke/017,1,0.21296,0
+plain,leather,test,camera moved,good/000,0,0.11065,0
+plain,leather,test,camera moved,good/001,0,0.11725,0
+plain,leather,test,camera moved,good/002,0,0.12086,0
+plain,leather,test,camera moved,good/003,0,0.11468,0
+plain,leather,test,camera moved,good/004,0,0.11571,0
+plain,leather,test,camera moved,good/005,0,0.1227,0
+plain,leather,test,camera moved,good/006,0,0.11227,0
+plain,leather,test,camera moved,good/007,0,0.11325,0
+plain,leather,test,camera moved,good/008,0,0.11666,0
+plain,leather,test,camera moved,good/009,0,0.12374,0
+plain,leather,test,camera moved,good/010,0,0.11723,0
+plain,leather,test,camera moved,good/011,0,0.11808,0
+plain,leather,test,camera moved,good/012,0,0.11802,0
+plain,leather,test,camera moved,good/013,0,0.12426,0
+plain,leather,test,camera moved,good/014,0,0.10921,0
+plain,leather,test,camera moved,good/016,0,0.11307,0
+plain,leather,test,camera moved,good/017,0,0.10296,0
+plain,leather,test,camera moved,good/018,0,0.11584,0
+plain,leather,test,camera moved,good/019,0,0.10856,0
+plain,leather,test,camera moved,good/020,0,0.11001,0
+plain,leather,test,camera moved,good/021,0,0.11156,0
+plain,leather,test,camera moved,good/022,0,0.107,0
+plain,leather,test,camera moved,good/023,0,0.1094,0
+plain,leather,test,camera moved,good/024,0,0.12525,0
+plain,leather,test,camera moved,good/025,0,0.12944,0
+plain,leather,test,camera moved,good/026,0,0.11777,0
+plain,leather,test,camera moved,good/027,0,0.1161,0
+plain,leather,test,camera moved,good/028,0,0.12558,0
+plain,leather,test,camera moved,good/029,0,0.10916,0
+plain,leather,test,camera moved,good/031,0,0.1173,0
+plain,leather,test,camera moved,color/000,1,0.1756,0
+plain,leather,test,camera moved,color/003,1,0.16964,0
+plain,leather,test,camera moved,color/006,1,0.13956,0
+plain,leather,test,camera moved,color/009,1,0.17499,0
+plain,leather,test,camera moved,color/012,1,0.15974,0
+plain,leather,test,camera moved,color/015,1,0.19614,0
+plain,leather,test,camera moved,color/018,1,0.15655,0
+plain,leather,test,camera moved,cut/002,1,0.19913,0
+plain,leather,test,camera moved,cut/006,1,0.22191,0
+plain,leather,test,camera moved,cut/009,1,0.18991,0
+plain,leather,test,camera moved,cut/012,1,0.1845,0
+plain,leather,test,camera moved,cut/015,1,0.17814,0
+plain,leather,test,camera moved,cut/018,1,0.26216,0
+plain,leather,test,camera moved,fold/002,1,0.25791,0
+plain,leather,test,camera moved,fold/005,1,0.32793,0
+plain,leather,test,camera moved,fold/009,1,0.2882,0
+plain,leather,test,camera moved,fold/012,1,0.25632,0
+plain,leather,test,camera moved,fold/015,1,0.32041,0
+plain,leather,test,camera moved,glue/001,1,0.18549,0
+plain,leather,test,camera moved,glue/004,1,0.14172,0
+plain,leather,test,camera moved,glue/007,1,0.2254,0
+plain,leather,test,camera moved,glue/010,1,0.17217,0
+plain,leather,test,camera moved,glue/014,1,0.24556,0
+plain,leather,test,camera moved,glue/017,1,0.28431,0
+plain,leather,test,camera moved,poke/001,1,0.18054,0
+plain,leather,test,camera moved,poke/004,1,0.23451,0
+plain,leather,test,camera moved,poke/007,1,0.22526,0
+plain,leather,test,camera moved,poke/010,1,0.22497,0
+plain,leather,test,camera moved,poke/013,1,0.22156,0
+plain,leather,test,camera moved,poke/017,1,0.21951,0
+varied,leather,test,camera moved,good/000,0,0.11684,0
+varied,leather,test,camera moved,good/001,0,0.11928,0
+varied,leather,test,camera moved,good/002,0,0.12327,0
+varied,leather,test,camera moved,good/003,0,0.11649,0
+varied,leather,test,camera moved,good/004,0,0.11917,0
+varied,leather,test,camera moved,good/005,0,0.12852,0
+varied,leather,test,camera moved,good/006,0,0.11216,0
+varied,leather,test,camera moved,good/007,0,0.11589,0
+varied,leather,test,camera moved,good/008,0,0.11586,0
+varied,leather,test,camera moved,good/009,0,0.12764,0
+varied,leather,test,camera moved,good/010,0,0.1188,0
+varied,leather,test,camera moved,good/011,0,0.11804,0
+varied,leather,test,camera moved,good/012,0,0.11921,0
+varied,leather,test,camera moved,good/013,0,0.1286,0
+varied,leather,test,camera moved,good/014,0,0.11,0
+varied,leather,test,camera moved,good/016,0,0.11578,0
+varied,leather,test,camera moved,good/017,0,0.10522,0
+varied,leather,test,camera moved,good/018,0,0.11682,0
+varied,leather,test,camera moved,good/019,0,0.11376,0
+varied,leather,test,camera moved,good/020,0,0.11375,0
+varied,leather,test,camera moved,good/021,0,0.11603,0
+varied,leather,test,camera moved,good/022,0,0.10688,0
+varied,leather,test,camera moved,good/023,0,0.11296,0
+varied,leather,test,camera moved,good/024,0,0.12877,0
+varied,leather,test,camera moved,good/025,0,0.13341,0
+varied,leather,test,camera moved,good/026,0,0.12149,0
+varied,leather,test,camera moved,good/027,0,0.11789,0
+varied,leather,test,camera moved,good/028,0,0.12485,0
+varied,leather,test,camera moved,good/029,0,0.11551,0
+varied,leather,test,camera moved,good/031,0,0.11571,0
+varied,leather,test,camera moved,color/000,1,0.18176,0
+varied,leather,test,camera moved,color/003,1,0.16906,0
+varied,leather,test,camera moved,color/006,1,0.14508,0
+varied,leather,test,camera moved,color/009,1,0.17663,0
+varied,leather,test,camera moved,color/012,1,0.16149,0
+varied,leather,test,camera moved,color/015,1,0.20435,0
+varied,leather,test,camera moved,color/018,1,0.15884,0
+varied,leather,test,camera moved,cut/002,1,0.20256,0
+varied,leather,test,camera moved,cut/006,1,0.2187,0
+varied,leather,test,camera moved,cut/009,1,0.19092,0
+varied,leather,test,camera moved,cut/012,1,0.18712,0
+varied,leather,test,camera moved,cut/015,1,0.1841,0
+varied,leather,test,camera moved,cut/018,1,0.26994,0
+varied,leather,test,camera moved,fold/002,1,0.25421,0
+varied,leather,test,camera moved,fold/005,1,0.32624,0
+varied,leather,test,camera moved,fold/009,1,0.2997,0
+varied,leather,test,camera moved,fold/012,1,0.26305,0
+varied,leather,test,camera moved,fold/015,1,0.32532,0
+varied,leather,test,camera moved,glue/001,1,0.19146,0
+varied,leather,test,camera moved,glue/004,1,0.14384,0
+varied,leather,test,camera moved,glue/007,1,0.22348,0
+varied,leather,test,camera moved,glue/010,1,0.17978,0
+varied,leather,test,camera moved,glue/014,1,0.24561,0
+varied,leather,test,camera moved,glue/017,1,0.28606,0
+varied,leather,test,camera moved,poke/001,1,0.18239,0
+varied,leather,test,camera moved,poke/004,1,0.23898,0
+varied,leather,test,camera moved,poke/007,1,0.22706,0
+varied,leather,test,camera moved,poke/010,1,0.22671,0
+varied,leather,test,camera moved,poke/013,1,0.22231,0
+varied,leather,test,camera moved,poke/017,1,0.21769,0

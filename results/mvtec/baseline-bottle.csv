@@ -1,0 +1,567 @@
+setup,part,role,condition,image,defect,score,refused
+plain,bottle,calibration,clean,good/043,0,0.08952,0
+plain,bottle,calibration,clean,good/195,0,0.10841,0
+plain,bottle,calibration,clean,good/100,0,0.09101,0
+plain,bottle,calibration,clean,good/159,0,0.08694,0
+plain,bottle,calibration,clean,good/046,0,0.11331,0
+plain,bottle,calibration,clean,good/183,0,0.09631,0
+plain,bottle,calibration,clean,good/188,0,0.10789,0
+plain,bottle,calibration,clean,good/160,0,0.09765,0
+plain,bottle,calibration,clean,good/207,0,0.10532,0
+plain,bottle,calibration,clean,good/144,0,0.08488,0
+plain,bottle,calibration,clean,good/017,0,0.06783,0
+plain,bottle,calibration,clean,good/187,0,0.10091,0
+plain,bottle,calibration,clean,good/051,0,0.12175,0
+plain,bottle,calibration,clean,good/169,0,0.09057,0
+plain,bottle,calibration,clean,good/058,0,0.11461,0
+plain,bottle,calibration,clean,good/026,0,0.08671,0
+plain,bottle,calibration,clean,good/192,0,0.09736,0
+plain,bottle,calibration,clean,good/044,0,0.10621,0
+plain,bottle,calibration,clean,good/164,0,0.0856,0
+plain,bottle,calibration,clean,good/134,0,0.1038,0
+plain,bottle,calibration,clean,good/118,0,0.10452,0
+plain,bottle,calibration,clean,good/104,0,0.08478,0
+plain,bottle,calibration,clean,good/152,0,0.0867,0
+plain,bottle,calibration,clean,good/032,0,0.0954,0
+plain,bottle,calibration,clean,good/071,0,0.10996,0
+plain,bottle,calibration,clean,good/178,0,0.09237,0
+plain,bottle,calibration,clean,good/029,0,0.07917,0
+plain,bottle,calibration,clean,good/093,0,0.08023,0
+plain,bottle,calibration,clean,good/184,0,0.10281,0
+plain,bottle,calibration,clean,good/097,0,0.11645,0
+plain,bottle,calibration,clean,good/070,0,0.11526,0
+plain,bottle,calibration,clean,good/039,0,0.10544,0
+plain,bottle,calibration,clean,good/022,0,0.06876,0
+plain,bottle,calibration,clean,good/166,0,0.07739,0
+plain,bottle,calibration,clean,good/092,0,0.13048,0
+plain,bottle,calibration,clean,good/108,0,0.07753,0
+plain,bottle,calibration,clean,good/174,0,0.07532,0
+plain,bottle,calibration,clean,good/146,0,0.08533,0
+plain,bottle,calibration,clean,good/006,0,0.1032,0
+plain,bottle,calibration,clean,good/131,0,0.12046,0
+varied,bottle,calibration,clean,good/043,0,0.09004,0
+varied,bottle,calibration,clean,good/195,0,0.11035,0
+varied,bottle,calibration,clean,good/100,0,0.09497,0
+varied,bottle,calibration,clean,good/159,0,0.08725,0
+varied,bottle,calibration,clean,good/046,0,0.10136,0
+varied,bottle,calibration,clean,good/183,0,0.09847,0
+varied,bottle,calibration,clean,good/188,0,0.10459,0
+varied,bottle,calibration,clean,good/160,0,0.1029,0
+varied,bottle,calibration,clean,good/207,0,0.09547,0
+varied,bottle,calibration,clean,good/144,0,0.0819,0
+varied,bottle,calibration,clean,good/017,0,0.07124,0
+varied,bottle,calibration,clean,good/187,0,0.09374,0
+varied,bottle,calibration,clean,good/051,0,0.12122,0
+varied,bottle,calibration,clean,good/169,0,0.08362,0
+varied,bottle,calibration,clean,good/058,0,0.12982,0
+varied,bottle,calibration,clean,good/026,0,0.09409,0
+varied,bottle,calibration,clean,good/192,0,0.10121,0
+varied,bottle,calibration,clean,good/044,0,0.12427,0
+varied,bottle,calibration,clean,good/164,0,0.08168,0
+varied,bottle,calibration,clean,good/134,0,0.09418,0
+varied,bottle,calibration,clean,good/118,0,0.1025,0
+varied,bottle,calibration,clean,good/104,0,0.0812,0
+varied,bottle,calibration,clean,good/152,0,0.08228,0
+varied,bottle,calibration,clean,good/032,0,0.09951,0
+varied,bottle,calibration,clean,good/071,0,0.1152,0
+varied,bottle,calibration,clean,good/178,0,0.1034,0
+varied,bottle,calibration,clean,good/029,0,0.08186,0
+varied,bottle,calibration,clean,good/093,0,0.0874,0
+varied,bottle,calibration,clean,good/184,0,0.10443,0
+varied,bottle,calibration,clean,good/097,0,0.11222,0
+varied,bottle,calibration,clean,good/070,0,0.1075,0
+varied,bottle,calibration,clean,good/039,0,0.11523,0
+varied,bottle,calibration,clean,good/022,0,0.06916,0
+varied,bottle,calibration,clean,good/166,0,0.08429,0
+varied,bottle,calibration,clean,good/092,0,0.13793,0
+varied,bottle,calibration,clean,good/108,0,0.10165,0
+varied,bottle,calibration,clean,good/174,0,0.08271,0
+varied,bottle,calibration,clean,good/146,0,0.08324,0
+varied,bottle,calibration,clean,good/006,0,0.1026,0
+varied,bottle,calibration,clean,good/131,0,0.11866,0
+varied,bottle,calibration,setup darker,good/043,0,0.09022,0
+varied,bottle,calibration,setup darker,good/195,0,0.11028,0
+varied,bottle,calibration,setup darker,good/100,0,0.09526,0
+varied,bottle,calibration,setup darker,good/159,0,0.08791,0
+varied,bottle,calibration,setup darker,good/046,0,0.10463,0
+varied,bottle,calibration,setup darker,good/183,0,0.09638,0
+varied,bottle,calibration,setup darker,good/188,0,0.1063,0
+varied,bottle,calibration,setup darker,good/160,0,0.10657,0
+varied,bottle,calibration,setup darker,good/207,0,0.10151,0
+varied,bottle,calibration,setup darker,good/144,0,0.08303,0
+varied,bottle,calibration,setup darker,good/017,0,0.07113,0
+varied,bottle,calibration,setup darker,good/187,0,0.09056,0
+varied,bottle,calibration,setup darker,good/051,0,0.12163,0
+varied,bottle,calibration,setup darker,good/169,0,0.0817,0
+varied,bottle,calibration,setup darker,good/058,0,0.13359,0
+varied,bottle,calibration,setup darker,good/026,0,0.09705,0
+varied,bottle,calibration,setup darker,good/192,0,0.10548,0
+varied,bottle,calibration,setup darker,good/044,0,0.11739,0
+varied,bottle,calibration,setup darker,good/164,0,0.08645,0
+varied,bottle,calibration,setup darker,good/134,0,0.09159,0
+varied,bottle,calibration,setup darker,good/118,0,0.10208,0
+varied,bottle,calibration,setup darker,good/104,0,0.0822,0
+varied,bottle,calibration,setup darker,good/152,0,0.08276,0
+varied,bottle,calibration,setup darker,good/032,0,0.09895,0
+varied,bottle,calibration,setup darker,good/071,0,0.11308,0
+varied,bottle,calibration,setup darker,good/178,0,0.10176,0
+varied,bottle,calibration,setup darker,good/029,0,0.08238,0
+varied,bottle,calibration,setup darker,good/093,0,0.08381,0
+varied,bottle,calibration,setup darker,good/184,0,0.10594,0
+varied,bottle,calibration,setup darker,good/097,0,0.11212,0
+varied,bottle,calibration,setup darker,good/070,0,0.10909,0
+varied,bottle,calibration,setup darker,good/039,0,0.11759,0
+varied,bottle,calibration,setup darker,good/022,0,0.06959,0
+varied,bottle,calibration,setup darker,good/166,0,0.0845,0
+varied,bottle,calibration,setup darker,good/092,0,0.1392,0
+varied,bottle,calibration,setup darker,good/108,0,0.10028,0
+varied,bottle,calibration,setup darker,good/174,0,0.08104,0
+varied,bottle,calibration,setup darker,good/146,0,0.08366,0
+varied,bottle,calibration,setup darker,good/006,0,0.10283,0
+varied,bottle,calibration,setup darker,good/131,0,0.11924,0
+varied,bottle,calibration,setup brighter,good/043,0,0.09232,0
+varied,bottle,calibration,setup brighter,good/195,0,0.11,0
+varied,bottle,calibration,setup brighter,good/100,0,0.09079,0
+varied,bottle,calibration,setup brighter,good/159,0,0.08569,0
+varied,bottle,calibration,setup brighter,good/046,0,0.09939,0
+varied,bottle,calibration,setup brighter,good/183,0,0.10083,0
+varied,bottle,calibration,setup brighter,good/188,0,0.10789,0
+varied,bottle,calibration,setup brighter,good/160,0,0.10585,0
+varied,bottle,calibration,setup brighter,good/207,0,0.09667,0
+varied,bottle,calibration,setup brighter,good/144,0,0.08831,0
+varied,bottle,calibration,setup brighter,good/017,0,0.07171,0
+varied,bottle,calibration,setup brighter,good/187,0,0.08984,0
+varied,bottle,calibration,setup brighter,good/051,0,0.127,0
+varied,bottle,calibration,setup brighter,good/169,0,0.08876,0
+varied,bottle,calibration,setup brighter,good/058,0,0.1295,0
+varied,bottle,calibration,setup brighter,good/026,0,0.09473,0
+varied,bottle,calibration,setup brighter,good/192,0,0.10602,0
+varied,bottle,calibration,setup brighter,good/044,0,0.12821,0
+varied,bottle,calibration,setup brighter,good/164,0,0.08465,0
+varied,bottle,calibration,setup brighter,good/134,0,0.09507,0
+varied,bottle,calibration,setup brighter,good/118,0,0.09997,0
+varied,bottle,calibration,setup brighter,good/104,0,0.08115,0
+varied,bottle,calibration,setup brighter,good/152,0,0.08026,0
+varied,bottle,calibration,setup brighter,good/032,0,0.10036,0
+varied,bottle,calibration,setup brighter,good/071,0,0.11874,0
+varied,bottle,calibration,setup brighter,good/178,0,0.11132,0
+varied,bottle,calibration,setup brighter,good/029,0,0.08629,0
+varied,bottle,calibration,setup brighter,good/093,0,0.09109,0
+varied,bottle,calibration,setup brighter,good/184,0,0.10854,0
+varied,bottle,calibration,setup brighter,good/097,0,0.11822,0
+varied,bottle,calibration,setup brighter,good/070,0,0.10833,0
+varied,bottle,calibration,setup brighter,good/039,0,0.11946,0
+varied,bottle,calibration,setup brighter,good/022,0,0.07621,0
+varied,bottle,calibration,setup brighter,good/166,0,0.08529,0
+varied,bottle,calibration,setup brighter,good/092,0,0.12889,0
+varied,bottle,calibration,setup brighter,good/108,0,0.10616,0
+varied,bottle,calibration,setup brighter,good/174,0,0.08929,0
+varied,bottle,calibration,setup brighter,good/146,0,0.08576,0
+varied,bottle,calibration,setup brighter,good/006,0,0.10457,0
+varied,bottle,calibration,setup brighter,good/131,0,0.12199,0
+varied,bottle,calibration,setup defocus,good/043,0,0.09437,0
+varied,bottle,calibration,setup defocus,good/195,0,0.11503,0
+varied,bottle,calibration,setup defocus,good/100,0,0.08628,0
+varied,bottle,calibration,setup defocus,good/159,0,0.0826,0
+varied,bottle,calibration,setup defocus,good/046,0,0.09031,0
+varied,bottle,calibration,setup defocus,good/183,0,0.09313,0
+varied,bottle,calibration,setup defocus,good/188,0,0.11781,0
+varied,bottle,calibration,setup defocus,good/160,0,0.10559,0
+varied,bottle,calibration,setup defocus,good/207,0,0.09613,0
+varied,bottle,calibration,setup defocus,good/144,0,0.08097,0
+varied,bottle,calibration,setup defocus,good/017,0,0.07102,0
+varied,bottle,calibration,setup defocus,good/187,0,0.09244,0
+varied,bottle,calibration,setup defocus,good/051,0,0.12578,0
+varied,bottle,calibration,setup defocus,good/169,0,0.08807,0
+varied,bottle,calibration,setup defocus,good/058,0,0.13547,0
+varied,bottle,calibration,setup defocus,good/026,0,0.09222,0
+varied,bottle,calibration,setup defocus,good/192,0,0.09641,0
+varied,bottle,calibration,setup defocus,good/044,0,0.10748,0
+varied,bottle,calibration,setup defocus,good/164,0,0.07633,0
+varied,bottle,calibration,setup defocus,good/134,0,0.09118,0
+varied,bottle,calibration,setup defocus,good/118,0,0.09949,0
+varied,bottle,calibration,setup defocus,good/104,0,0.08249,0
+varied,bottle,calibration,setup defocus,good/152,0,0.09175,0
+varied,bottle,calibration,setup defocus,good/032,0,0.08906,0
+varied,bottle,calibration,setup defocus,good/071,0,0.10365,0
+varied,bottle,calibration,setup defocus,good/178,0,0.09851,0
+varied,bottle,calibration,setup defocus,good/029,0,0.09181,0
+varied,bottle,calibration,setup defocus,good/093,0,0.0893,0
+varied,bottle,calibration,setup defocus,good/184,0,0.10047,0
+varied,bottle,calibration,setup defocus,good/097,0,0.11404,0
+varied,bottle,calibration,setup defocus,good/070,0,0.10063,0
+varied,bottle,calibration,setup defocus,good/039,0,0.12314,0
+varied,bottle,calibration,setup defocus,good/022,0,0.07268,0
+varied,bottle,calibration,setup defocus,good/166,0,0.08959,0
+varied,bottle,calibration,setup defocus,good/092,0,0.13949,0
+varied,bottle,calibration,setup defocus,good/108,0,0.094,0
+varied,bottle,calibration,setup defocus,good/174,0,0.07538,0
+varied,bottle,calibration,setup defocus,good/146,0,0.09421,0
+varied,bottle,calibration,setup defocus,good/006,0,0.10698,0
+varied,bottle,calibration,setup defocus,good/131,0,0.12106,0
+plain,bottle,test,clean,good/000,0,0.11168,0
+plain,bottle,test,clean,good/001,0,0.15656,0
+plain,bottle,test,clean,good/002,0,0.09895,0
+plain,bottle,test,clean,good/003,0,0.10906,0
+plain,bottle,test,clean,good/004,0,0.09468,0
+plain,bottle,test,clean,good/005,0,0.09401,0
+plain,bottle,test,clean,good/006,0,0.1183,0
+plain,bottle,test,clean,good/007,0,0.11755,0
+plain,bottle,test,clean,good/008,0,0.07171,0
+plain,bottle,test,clean,good/009,0,0.10954,0
+plain,bottle,test,clean,good/010,0,0.08701,0
+plain,bottle,test,clean,good/011,0,0.11015,0
+plain,bottle,test,clean,good/012,0,0.10326,0
+plain,bottle,test,clean,good/013,0,0.10556,0
+plain,bottle,test,clean,good/014,0,0.1106,0
+plain,bottle,test,clean,good/015,0,0.12908,0
+plain,bottle,test,clean,good/016,0,0.09203,0
+plain,bottle,test,clean,good/017,0,0.12189,0
+plain,bottle,test,clean,good/018,0,0.10057,0
+plain,bottle,test,clean,good/019,0,0.10985,0
+plain,bottle,test,clean,broken_large/000,1,0.31613,0
+plain,bottle,test,clean,broken_large/001,1,0.34251,0
+plain,bottle,test,clean,broken_large/002,1,0.38677,0
+plain,bottle,test,clean,broken_large/003,1,0.36687,0
+plain,bottle,test,clean,broken_large/004,1,0.31436,0
+plain,bottle,test,clean,broken_large/005,1,0.29566,0
+plain,bottle,test,clean,broken_large/006,1,0.31101,0
+plain,bottle,test,clean,broken_large/007,1,0.3357,0
+plain,bottle,test,clean,broken_large/008,1,0.33046,0
+plain,bottle,test,clean,broken_large/009,1,0.28847,0
+plain,bottle,test,clean,broken_large/010,1,0.33289,0
+plain,bottle,test,clean,broken_large/011,1,0.43244,0
+plain,bottle,test,clean,broken_large/012,1,0.26803,0
+plain,bottle,test,clean,broken_large/013,1,0.32589,0
+plain,bottle,test,clean,broken_large/014,1,0.41601,0
+plain,bottle,test,clean,broken_large/015,1,0.301,0
+plain,bottle,test,clean,broken_large/016,1,0.33779,0
+plain,bottle,test,clean,broken_large/017,1,0.30359,0
+plain,bottle,test,clean,broken_large/018,1,0.34714,0
+plain,bottle,test,clean,broken_large/019,1,0.32004,0
+plain,bottle,test,clean,broken_small/000,1,0.21433,0
+plain,bottle,test,clean,broken_small/001,1,0.28833,0
+plain,bottle,test,clean,broken_small/002,1,0.3033,0
+plain,bottle,test,clean,broken_small/003,1,0.32694,0
+plain,bottle,test,clean,broken_small/004,1,0.33383,0
+plain,bottle,test,clean,broken_small/005,1,0.3051,0
+plain,bottle,test,clean,broken_small/006,1,0.2683,0
+plain,bottle,test,clean,broken_small/007,1,0.24331,0
+plain,bottle,test,clean,broken_small/008,1,0.26777,0
+plain,bottle,test,clean,broken_small/009,1,0.49161,0
+plain,bottle,test,clean,broken_small/010,1,0.30845,0
+plain,bottle,test,clean,broken_small/011,1,0.30774,0
+plain,bottle,test,clean,broken_small/012,1,0.35872,0
+plain,bottle,test,clean,broken_small/013,1,0.242,0
+plain,bottle,test,clean,broken_small/014,1,0.21811,0
+plain,bottle,test,clean,broken_small/015,1,0.26742,0
+plain,bottle,test,clean,broken_small/016,1,0.43031,0
+plain,bottle,test,clean,broken_small/017,1,0.30073,0
+plain,bottle,test,clean,broken_small/018,1,0.45001,0
+plain,bottle,test,clean,broken_small/019,1,0.40341,0
+plain,bottle,test,clean,broken_small/020,1,0.34758,0
+plain,bottle,test,clean,broken_small/021,1,0.36426,0
+plain,bottle,test,clean,contamination/000,1,0.39415,0
+plain,bottle,test,clean,contamination/001,1,0.28385,0
+plain,bottle,test,clean,contamination/002,1,0.15994,0
+plain,bottle,test,clean,contamination/003,1,0.25469,0
+plain,bottle,test,clean,contamination/004,1,0.29403,0
+plain,bottle,test,clean,contamination/005,1,0.49698,0
+plain,bottle,test,clean,contamination/006,1,0.5357,0
+plain,bottle,test,clean,contamination/007,1,0.70105,0
+plain,bottle,test,clean,contamination/008,1,0.39452,0
+plain,bottle,test,clean,contamination/009,1,0.37505,0
+plain,bottle,test,clean,contamination/010,1,0.44689,0
+plain,bottle,test,clean,contamination/011,1,0.33748,0
+plain,bottle,test,clean,contamination/012,1,0.35899,0
+plain,bottle,test,clean,contamination/013,1,0.55088,0
+plain,bottle,test,clean,contamination/014,1,0.40845,0
+plain,bottle,test,clean,contamination/015,1,0.49728,0
+plain,bottle,test,clean,contamination/016,1,0.26752,0
+plain,bottle,test,clean,contamination/017,1,0.56139,0
+plain,bottle,test,clean,contamination/018,1,0.41881,0
+plain,bottle,test,clean,contamination/019,1,0.20223,0
+plain,bottle,test,clean,contamination/020,1,0.29263,0
+varied,bottle,test,clean,good/000,0,0.10531,0
+varied,bottle,test,clean,good/001,0,0.14394,0
+varied,bottle,test,clean,good/002,0,0.10504,0
+varied,bottle,test,clean,good/003,0,0.1159,0
+varied,bottle,test,clean,good/004,0,0.08518,0
+varied,bottle,test,clean,good/005,0,0.09849,0
+varied,bottle,test,clean,good/006,0,0.10854,0
+varied,bottle,test,clean,good/007,0,0.11813,0
+varied,bottle,test,clean,good/008,0,0.08504,0
+varied,bottle,test,clean,good/009,0,0.10152,0
+varied,bottle,test,clean,good/010,0,0.09885,0
+varied,bottle,test,clean,good/011,0,0.11793,0
+varied,bottle,test,clean,good/012,0,0.10347,0
+varied,bottle,test,clean,good/013,0,0.12845,0
+varied,bottle,test,clean,good/014,0,0.12121,0
+varied,bottle,test,clean,good/015,0,0.12311,0
+varied,bottle,test,clean,good/016,0,0.10195,0
+varied,bottle,test,clean,good/017,0,0.11283,0
+varied,bottle,test,clean,good/018,0,0.09766,0
+varied,bottle,test,clean,good/019,0,0.11384,0
+varied,bottle,test,clean,broken_large/000,1,0.3237,0
+varied,bottle,test,clean,broken_large/001,1,0.36816,0
+varied,bottle,test,clean,broken_large/002,1,0.41232,0
+varied,bottle,test,clean,broken_large/003,1,0.37273,0
+varied,bottle,test,clean,broken_large/004,1,0.32769,0
+varied,bottle,test,clean,broken_large/005,1,0.31658,0
+varied,bottle,test,clean,broken_large/006,1,0.31663,0
+varied,bottle,test,clean,broken_large/007,1,0.3602,0
+varied,bottle,test,clean,broken_large/008,1,0.32905,0
+varied,bottle,test,clean,broken_large/009,1,0.29156,0
+varied,bottle,test,clean,broken_large/010,1,0.34597,0
+varied,bottle,test,clean,broken_large/011,1,0.45596,0
+varied,bottle,test,clean,broken_large/012,1,0.27619,0
+varied,bottle,test,clean,broken_large/013,1,0.33475,0
+varied,bottle,test,clean,broken_large/014,1,0.42143,0
+varied,bottle,test,clean,broken_large/015,1,0.30948,0
+varied,bottle,test,clean,broken_large/016,1,0.37024,0
+varied,bottle,test,clean,broken_large/017,1,0.3125,0
+varied,bottle,test,clean,broken_large/018,1,0.36642,0
+varied,bottle,test,clean,broken_large/019,1,0.31992,0
+varied,bottle,test,clean,broken_small/000,1,0.22298,0
+varied,bottle,test,clean,broken_small/001,1,0.29515,0
+varied,bottle,test,clean,broken_small/002,1,0.30467,0
+varied,bottle,test,clean,broken_small/003,1,0.33313,0
+varied,bottle,test,clean,broken_small/004,1,0.33811,0
+varied,bottle,test,clean,broken_small/005,1,0.3145,0
+varied,bottle,test,clean,broken_small/006,1,0.27886,0
+varied,bottle,test,clean,broken_small/007,1,0.25557,0
+varied,bottle,test,clean,broken_small/008,1,0.27515,0
+varied,bottle,test,clean,broken_small/009,1,0.49107,0
+varied,bottle,test,clean,broken_small/010,1,0.32502,0
+varied,bottle,test,clean,broken_small/011,1,0.31594,0
+varied,bottle,test,clean,broken_small/012,1,0.38283,0
+varied,bottle,test,clean,broken_small/013,1,0.25743,0
+varied,bottle,test,clean,broken_small/014,1,0.23261,0
+varied,bottle,test,clean,broken_small/015,1,0.26869,0
+varied,bottle,test,clean,broken_small/016,1,0.42185,0
+varied,bottle,test,clean,broken_small/017,1,0.30978,0
+varied,bottle,test,clean,broken_small/018,1,0.45596,0
+varied,bottle,test,clean,broken_small/019,1,0.4088,0
+varied,bottle,test,clean,broken_small/020,1,0.36765,0
+varied,bottle,test,clean,broken_small/021,1,0.3825,0
+varied,bottle,test,clean,contamination/000,1,0.39689,0
+varied,bottle,test,clean,contamination/001,1,0.29066,0
+varied,bottle,test,clean,contamination/002,1,0.16602,0
+varied,bottle,test,clean,contamination/003,1,0.25652,0
+varied,bottle,test,clean,contamination/004,1,0.32681,0
+varied,bottle,test,clean,contamination/005,1,0.49717,0
+varied,bottle,test,clean,contamination/006,1,0.54656,0
+varied,bottle,test,clean,contamination/007,1,0.69447,0
+varied,bottle,test,clean,contamination/008,1,0.38388,0
+varied,bottle,test,clean,contamination/009,1,0.37035,0
+varied,bottle,test,clean,contamination/010,1,0.42848,0
+varied,bottle,test,clean,contamination/011,1,0.35192,0
+varied,bottle,test,clean,contamination/012,1,0.34297,0
+varied,bottle,test,clean,contamination/013,1,0.55264,0
+varied,bottle,test,clean,contamination/014,1,0.37891,0
+varied,bottle,test,clean,contamination/015,1,0.48779,0
+varied,bottle,test,clean,contamination/016,1,0.26938,0
+varied,bottle,test,clean,contamination/017,1,0.57448,0
+varied,bottle,test,clean,contamination/018,1,0.41859,0
+varied,bottle,test,clean,contamination/019,1,0.21912,0
+varied,bottle,test,clean,contamination/020,1,0.3011,0
+plain,bottle,test,brighter,good/000,0,0.11292,0
+plain,bottle,test,brighter,good/001,0,0.1628,0
+plain,bottle,test,brighter,good/002,0,0.1087,0
+plain,bottle,test,brighter,good/003,0,0.10314,0
+plain,bottle,test,brighter,good/004,0,0.09189,0
+plain,bottle,test,brighter,good/005,0,0.10467,0
+plain,bottle,test,brighter,good/006,0,0.12591,0
+plain,bottle,test,brighter,good/007,0,0.12339,0
+plain,bottle,test,brighter,good/008,0,0.0813,0
+plain,bottle,test,brighter,good/009,0,0.12123,0
+plain,bottle,test,brighter,good/010,0,0.09163,0
+plain,bottle,test,brighter,good/011,0,0.10817,0
+plain,bottle,test,brighter,good/012,0,0.10742,0
+plain,bottle,test,brighter,good/013,0,0.11335,0
+plain,bottle,test,brighter,good/014,0,0.11711,0
+plain,bottle,test,brighter,good/015,0,0.13252,0
+plain,bottle,test,brighter,good/016,0,0.09446,0
+plain,bottle,test,brighter,good/017,0,0.12128,0
+plain,bottle,test,brighter,good/018,0,0.11014,0
+plain,bottle,test,brighter,good/019,0,0.11724,0
+plain,bottle,test,brighter,broken_large/000,1,0.32599,0
+plain,bottle,test,brighter,broken_large/002,1,0.39597,0
+plain,bottle,test,brighter,broken_large/004,1,0.31772,0
+plain,bottle,test,brighter,broken_large/006,1,0.31908,0
+plain,bottle,test,brighter,broken_large/008,1,0.32947,0
+plain,bottle,test,brighter,broken_large/010,1,0.33582,0
+plain,bottle,test,brighter,broken_large/012,1,0.28136,0
+plain,bottle,test,brighter,broken_large/014,1,0.40782,0
+plain,bottle,test,brighter,broken_large/017,1,0.30046,0
+plain,bottle,test,brighter,broken_large/019,1,0.31733,0
+plain,bottle,test,brighter,broken_small/001,1,0.2925,0
+plain,bottle,test,brighter,broken_small/003,1,0.32598,0
+plain,bottle,test,brighter,broken_small/005,1,0.30963,0
+plain,bottle,test,brighter,broken_small/007,1,0.24893,0
+plain,bottle,test,brighter,broken_small/009,1,0.49756,0
+plain,bottle,test,brighter,broken_small/012,1,0.36688,0
+plain,bottle,test,brighter,broken_small/014,1,0.21277,0
+plain,bottle,test,brighter,broken_small/016,1,0.43723,0
+plain,bottle,test,brighter,broken_small/018,1,0.4209,0
+plain,bottle,test,brighter,broken_small/020,1,0.36551,0
+plain,bottle,test,brighter,contamination/000,1,0.39312,0
+plain,bottle,test,brighter,contamination/002,1,0.16835,0
+plain,bottle,test,brighter,contamination/005,1,0.50833,0
+plain,bottle,test,brighter,contamination/007,1,0.69863,0
+plain,bottle,test,brighter,contamination/009,1,0.38162,0
+plain,bottle,test,brighter,contamination/011,1,0.34447,0
+plain,bottle,test,brighter,contamination/013,1,0.56917,0
+plain,bottle,test,brighter,contamination/015,1,0.51155,0
+plain,bottle,test,brighter,contamination/017,1,0.56696,0
+plain,bottle,test,brighter,contamination/020,1,0.29932,0
+varied,bottle,test,brighter,good/000,0,0.1027,0
+varied,bottle,test,brighter,good/001,0,0.14723,0
+varied,bottle,test,brighter,good/002,0,0.11551,0
+varied,bottle,test,brighter,good/003,0,0.10329,0
+varied,bottle,test,brighter,good/004,0,0.087,0
+varied,bottle,test,brighter,good/005,0,0.10656,0
+varied,bottle,test,brighter,good/006,0,0.12039,0
+varied,bottle,test,brighter,good/007,0,0.12267,0
+varied,bottle,test,brighter,good/008,0,0.0875,0
+varied,bottle,test,brighter,good/009,0,0.11087,0
+varied,bottle,test,brighter,good/010,0,0.1018,0
+varied,bottle,test,brighter,good/011,0,0.12135,0
+varied,bottle,test,brighter,good/012,0,0.10948,0
+varied,bottle,test,brighter,good/013,0,0.1343,0
+varied,bottle,test,brighter,good/014,0,0.12671,0
+varied,bottle,test,brighter,good/015,0,0.12984,0
+varied,bottle,test,brighter,good/016,0,0.10707,0
+varied,bottle,test,brighter,good/017,0,0.11372,0
+varied,bottle,test,brighter,good/018,0,0.10801,0
+varied,bottle,test,brighter,good/019,0,0.11511,0
+varied,bottle,test,brighter,broken_large/000,1,0.33565,0
+varied,bottle,test,brighter,broken_large/002,1,0.41726,0
+varied,bottle,test,brighter,broken_large/004,1,0.32977,0
+varied,bottle,test,brighter,broken_large/006,1,0.32282,0
+varied,bottle,test,brighter,broken_large/008,1,0.33141,0
+varied,bottle,test,brighter,broken_large/010,1,0.35282,0
+varied,bottle,test,brighter,broken_large/012,1,0.28648,0
+varied,bottle,test,brighter,broken_large/014,1,0.40906,0
+varied,bottle,test,brighter,broken_large/017,1,0.3136,0
+varied,bottle,test,brighter,broken_large/019,1,0.31913,0
+varied,bottle,test,brighter,broken_small/001,1,0.29795,0
+varied,bottle,test,brighter,broken_small/003,1,0.33114,0
+varied,bottle,test,brighter,broken_small/005,1,0.31901,0
+varied,bottle,test,brighter,broken_small/007,1,0.26551,0
+varied,bottle,test,brighter,broken_small/009,1,0.49608,0
+varied,bottle,test,brighter,broken_small/012,1,0.38738,0
+varied,bottle,test,brighter,broken_small/014,1,0.22837,0
+varied,bottle,test,brighter,broken_small/016,1,0.42798,0
+varied,bottle,test,brighter,broken_small/018,1,0.426,0
+varied,bottle,test,brighter,broken_small/020,1,0.37993,0
+varied,bottle,test,brighter,contamination/000,1,0.39656,0
+varied,bottle,test,brighter,contamination/002,1,0.17287,0
+varied,bottle,test,brighter,contamination/005,1,0.50707,0
+varied,bottle,test,brighter,contamination/007,1,0.69275,0
+varied,bottle,test,brighter,contamination/009,1,0.37645,0
+varied,bottle,test,brighter,contamination/011,1,0.35923,0
+varied,bottle,test,brighter,contamination/013,1,0.56919,0
+varied,bottle,test,brighter,contamination/015,1,0.50189,0
+varied,bottle,test,brighter,contamination/017,1,0.58094,0
+varied,bottle,test,brighter,contamination/020,1,0.30507,0
+plain,bottle,test,camera moved,good/000,0,0.10564,0
+plain,bottle,test,camera moved,good/001,0,0.14992,0
+plain,bottle,test,camera moved,good/002,0,0.10956,0
+plain,bottle,test,camera moved,good/003,0,0.09891,0
+plain,bottle,test,camera moved,good/004,0,0.08484,0
+plain,bottle,test,camera moved,good/005,0,0.09179,0
+plain,bottle,test,camera moved,good/006,0,0.11707,0
+plain,bottle,test,camera moved,good/007,0,0.11931,0
+plain,bottle,test,camera moved,good/008,0,0.07617,0
+plain,bottle,test,camera moved,good/009,0,0.09535,0
+plain,bottle,test,camera moved,good/010,0,0.09888,0
+plain,bottle,test,camera moved,good/011,0,0.0951,0
+plain,bottle,test,camera moved,good/012,0,0.10411,0
+plain,bottle,test,camera moved,good/013,0,0.09457,0
+plain,bottle,test,camera moved,good/014,0,0.10027,0
+plain,bottle,test,camera moved,good/015,0,0.1265,0
+plain,bottle,test,camera moved,good/016,0,0.1031,0
+plain,bottle,test,camera moved,good/017,0,0.1105,0
+plain,bottle,test,camera moved,good/018,0,0.1104,0
+plain,bottle,test,camera moved,good/019,0,0.11519,0
+plain,bottle,test,camera moved,broken_large/000,1,0.31729,0
+plain,bottle,test,camera moved,broken_large/002,1,0.40669,0
+plain,bottle,test,camera moved,broken_large/004,1,0.30203,0
+plain,bottle,test,camera moved,broken_large/006,1,0.3051,0
+plain,bottle,test,camera moved,broken_large/008,1,0.34579,0
+plain,bottle,test,camera moved,broken_large/010,1,0.3281,0
+plain,bottle,test,camera moved,broken_large/012,1,0.28246,0
+plain,bottle,test,camera moved,broken_large/014,1,0.46437,0
+plain,bottle,test,camera moved,broken_large/017,1,0.30165,0
+plain,bottle,test,camera moved,broken_large/019,1,0.31755,0
+plain,bottle,test,camera moved,broken_small/001,1,0.26045,0
+plain,bottle,test,camera moved,broken_small/003,1,0.32928,0
+plain,bottle,test,camera moved,broken_small/005,1,0.33863,0
+plain,bottle,test,camera moved,broken_small/007,1,0.24731,0
+plain,bottle,test,camera moved,broken_small/009,1,0.41092,0
+plain,bottle,test,camera moved,broken_small/012,1,0.37502,0
+plain,bottle,test,camera moved,broken_small/014,1,0.22989,0
+plain,bottle,test,camera moved,broken_small/016,1,0.50663,0
+plain,bottle,test,camera moved,broken_small/018,1,0.44388,0
+plain,bottle,test,camera moved,broken_small/020,1,0.36403,0
+plain,bottle,test,camera moved,contamination/000,1,0.37768,0
+plain,bottle,test,camera moved,contamination/002,1,0.16312,0
+plain,bottle,test,camera moved,contamination/005,1,0.51988,0
+plain,bottle,test,camera moved,contamination/007,1,0.674,0
+plain,bottle,test,camera moved,contamination/009,1,0.40174,0
+plain,bottle,test,camera moved,contamination/011,1,0.33956,0
+plain,bottle,test,camera moved,contamination/013,1,0.54558,0
+plain,bottle,test,camera moved,contamination/015,1,0.4769,0
+plain,bottle,test,camera moved,contamination/017,1,0.5693,0
+plain,bottle,test,camera moved,contamination/020,1,0.28301,0
+varied,bottle,test,camera moved,good/000,0,0.10107,0
+varied,bottle,test,camera moved,good/001,0,0.14473,0
+varied,bottle,test,camera moved,good/002,0,0.10845,0
+varied,bottle,test,camera moved,good/003,0,0.09686,0
+varied,bottle,test,camera moved,good/004,0,0.09042,0
+varied,bottle,test,camera moved,good/005,0,0.10351,0
+varied,bottle,test,camera moved,good/006,0,0.12244,0
+varied,bottle,test,camera moved,good/007,0,0.12804,0
+varied,bottle,test,camera moved,good/008,0,0.08301,0
+varied,bottle,test,camera moved,good/009,0,0.09813,0
+varied,bottle,test,camera moved,good/010,0,0.10036,0
+varied,bottle,test,camera moved,good/011,0,0.10284,0
+varied,bottle,test,camera moved,good/012,0,0.10587,0
+varied,bottle,test,camera moved,good/013,0,0.11609,0
+varied,bottle,test,camera moved,good/014,0,0.10858,0
+varied,bottle,test,camera moved,good/015,0,0.12769,0
+varied,bottle,test,camera moved,good/016,0,0.10427,0
+varied,bottle,test,camera moved,good/017,0,0.10718,0
+varied,bottle,test,camera moved,good/018,0,0.11782,0
+varied,bottle,test,camera moved,good/019,0,0.11467,0
+varied,bottle,test,camera moved,broken_large/000,1,0.33364,0
+varied,bottle,test,camera moved,broken_large/002,1,0.42329,0
+varied,bottle,test,camera moved,broken_large/004,1,0.31668,0
+varied,bottle,test,camera moved,broken_large/006,1,0.31028,0
+varied,bottle,test,camera moved,broken_large/008,1,0.3517,0
+varied,bottle,test,camera moved,broken_large/010,1,0.34268,0
+varied,bottle,test,camera moved,broken_large/012,1,0.28044,0
+varied,bottle,test,camera moved,broken_large/014,1,0.47276,0
+varied,bottle,test,camera moved,broken_large/017,1,0.31095,0
+varied,bottle,test,camera moved,broken_large/019,1,0.31771,0
+varied,bottle,test,camera moved,broken_small/001,1,0.26717,0
+varied,bottle,test,camera moved,broken_small/003,1,0.33411,0
+varied,bottle,test,camera moved,broken_small/005,1,0.34941,0
+varied,bottle,test,camera moved,broken_small/007,1,0.26091,0
+varied,bottle,test,camera moved,broken_small/009,1,0.41136,0
+varied,bottle,test,camera moved,broken_small/012,1,0.38805,0
+varied,bottle,test,camera moved,broken_small/014,1,0.23936,0
+varied,bottle,test,camera moved,broken_small/016,1,0.49593,0
+varied,bottle,test,camera moved,broken_small/018,1,0.44931,0
+varied,bottle,test,camera moved,broken_small/020,1,0.37879,0
+varied,bottle,test,camera moved,contamination/000,1,0.38538,0
+varied,bottle,test,camera moved,contamination/002,1,0.17511,0
+varied,bottle,test,camera moved,contamination/005,1,0.52521,0
+varied,bottle,test,camera moved,contamination/007,1,0.664,0
+varied,bottle,test,camera moved,contamination/009,1,0.40136,0
+varied,bottle,test,camera moved,contamination/011,1,0.34718,0
+varied,bottle,test,camera moved,contamination/013,1,0.54702,0
+varied,bottle,test,camera moved,contamination/015,1,0.46898,0
+varied,bottle,test,camera moved,contamination/017,1,0.57913,0
+varied,bottle,test,camera moved,contamination/020,1,0.28813,0

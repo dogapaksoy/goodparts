@@ -1,0 +1,741 @@
+setup,part,role,condition,image,defect,score,refused
+plain,cable,calibration,clean,good/170,0,0.17539,0
+plain,cable,calibration,clean,good/026,0,0.15268,0
+plain,cable,calibration,clean,good/094,0,0.17293,0
+plain,cable,calibration,clean,good/060,0,0.17239,0
+plain,cable,calibration,clean,good/049,0,0.17092,0
+plain,cable,calibration,clean,good/070,0,0.17811,0
+plain,cable,calibration,clean,good/040,0,0.24492,0
+plain,cable,calibration,clean,good/044,0,0.20526,0
+plain,cable,calibration,clean,good/169,0,0.184,0
+plain,cable,calibration,clean,good/097,0,0.16101,0
+plain,cable,calibration,clean,good/051,0,0.1976,0
+plain,cable,calibration,clean,good/108,0,0.17267,0
+plain,cable,calibration,clean,good/076,0,0.18279,0
+plain,cable,calibration,clean,good/196,0,0.17705,0
+plain,cable,calibration,clean,good/214,0,0.15588,0
+plain,cable,calibration,clean,good/210,0,0.19421,0
+plain,cable,calibration,clean,good/127,0,0.18259,0
+plain,cable,calibration,clean,good/197,0,0.17326,0
+plain,cable,calibration,clean,good/185,0,0.1746,0
+plain,cable,calibration,clean,good/179,0,0.20889,0
+plain,cable,calibration,clean,good/135,0,0.18902,0
+plain,cable,calibration,clean,good/071,0,0.19202,0
+plain,cable,calibration,clean,good/223,0,0.18051,0
+plain,cable,calibration,clean,good/033,0,0.17618,0
+plain,cable,calibration,clean,good/152,0,0.18065,0
+plain,cable,calibration,clean,good/109,0,0.17463,0
+plain,cable,calibration,clean,good/099,0,0.18302,0
+plain,cable,calibration,clean,good/137,0,0.16995,0
+plain,cable,calibration,clean,good/032,0,0.2093,0
+plain,cable,calibration,clean,good/201,0,0.17689,0
+plain,cable,calibration,clean,good/142,0,0.15365,0
+plain,cable,calibration,clean,good/029,0,0.15806,0
+plain,cable,calibration,clean,good/209,0,0.1592,0
+plain,cable,calibration,clean,good/059,0,0.17273,0
+plain,cable,calibration,clean,good/132,0,0.18743,0
+plain,cable,calibration,clean,good/022,0,0.15767,0
+plain,cable,calibration,clean,good/128,0,0.19364,0
+plain,cable,calibration,clean,good/171,0,0.18885,0
+plain,cable,calibration,clean,good/195,0,0.1837,0
+plain,cable,calibration,clean,good/119,0,0.19441,0
+varied,cable,calibration,clean,good/170,0,0.17989,0
+varied,cable,calibration,clean,good/026,0,0.15745,0
+varied,cable,calibration,clean,good/094,0,0.18294,0
+varied,cable,calibration,clean,good/060,0,0.18563,0
+varied,cable,calibration,clean,good/049,0,0.15962,0
+varied,cable,calibration,clean,good/070,0,0.19461,0
+varied,cable,calibration,clean,good/040,0,0.23192,0
+varied,cable,calibration,clean,good/044,0,0.20906,0
+varied,cable,calibration,clean,good/169,0,0.17006,0
+varied,cable,calibration,clean,good/097,0,0.16417,0
+varied,cable,calibration,clean,good/051,0,0.19294,0
+varied,cable,calibration,clean,good/108,0,0.19007,0
+varied,cable,calibration,clean,good/076,0,0.18026,0
+varied,cable,calibration,clean,good/196,0,0.17319,0
+varied,cable,calibration,clean,good/214,0,0.16156,0
+varied,cable,calibration,clean,good/210,0,0.18744,0
+varied,cable,calibration,clean,good/127,0,0.18692,0
+varied,cable,calibration,clean,good/197,0,0.18612,0
+varied,cable,calibration,clean,good/185,0,0.18372,0
+varied,cable,calibration,clean,good/179,0,0.22379,0
+varied,cable,calibration,clean,good/135,0,0.19219,0
+varied,cable,calibration,clean,good/071,0,0.20009,0
+varied,cable,calibration,clean,good/223,0,0.17592,0
+varied,cable,calibration,clean,good/033,0,0.17781,0
+varied,cable,calibration,clean,good/152,0,0.17213,0
+varied,cable,calibration,clean,good/109,0,0.17504,0
+varied,cable,calibration,clean,good/099,0,0.2059,0
+varied,cable,calibration,clean,good/137,0,0.16138,0
+varied,cable,calibration,clean,good/032,0,0.18957,0
+varied,cable,calibration,clean,good/201,0,0.17702,0
+varied,cable,calibration,clean,good/142,0,0.15979,0
+varied,cable,calibration,clean,good/029,0,0.15222,0
+varied,cable,calibration,clean,good/209,0,0.16079,0
+varied,cable,calibration,clean,good/059,0,0.17192,0
+varied,cable,calibration,clean,good/132,0,0.17709,0
+varied,cable,calibration,clean,good/022,0,0.16053,0
+varied,cable,calibration,clean,good/128,0,0.19299,0
+varied,cable,calibration,clean,good/171,0,0.19864,0
+varied,cable,calibration,clean,good/195,0,0.18084,0
+varied,cable,calibration,clean,good/119,0,0.20171,0
+varied,cable,calibration,setup darker,good/170,0,0.18243,0
+varied,cable,calibration,setup darker,good/026,0,0.16204,0
+varied,cable,calibration,setup darker,good/094,0,0.18183,0
+varied,cable,calibration,setup darker,good/060,0,0.18606,0
+varied,cable,calibration,setup darker,good/049,0,0.15886,0
+varied,cable,calibration,setup darker,good/070,0,0.19698,0
+varied,cable,calibration,setup darker,good/040,0,0.23139,0
+varied,cable,calibration,setup darker,good/044,0,0.2123,0
+varied,cable,calibration,setup darker,good/169,0,0.17048,0
+varied,cable,calibration,setup darker,good/097,0,0.16556,0
+varied,cable,calibration,setup darker,good/051,0,0.19734,0
+varied,cable,calibration,setup darker,good/108,0,0.19398,0
+varied,cable,calibration,setup darker,good/076,0,0.17945,0
+varied,cable,calibration,setup darker,good/196,0,0.17031,0
+varied,cable,calibration,setup darker,good/214,0,0.16421,0
+varied,cable,calibration,setup darker,good/210,0,0.18615,0
+varied,cable,calibration,setup darker,good/127,0,0.18779,0
+varied,cable,calibration,setup darker,good/197,0,0.18715,0
+varied,cable,calibration,setup darker,good/185,0,0.18519,0
+varied,cable,calibration,setup darker,good/179,0,0.21942,0
+varied,cable,calibration,setup darker,good/135,0,0.19042,0
+varied,cable,calibration,setup darker,good/071,0,0.20152,0
+varied,cable,calibration,setup darker,good/223,0,0.17016,0
+varied,cable,calibration,setup darker,good/033,0,0.18225,0
+varied,cable,calibration,setup darker,good/152,0,0.16958,0
+varied,cable,calibration,setup darker,good/109,0,0.17535,0
+varied,cable,calibration,setup darker,good/099,0,0.20538,0
+varied,cable,calibration,setup darker,good/137,0,0.16157,0
+varied,cable,calibration,setup darker,good/032,0,0.19119,0
+varied,cable,calibration,setup darker,good/201,0,0.18364,0
+varied,cable,calibration,setup darker,good/142,0,0.1621,0
+varied,cable,calibration,setup darker,good/029,0,0.15218,0
+varied,cable,calibration,setup darker,good/209,0,0.1638,0
+varied,cable,calibration,setup darker,good/059,0,0.17122,0
+varied,cable,calibration,setup darker,good/132,0,0.17762,0
+varied,cable,calibration,setup darker,good/022,0,0.16426,0
+varied,cable,calibration,setup darker,good/128,0,0.19296,0
+varied,cable,calibration,setup darker,good/171,0,0.19481,0
+varied,cable,calibration,setup darker,good/195,0,0.17835,0
+varied,cable,calibration,setup darker,good/119,0,0.20587,0
+varied,cable,calibration,setup brighter,good/170,0,0.17852,0
+varied,cable,calibration,setup brighter,good/026,0,0.14916,0
+varied,cable,calibration,setup brighter,good/094,0,0.17869,0
+varied,cable,calibration,setup brighter,good/060,0,0.1861,0
+varied,cable,calibration,setup brighter,good/049,0,0.15883,0
+varied,cable,calibration,setup brighter,good/070,0,0.19573,0
+varied,cable,calibration,setup brighter,good/040,0,0.22733,0
+varied,cable,calibration,setup brighter,good/044,0,0.21339,0
+varied,cable,calibration,setup brighter,good/169,0,0.17256,0
+varied,cable,calibration,setup brighter,good/097,0,0.16754,0
+varied,cable,calibration,setup brighter,good/051,0,0.20075,0
+varied,cable,calibration,setup brighter,good/108,0,0.18772,0
+varied,cable,calibration,setup brighter,good/076,0,0.18021,0
+varied,cable,calibration,setup brighter,good/196,0,0.17817,0
+varied,cable,calibration,setup brighter,good/214,0,0.15778,0
+varied,cable,calibration,setup brighter,good/210,0,0.19023,0
+varied,cable,calibration,setup brighter,good/127,0,0.18479,0
+varied,cable,calibration,setup brighter,good/197,0,0.18239,0
+varied,cable,calibration,setup brighter,good/185,0,0.18688,0
+varied,cable,calibration,setup brighter,good/179,0,0.22102,0
+varied,cable,calibration,setup brighter,good/135,0,0.1933,0
+varied,cable,calibration,setup brighter,good/071,0,0.20068,0
+varied,cable,calibration,setup brighter,good/223,0,0.17736,0
+varied,cable,calibration,setup brighter,good/033,0,0.17387,0
+varied,cable,calibration,setup brighter,good/152,0,0.17499,0
+varied,cable,calibration,setup brighter,good/109,0,0.17748,0
+varied,cable,calibration,setup brighter,good/099,0,0.2002,0
+varied,cable,calibration,setup brighter,good/137,0,0.16237,0
+varied,cable,calibration,setup brighter,good/032,0,0.18453,0
+varied,cable,calibration,setup brighter,good/201,0,0.17775,0
+varied,cable,calibration,setup brighter,good/142,0,0.15799,0
+varied,cable,calibration,setup brighter,good/029,0,0.15353,0
+varied,cable,calibration,setup brighter,good/209,0,0.15883,0
+varied,cable,calibration,setup brighter,good/059,0,0.17106,0
+varied,cable,calibration,setup brighter,good/132,0,0.16949,0
+varied,cable,calibration,setup brighter,good/022,0,0.15518,0
+varied,cable,calibration,setup brighter,good/128,0,0.19477,0
+varied,cable,calibration,setup brighter,good/171,0,0.19546,0
+varied,cable,calibration,setup brighter,good/195,0,0.18295,0
+varied,cable,calibration,setup brighter,good/119,0,0.19689,0
+varied,cable,calibration,setup defocus,good/170,0,0.17949,0
+varied,cable,calibration,setup defocus,good/026,0,0.1549,0
+varied,cable,calibration,setup defocus,good/094,0,0.18596,0
+varied,cable,calibration,setup defocus,good/060,0,0.18562,0
+varied,cable,calibration,setup defocus,good/049,0,0.1745,0
+varied,cable,calibration,setup defocus,good/070,0,0.19967,0
+varied,cable,calibration,setup defocus,good/040,0,0.22098,0
+varied,cable,calibration,setup defocus,good/044,0,0.21267,0
+varied,cable,calibration,setup defocus,good/169,0,0.17129,0
+varied,cable,calibration,setup defocus,good/097,0,0.1741,0
+varied,cable,calibration,setup defocus,good/051,0,0.18744,0
+varied,cable,calibration,setup defocus,good/108,0,0.19374,0
+varied,cable,calibration,setup defocus,good/076,0,0.1752,0
+varied,cable,calibration,setup defocus,good/196,0,0.17052,0
+varied,cable,calibration,setup defocus,good/214,0,0.1611,0
+varied,cable,calibration,setup defocus,good/210,0,0.1962,0
+varied,cable,calibration,setup defocus,good/127,0,0.19182,0
+varied,cable,calibration,setup defocus,good/197,0,0.18402,0
+varied,cable,calibration,setup defocus,good/185,0,0.18448,0
+varied,cable,calibration,setup defocus,good/179,0,0.22188,0
+varied,cable,calibration,setup defocus,good/135,0,0.18921,0
+varied,cable,calibration,setup defocus,good/071,0,0.21414,0
+varied,cable,calibration,setup defocus,good/223,0,0.17039,0
+varied,cable,calibration,setup defocus,good/033,0,0.17658,0
+varied,cable,calibration,setup defocus,good/152,0,0.18116,0
+varied,cable,calibration,setup defocus,good/109,0,0.1734,0
+varied,cable,calibration,setup defocus,good/099,0,0.19614,0
+varied,cable,calibration,setup defocus,good/137,0,0.17479,0
+varied,cable,calibration,setup defocus,good/032,0,0.18491,0
+varied,cable,calibration,setup defocus,good/201,0,0.17879,0
+varied,cable,calibration,setup defocus,good/142,0,0.15442,0
+varied,cable,calibration,setup defocus,good/029,0,0.15691,0
+varied,cable,calibration,setup defocus,good/209,0,0.16998,0
+varied,cable,calibration,setup defocus,good/059,0,0.17181,0
+varied,cable,calibration,setup defocus,good/132,0,0.17359,0
+varied,cable,calibration,setup defocus,good/022,0,0.16661,0
+varied,cable,calibration,setup defocus,good/128,0,0.19843,0
+varied,cable,calibration,setup defocus,good/171,0,0.19509,0
+varied,cable,calibration,setup defocus,good/195,0,0.17247,0
+varied,cable,calibration,setup defocus,good/119,0,0.19883,0
+plain,cable,test,clean,good/000,0,0.19336,0
+plain,cable,test,clean,good/001,0,0.16183,0
+plain,cable,test,clean,good/002,0,0.19523,0
+plain,cable,test,clean,good/003,0,0.1599,0
+plain,cable,test,clean,good/004,0,0.17237,0
+plain,cable,test,clean,good/005,0,0.17982,0
+plain,cable,test,clean,good/006,0,0.18186,0
+plain,cable,test,clean,good/007,0,0.19198,0
+plain,cable,test,clean,good/008,0,0.16727,0
+plain,cable,test,clean,good/009,0,0.20397,0
+plain,cable,test,clean,good/010,0,0.19424,0
+plain,cable,test,clean,good/011,0,0.16928,0
+plain,cable,test,clean,good/012,0,0.18519,0
+plain,cable,test,clean,good/013,0,0.20007,0
+plain,cable,test,clean,good/014,0,0.16952,0
+plain,cable,test,clean,good/015,0,0.18891,0
+plain,cable,test,clean,good/016,0,0.1716,0
+plain,cable,test,clean,good/017,0,0.17132,0
+plain,cable,test,clean,good/018,0,0.1396,0
+plain,cable,test,clean,good/019,0,0.1852,0
+plain,cable,test,clean,good/020,0,0.16705,0
+plain,cable,test,clean,good/021,0,0.18003,0
+plain,cable,test,clean,good/022,0,0.15902,0
+plain,cable,test,clean,good/023,0,0.18192,0
+plain,cable,test,clean,good/024,0,0.17411,0
+plain,cable,test,clean,good/025,0,0.16528,0
+plain,cable,test,clean,good/026,0,0.18348,0
+plain,cable,test,clean,good/027,0,0.19079,0
+plain,cable,test,clean,good/028,0,0.19668,0
+plain,cable,test,clean,good/029,0,0.20907,0
+plain,cable,test,clean,good/030,0,0.17167,0
+plain,cable,test,clean,good/031,0,0.18731,0
+plain,cable,test,clean,good/032,0,0.17637,0
+plain,cable,test,clean,good/033,0,0.18622,0
+plain,cable,test,clean,good/034,0,0.20363,0
+plain,cable,test,clean,good/035,0,0.15991,0
+plain,cable,test,clean,good/036,0,0.17178,0
+plain,cable,test,clean,good/037,0,0.23441,0
+plain,cable,test,clean,good/038,0,0.24704,0
+plain,cable,test,clean,good/039,0,0.18931,0
+plain,cable,test,clean,good/040,0,0.16271,0
+plain,cable,test,clean,good/041,0,0.20422,0
+plain,cable,test,clean,good/042,0,0.16924,0
+plain,cable,test,clean,good/043,0,0.17969,0
+plain,cable,test,clean,good/044,0,0.16283,0
+plain,cable,test,clean,good/045,0,0.14813,0
+plain,cable,test,clean,good/046,0,0.15397,0
+plain,cable,test,clean,good/047,0,0.19211,0
+plain,cable,test,clean,good/048,0,0.15914,0
+plain,cable,test,clean,good/049,0,0.17813,0
+plain,cable,test,clean,good/050,0,0.16477,0
+plain,cable,test,clean,good/051,0,0.18907,0
+plain,cable,test,clean,good/052,0,0.15321,0
+plain,cable,test,clean,good/053,0,0.16636,0
+plain,cable,test,clean,good/054,0,0.19036,0
+plain,cable,test,clean,good/055,0,0.19049,0
+plain,cable,test,clean,good/056,0,0.15885,0
+plain,cable,test,clean,good/057,0,0.17,0
+plain,cable,test,clean,bent_wire/000,1,0.33915,0
+plain,cable,test,clean,bent_wire/001,1,0.39379,0
+plain,cable,test,clean,bent_wire/002,1,0.40903,0
+plain,cable,test,clean,bent_wire/003,1,0.4298,0
+plain,cable,test,clean,bent_wire/004,1,0.60568,0
+plain,cable,test,clean,bent_wire/005,1,0.48084,0
+plain,cable,test,clean,bent_wire/006,1,0.43315,0
+plain,cable,test,clean,bent_wire/007,1,0.47968,0
+plain,cable,test,clean,bent_wire/008,1,0.30643,0
+plain,cable,test,clean,bent_wire/009,1,0.48414,0
+plain,cable,test,clean,bent_wire/010,1,0.57573,0
+plain,cable,test,clean,bent_wire/011,1,0.52346,0
+plain,cable,test,clean,bent_wire/012,1,0.44742,0
+plain,cable,test,clean,cable_swap/000,1,0.19366,0
+plain,cable,test,clean,cable_swap/001,1,0.2012,0
+plain,cable,test,clean,cable_swap/002,1,0.21512,0
+plain,cable,test,clean,cable_swap/003,1,0.20993,0
+plain,cable,test,clean,cable_swap/004,1,0.20026,0
+plain,cable,test,clean,cable_swap/005,1,0.17777,0
+plain,cable,test,clean,cable_swap/006,1,0.17438,0
+plain,cable,test,clean,cable_swap/007,1,0.18138,0
+plain,cable,test,clean,cable_swap/008,1,0.21342,0
+plain,cable,test,clean,cable_swap/009,1,0.20326,0
+plain,cable,test,clean,cable_swap/010,1,0.1736,0
+plain,cable,test,clean,cable_swap/011,1,0.20208,0
+plain,cable,test,clean,combined/000,1,0.46274,0
+plain,cable,test,clean,combined/001,1,0.5055,0
+plain,cable,test,clean,combined/002,1,0.36533,0
+plain,cable,test,clean,combined/003,1,0.33444,0
+plain,cable,test,clean,combined/004,1,0.27813,0
+plain,cable,test,clean,combined/005,1,0.44206,0
+plain,cable,test,clean,combined/006,1,0.46183,0
+plain,cable,test,clean,combined/007,1,0.23171,0
+plain,cable,test,clean,combined/008,1,0.52859,0
+plain,cable,test,clean,combined/009,1,0.3593,0
+plain,cable,test,clean,combined/010,1,0.43672,0
+plain,cable,test,clean,cut_inner_insulation/000,1,0.35043,0
+plain,cable,test,clean,cut_inner_insulation/001,1,0.27956,0
+plain,cable,test,clean,cut_inner_insulation/002,1,0.28918,0
+plain,cable,test,clean,cut_inner_insulation/003,1,0.27967,0
+plain,cable,test,clean,cut_inner_insulation/004,1,0.40133,0
+plain,cable,test,clean,cut_inner_insulation/005,1,0.25084,0
+plain,cable,test,clean,cut_inner_insulation/006,1,0.31621,0
+plain,cable,test,clean,cut_inner_insulation/007,1,0.30428,0
+plain,cable,test,clean,cut_inner_insulation/008,1,0.27816,0
+plain,cable,test,clean,cut_inner_insulation/009,1,0.2795,0
+plain,cable,test,clean,cut_inner_insulation/010,1,0.2637,0
+plain,cable,test,clean,cut_inner_insulation/011,1,0.33185,0
+plain,cable,test,clean,cut_inner_insulation/012,1,0.42242,0
+plain,cable,test,clean,cut_inner_insulation/013,1,0.33744,0
+plain,cable,test,clean,cut_outer_insulation/000,1,0.36606,0
+plain,cable,test,clean,cut_outer_insulation/001,1,0.41011,0
+plain,cable,test,clean,cut_outer_insulation/002,1,0.33125,0
+plain,cable,test,clean,cut_outer_insulation/003,1,0.28148,0
+plain,cable,test,clean,cut_outer_insulation/004,1,0.24234,0
+plain,cable,test,clean,cut_outer_insulation/005,1,0.36586,0
+plain,cable,test,clean,cut_outer_insulation/006,1,0.35315,0
+plain,cable,test,clean,cut_outer_insulation/007,1,0.3386,0
+plain,cable,test,clean,cut_outer_insulation/008,1,0.25121,0
+plain,cable,test,clean,cut_outer_insulation/009,1,0.33011,0
+plain,cable,test,clean,missing_cable/000,1,0.50004,0
+plain,cable,test,clean,missing_cable/001,1,0.41935,0
+plain,cable,test,clean,missing_cable/002,1,0.47676,0
+plain,cable,test,clean,missing_cable/003,1,0.44806,0
+plain,cable,test,clean,missing_cable/004,1,0.47155,0
+plain,cable,test,clean,missing_cable/005,1,0.47713,0
+plain,cable,test,clean,missing_cable/006,1,0.6237,0
+plain,cable,test,clean,missing_cable/007,1,0.55992,0
+plain,cable,test,clean,missing_cable/008,1,0.46618,0
+plain,cable,test,clean,missing_cable/009,1,0.47222,0
+plain,cable,test,clean,missing_cable/010,1,0.48075,0
+plain,cable,test,clean,missing_cable/011,1,0.50933,0
+plain,cable,test,clean,missing_wire/000,1,0.2011,0
+plain,cable,test,clean,missing_wire/001,1,0.26598,0
+plain,cable,test,clean,missing_wire/002,1,0.23859,0
+plain,cable,test,clean,missing_wire/003,1,0.2751,0
+plain,cable,test,clean,missing_wire/004,1,0.27023,0
+plain,cable,test,clean,missing_wire/005,1,0.228,0
+plain,cable,test,clean,missing_wire/006,1,0.21434,0
+plain,cable,test,clean,missing_wire/007,1,0.21746,0
+plain,cable,test,clean,missing_wire/008,1,0.2282,0
+plain,cable,test,clean,missing_wire/009,1,0.30655,0
+plain,cable,test,clean,poke_insulation/000,1,0.33873,0
+plain,cable,test,clean,poke_insulation/001,1,0.41713,0
+plain,cable,test,clean,poke_insulation/002,1,0.26734,0
+plain,cable,test,clean,poke_insulation/003,1,0.48567,0
+plain,cable,test,clean,poke_insulation/004,1,0.32,0
+plain,cable,test,clean,poke_insulation/005,1,0.34175,0
+plain,cable,test,clean,poke_insulation/006,1,0.34444,0
+plain,cable,test,clean,poke_insulation/007,1,0.41521,0
+plain,cable,test,clean,poke_insulation/008,1,0.37353,0
+plain,cable,test,clean,poke_insulation/009,1,0.36544,0
+varied,cable,test,clean,good/000,0,0.19032,0
+varied,cable,test,clean,good/001,0,0.15621,0
+varied,cable,test,clean,good/002,0,0.20317,0
+varied,cable,test,clean,good/003,0,0.16466,0
+varied,cable,test,clean,good/004,0,0.17157,0
+varied,cable,test,clean,good/005,0,0.18761,0
+varied,cable,test,clean,good/006,0,0.1755,0
+varied,cable,test,clean,good/007,0,0.191,0
+varied,cable,test,clean,good/008,0,0.17436,0
+varied,cable,test,clean,good/009,0,0.19942,0
+varied,cable,test,clean,good/010,0,0.18364,0
+varied,cable,test,clean,good/011,0,0.16991,0
+varied,cable,test,clean,good/012,0,0.18262,0
+varied,cable,test,clean,good/013,0,0.20426,0
+varied,cable,test,clean,good/014,0,0.17585,0
+varied,cable,test,clean,good/015,0,0.18364,0
+varied,cable,test,clean,good/016,0,0.18317,0
+varied,cable,test,clean,good/017,0,0.18005,0
+varied,cable,test,clean,good/018,0,0.14096,0
+varied,cable,test,clean,good/019,0,0.18352,0
+varied,cable,test,clean,good/020,0,0.16244,0
+varied,cable,test,clean,good/021,0,0.1828,0
+varied,cable,test,clean,good/022,0,0.16869,0
+varied,cable,test,clean,good/023,0,0.17931,0
+varied,cable,test,clean,good/024,0,0.16674,0
+varied,cable,test,clean,good/025,0,0.17295,0
+varied,cable,test,clean,good/026,0,0.18111,0
+varied,cable,test,clean,good/027,0,0.18371,0
+varied,cable,test,clean,good/028,0,0.19815,0
+varied,cable,test,clean,good/029,0,0.21569,0
+varied,cable,test,clean,good/030,0,0.17311,0
+varied,cable,test,clean,good/031,0,0.18402,0
+varied,cable,test,clean,good/032,0,0.17132,0
+varied,cable,test,clean,good/033,0,0.19278,0
+varied,cable,test,clean,good/034,0,0.18295,0
+varied,cable,test,clean,good/035,0,0.16347,0
+varied,cable,test,clean,good/036,0,0.17058,0
+varied,cable,test,clean,good/037,0,0.22205,0
+varied,cable,test,clean,good/038,0,0.2144,0
+varied,cable,test,clean,good/039,0,0.19293,0
+varied,cable,test,clean,good/040,0,0.17249,0
+varied,cable,test,clean,good/041,0,0.19901,0
+varied,cable,test,clean,good/042,0,0.16746,0
+varied,cable,test,clean,good/043,0,0.19447,0
+varied,cable,test,clean,good/044,0,0.1723,0
+varied,cable,test,clean,good/045,0,0.13438,0
+varied,cable,test,clean,good/046,0,0.15802,0
+varied,cable,test,clean,good/047,0,0.19947,0
+varied,cable,test,clean,good/048,0,0.16509,0
+varied,cable,test,clean,good/049,0,0.17852,0
+varied,cable,test,clean,good/050,0,0.18084,0
+varied,cable,test,clean,good/051,0,0.19357,0
+varied,cable,test,clean,good/052,0,0.15575,0
+varied,cable,test,clean,good/053,0,0.16516,0
+varied,cable,test,clean,good/054,0,0.19076,0
+varied,cable,test,clean,good/055,0,0.19015,0
+varied,cable,test,clean,good/056,0,0.18272,0
+varied,cable,test,clean,good/057,0,0.18296,0
+varied,cable,test,clean,bent_wire/000,1,0.31967,0
+varied,cable,test,clean,bent_wire/001,1,0.35308,0
+varied,cable,test,clean,bent_wire/002,1,0.41251,0
+varied,cable,test,clean,bent_wire/003,1,0.43715,0
+varied,cable,test,clean,bent_wire/004,1,0.59903,0
+varied,cable,test,clean,bent_wire/005,1,0.46503,0
+varied,cable,test,clean,bent_wire/006,1,0.43349,0
+varied,cable,test,clean,bent_wire/007,1,0.47384,0
+varied,cable,test,clean,bent_wire/008,1,0.30569,0
+varied,cable,test,clean,bent_wire/009,1,0.49387,0
+varied,cable,test,clean,bent_wire/010,1,0.5745,0
+varied,cable,test,clean,bent_wire/011,1,0.51388,0
+varied,cable,test,clean,bent_wire/012,1,0.4396,0
+varied,cable,test,clean,cable_swap/000,1,0.20493,0
+varied,cable,test,clean,cable_swap/001,1,0.21285,0
+varied,cable,test,clean,cable_swap/002,1,0.21872,0
+varied,cable,test,clean,cable_swap/003,1,0.22517,0
+varied,cable,test,clean,cable_swap/004,1,0.20583,0
+varied,cable,test,clean,cable_swap/005,1,0.17821,0
+varied,cable,test,clean,cable_swap/006,1,0.1851,0
+varied,cable,test,clean,cable_swap/007,1,0.18653,0
+varied,cable,test,clean,cable_swap/008,1,0.21598,0
+varied,cable,test,clean,cable_swap/009,1,0.19717,0
+varied,cable,test,clean,cable_swap/010,1,0.17388,0
+varied,cable,test,clean,cable_swap/011,1,0.19965,0
+varied,cable,test,clean,combined/000,1,0.4474,0
+varied,cable,test,clean,combined/001,1,0.49388,0
+varied,cable,test,clean,combined/002,1,0.37005,0
+varied,cable,test,clean,combined/003,1,0.35835,0
+varied,cable,test,clean,combined/004,1,0.27888,0
+varied,cable,test,clean,combined/005,1,0.44785,0
+varied,cable,test,clean,combined/006,1,0.46964,0
+varied,cable,test,clean,combined/007,1,0.24119,0
+varied,cable,test,clean,combined/008,1,0.52047,0
+varied,cable,test,clean,combined/009,1,0.36417,0
+varied,cable,test,clean,combined/010,1,0.43471,0
+varied,cable,test,clean,cut_inner_insulation/000,1,0.34253,0
+varied,cable,test,clean,cut_inner_insulation/001,1,0.27725,0
+varied,cable,test,clean,cut_inner_insulation/002,1,0.2896,0
+varied,cable,test,clean,cut_inner_insulation/003,1,0.29606,0
+varied,cable,test,clean,cut_inner_insulation/004,1,0.38664,0
+varied,cable,test,clean,cut_inner_insulation/005,1,0.25003,0
+varied,cable,test,clean,cut_inner_insulation/006,1,0.3211,0
+varied,cable,test,clean,cut_inner_insulation/007,1,0.30277,0
+varied,cable,test,clean,cut_inner_insulation/008,1,0.27234,0
+varied,cable,test,clean,cut_inner_insulation/009,1,0.28101,0
+varied,cable,test,clean,cut_inner_insulation/010,1,0.26321,0
+varied,cable,test,clean,cut_inner_insulation/011,1,0.3335,0
+varied,cable,test,clean,cut_inner_insulation/012,1,0.41209,0
+varied,cable,test,clean,cut_inner_insulation/013,1,0.3289,0
+varied,cable,test,clean,cut_outer_insulation/000,1,0.36805,0
+varied,cable,test,clean,cut_outer_insulation/001,1,0.40928,0
+varied,cable,test,clean,cut_outer_insulation/002,1,0.30885,0
+varied,cable,test,clean,cut_outer_insulation/003,1,0.29257,0
+varied,cable,test,clean,cut_outer_insulation/004,1,0.24558,0
+varied,cable,test,clean,cut_outer_insulation/005,1,0.34277,0
+varied,cable,test,clean,cut_outer_insulation/006,1,0.34824,0
+varied,cable,test,clean,cut_outer_insulation/007,1,0.31392,0
+varied,cable,test,clean,cut_outer_insulation/008,1,0.2538,0
+varied,cable,test,clean,cut_outer_insulation/009,1,0.31482,0
+varied,cable,test,clean,missing_cable/000,1,0.50657,0
+varied,cable,test,clean,missing_cable/001,1,0.41619,0
+varied,cable,test,clean,missing_cable/002,1,0.47421,0
+varied,cable,test,clean,missing_cable/003,1,0.46864,0
+varied,cable,test,clean,missing_cable/004,1,0.4853,0
+varied,cable,test,clean,missing_cable/005,1,0.49072,0
+varied,cable,test,clean,missing_cable/006,1,0.62782,0
+varied,cable,test,clean,missing_cable/007,1,0.5546,0
+varied,cable,test,clean,missing_cable/008,1,0.48891,0
+varied,cable,test,clean,missing_cable/009,1,0.48309,0
+varied,cable,test,clean,missing_cable/010,1,0.48076,0
+varied,cable,test,clean,missing_cable/011,1,0.52473,0
+varied,cable,test,clean,missing_wire/000,1,0.20941,0
+varied,cable,test,clean,missing_wire/001,1,0.28236,0
+varied,cable,test,clean,missing_wire/002,1,0.25347,0
+varied,cable,test,clean,missing_wire/003,1,0.30805,0
+varied,cable,test,clean,missing_wire/004,1,0.32789,0
+varied,cable,test,clean,missing_wire/005,1,0.23734,0
+varied,cable,test,clean,missing_wire/006,1,0.22976,0
+varied,cable,test,clean,missing_wire/007,1,0.24491,0
+varied,cable,test,clean,missing_wire/008,1,0.26078,0
+varied,cable,test,clean,missing_wire/009,1,0.32686,0
+varied,cable,test,clean,poke_insulation/000,1,0.3287,0
+varied,cable,test,clean,poke_insulation/001,1,0.43228,0
+varied,cable,test,clean,poke_insulation/002,1,0.28776,0
+varied,cable,test,clean,poke_insulation/003,1,0.50912,0
+varied,cable,test,clean,poke_insulation/004,1,0.30933,0
+varied,cable,test,clean,poke_insulation/005,1,0.3304,0
+varied,cable,test,clean,poke_insulation/006,1,0.35638,0
+varied,cable,test,clean,poke_insulation/007,1,0.41249,0
+varied,cable,test,clean,poke_insulation/008,1,0.36847,0
+varied,cable,test,clean,poke_insulation/009,1,0.35459,0
+plain,cable,test,brighter,good/000,0,0.20092,0
+plain,cable,test,brighter,good/001,0,0.17179,0
+plain,cable,test,brighter,good/003,0,0.16338,0
+plain,cable,test,brighter,good/005,0,0.1838,0
+plain,cable,test,brighter,good/007,0,0.19899,0
+plain,cable,test,brighter,good/009,0,0.19655,0
+plain,cable,test,brighter,good/011,0,0.16938,0
+plain,cable,test,brighter,good/013,0,0.1968,0
+plain,cable,test,brighter,good/015,0,0.18851,0
+plain,cable,test,brighter,good/017,0,0.17659,0
+plain,cable,test,brighter,good/019,0,0.19955,0
+plain,cable,test,brighter,good/021,0,0.19695,0
+plain,cable,test,brighter,good/023,0,0.17692,0
+plain,cable,test,brighter,good/025,0,0.1618,0
+plain,cable,test,brighter,good/027,0,0.18643,0
+plain,cable,test,brighter,good/029,0,0.20885,0
+plain,cable,test,brighter,good/031,0,0.19235,0
+plain,cable,test,brighter,good/033,0,0.19094,0
+plain,cable,test,brighter,good/035,0,0.16503,0
+plain,cable,test,brighter,good/037,0,0.2326,0
+plain,cable,test,brighter,good/039,0,0.18567,0
+plain,cable,test,brighter,good/041,0,0.19921,0
+plain,cable,test,brighter,good/043,0,0.19065,0
+plain,cable,test,brighter,good/045,0,0.16398,0
+plain,cable,test,brighter,good/047,0,0.19044,0
+plain,cable,test,brighter,good/049,0,0.17721,0
+plain,cable,test,brighter,good/051,0,0.18771,0
+plain,cable,test,brighter,good/053,0,0.16756,0
+plain,cable,test,brighter,good/055,0,0.18167,0
+plain,cable,test,brighter,good/057,0,0.16166,0
+plain,cable,test,brighter,bent_wire/000,1,0.36858,0
+plain,cable,test,brighter,bent_wire/003,1,0.42684,0
+plain,cable,test,brighter,bent_wire/006,1,0.42976,0
+plain,cable,test,brighter,bent_wire/009,1,0.48322,0
+plain,cable,test,brighter,bent_wire/012,1,0.4604,0
+plain,cable,test,brighter,cable_swap/002,1,0.20064,0
+plain,cable,test,brighter,cable_swap/005,1,0.20143,0
+plain,cable,test,brighter,cable_swap/008,1,0.21818,0
+plain,cable,test,brighter,combined/000,1,0.46348,0
+plain,cable,test,brighter,combined/003,1,0.33819,0
+plain,cable,test,brighter,combined/006,1,0.45889,0
+plain,cable,test,brighter,combined/009,1,0.36319,0
+plain,cable,test,brighter,cut_inner_insulation/001,1,0.28873,0
+plain,cable,test,brighter,cut_inner_insulation/004,1,0.40527,0
+plain,cable,test,brighter,cut_inner_insulation/007,1,0.3045,0
+plain,cable,test,brighter,cut_inner_insulation/011,1,0.3337,0
+plain,cable,test,brighter,cut_outer_insulation/000,1,0.36923,0
+plain,cable,test,brighter,cut_outer_insulation/003,1,0.3259,0
+plain,cable,test,brighter,cut_outer_insulation/006,1,0.34594,0
+plain,cable,test,brighter,cut_outer_insulation/009,1,0.34227,0
+plain,cable,test,brighter,missing_cable/002,1,0.48443,0
+plain,cable,test,brighter,missing_cable/005,1,0.47854,0
+plain,cable,test,brighter,missing_cable/009,1,0.46565,0
+plain,cable,test,brighter,missing_wire/000,1,0.20452,0
+plain,cable,test,brighter,missing_wire/003,1,0.27884,0
+plain,cable,test,brighter,missing_wire/006,1,0.213,0
+plain,cable,test,brighter,missing_wire/009,1,0.31885,0
+plain,cable,test,brighter,poke_insulation/002,1,0.27585,0
+plain,cable,test,brighter,poke_insulation/005,1,0.3688,0
+plain,cable,test,brighter,poke_insulation/009,1,0.41496,0
+varied,cable,test,brighter,good/000,0,0.20092,0
+varied,cable,test,brighter,good/001,0,0.15941,0
+varied,cable,test,brighter,good/003,0,0.15804,0
+varied,cable,test,brighter,good/005,0,0.19122,0
+varied,cable,test,brighter,good/007,0,0.19143,0
+varied,cable,test,brighter,good/009,0,0.19624,0
+varied,cable,test,brighter,good/011,0,0.17579,0
+varied,cable,test,brighter,good/013,0,0.19944,0
+varied,cable,test,brighter,good/015,0,0.18114,0
+varied,cable,test,brighter,good/017,0,0.18487,0
+varied,cable,test,brighter,good/019,0,0.18783,0
+varied,cable,test,brighter,good/021,0,0.20065,0
+varied,cable,test,brighter,good/023,0,0.16,0
+varied,cable,test,brighter,good/025,0,0.15926,0
+varied,cable,test,brighter,good/027,0,0.18881,0
+varied,cable,test,brighter,good/029,0,0.21501,0
+varied,cable,test,brighter,good/031,0,0.18308,0
+varied,cable,test,brighter,good/033,0,0.18909,0
+varied,cable,test,brighter,good/035,0,0.17389,0
+varied,cable,test,brighter,good/037,0,0.21928,0
+varied,cable,test,brighter,good/039,0,0.19464,0
+varied,cable,test,brighter,good/041,0,0.19797,0
+varied,cable,test,brighter,good/043,0,0.18173,0
+varied,cable,test,brighter,good/045,0,0.14337,0
+varied,cable,test,brighter,good/047,0,0.20224,0
+varied,cable,test,brighter,good/049,0,0.18065,0
+varied,cable,test,brighter,good/051,0,0.19458,0
+varied,cable,test,brighter,good/053,0,0.16762,0
+varied,cable,test,brighter,good/055,0,0.18588,0
+varied,cable,test,brighter,good/057,0,0.17366,0
+varied,cable,test,brighter,bent_wire/000,1,0.35229,0
+varied,cable,test,brighter,bent_wire/003,1,0.43407,0
+varied,cable,test,brighter,bent_wire/006,1,0.42845,0
+varied,cable,test,brighter,bent_wire/009,1,0.49307,0
+varied,cable,test,brighter,bent_wire/012,1,0.45331,0
+varied,cable,test,brighter,cable_swap/002,1,0.20542,0
+varied,cable,test,brighter,cable_swap/005,1,0.19304,0
+varied,cable,test,brighter,cable_swap/008,1,0.22136,0
+varied,cable,test,brighter,combined/000,1,0.45223,0
+varied,cable,test,brighter,combined/003,1,0.3684,0
+varied,cable,test,brighter,combined/006,1,0.45862,0
+varied,cable,test,brighter,combined/009,1,0.3658,0
+varied,cable,test,brighter,cut_inner_insulation/001,1,0.28223,0
+varied,cable,test,brighter,cut_inner_insulation/004,1,0.391,0
+varied,cable,test,brighter,cut_inner_insulation/007,1,0.30202,0
+varied,cable,test,brighter,cut_inner_insulation/011,1,0.33409,0
+varied,cable,test,brighter,cut_outer_insulation/000,1,0.37249,0
+varied,cable,test,brighter,cut_outer_insulation/003,1,0.32586,0
+varied,cable,test,brighter,cut_outer_insulation/006,1,0.34195,0
+varied,cable,test,brighter,cut_outer_insulation/009,1,0.3203,0
+varied,cable,test,brighter,missing_cable/002,1,0.48464,0
+varied,cable,test,brighter,missing_cable/005,1,0.49287,0
+varied,cable,test,brighter,missing_cable/009,1,0.47985,0
+varied,cable,test,brighter,missing_wire/000,1,0.21908,0
+varied,cable,test,brighter,missing_wire/003,1,0.31007,0
+varied,cable,test,brighter,missing_wire/006,1,0.22693,0
+varied,cable,test,brighter,missing_wire/009,1,0.33923,0
+varied,cable,test,brighter,poke_insulation/002,1,0.30168,0
+varied,cable,test,brighter,poke_insulation/005,1,0.36101,0
+varied,cable,test,brighter,poke_insulation/009,1,0.40511,0
+plain,cable,test,camera moved,good/000,0,0.26847,0
+plain,cable,test,camera moved,good/001,0,0.42,0
+plain,cable,test,camera moved,good/003,0,0.49193,0
+plain,cable,test,camera moved,good/005,0,0.3349,0
+plain,cable,test,camera moved,good/007,0,0.21598,0
+plain,cable,test,camera moved,good/009,0,0.2761,0
+plain,cable,test,camera moved,good/011,0,0.33626,0
+plain,cable,test,camera moved,good/013,0,0.20099,0
+plain,cable,test,camera moved,good/015,0,0.48879,0
+plain,cable,test,camera moved,good/017,0,0.28588,0
+plain,cable,test,camera moved,good/019,0,0.26588,0
+plain,cable,test,camera moved,good/021,0,0.24596,0
+plain,cable,test,camera moved,good/023,0,0.43589,0
+plain,cable,test,camera moved,good/025,0,0.37782,0
+plain,cable,test,camera moved,good/027,0,0.28764,0
+plain,cable,test,camera moved,good/029,0,0.21824,0
+plain,cable,test,camera moved,good/031,0,0.4888,0
+plain,cable,test,camera moved,good/033,0,0.3078,0
+plain,cable,test,camera moved,good/035,0,0.40937,0
+plain,cable,test,camera moved,good/037,0,0.2509,0
+plain,cable,test,camera moved,good/039,0,0.44582,0
+plain,cable,test,camera moved,good/041,0,0.4636,0
+plain,cable,test,camera moved,good/043,0,0.23813,0
+plain,cable,test,camera moved,good/045,0,0.31425,0
+plain,cable,test,camera moved,good/047,0,0.27891,0
+plain,cable,test,camera moved,good/049,0,0.24127,0
+plain,cable,test,camera moved,good/051,0,0.27777,0
+plain,cable,test,camera moved,good/053,0,0.25724,0
+plain,cable,test,camera moved,good/055,0,0.39455,0
+plain,cable,test,camera moved,good/057,0,0.4517,0
+plain,cable,test,camera moved,bent_wire/000,1,0.35966,0
+plain,cable,test,camera moved,bent_wire/003,1,0.4357,0
+plain,cable,test,camera moved,bent_wire/006,1,0.42529,0
+plain,cable,test,camera moved,bent_wire/009,1,0.47829,0
+plain,cable,test,camera moved,bent_wire/012,1,0.46622,0
+plain,cable,test,camera moved,cable_swap/002,1,0.30255,0
+plain,cable,test,camera moved,cable_swap/005,1,0.42944,0
+plain,cable,test,camera moved,cable_swap/008,1,0.32382,0
+plain,cable,test,camera moved,combined/000,1,0.47935,0
+plain,cable,test,camera moved,combined/003,1,0.32875,0
+plain,cable,test,camera moved,combined/006,1,0.47647,0
+plain,cable,test,camera moved,combined/009,1,0.3312,0
+plain,cable,test,camera moved,cut_inner_insulation/001,1,0.31526,0
+plain,cable,test,camera moved,cut_inner_insulation/004,1,0.41408,0
+plain,cable,test,camera moved,cut_inner_insulation/007,1,0.30809,0
+plain,cable,test,camera moved,cut_inner_insulation/011,1,0.40998,0
+plain,cable,test,camera moved,cut_outer_insulation/000,1,0.41741,0
+plain,cable,test,camera moved,cut_outer_insulation/003,1,0.39321,0
+plain,cable,test,camera moved,cut_outer_insulation/006,1,0.4414,0
+plain,cable,test,camera moved,cut_outer_insulation/009,1,0.45331,0
+plain,cable,test,camera moved,missing_cable/002,1,0.47789,0
+plain,cable,test,camera moved,missing_cable/005,1,0.48481,0
+plain,cable,test,camera moved,missing_cable/009,1,0.48561,0
+plain,cable,test,camera moved,missing_wire/000,1,0.24847,0
+plain,cable,test,camera moved,missing_wire/003,1,0.37689,0
+plain,cable,test,camera moved,missing_wire/006,1,0.39266,0
+plain,cable,test,camera moved,missing_wire/009,1,0.42658,0
+plain,cable,test,camera moved,poke_insulation/002,1,0.34746,0
+plain,cable,test,camera moved,poke_insulation/005,1,0.35414,0
+plain,cable,test,camera moved,poke_insulation/009,1,0.42231,0
+varied,cable,test,camera moved,good/000,0,0.27234,0
+varied,cable,test,camera moved,good/001,0,0.41544,0
+varied,cable,test,camera moved,good/003,0,0.49061,0
+varied,cable,test,camera moved,good/005,0,0.33648,0
+varied,cable,test,camera moved,good/007,0,0.21468,0
+varied,cable,test,camera moved,good/009,0,0.27237,0
+varied,cable,test,camera moved,good/011,0,0.34185,0
+varied,cable,test,camera moved,good/013,0,0.20712,0
+varied,cable,test,camera moved,good/015,0,0.48646,0
+varied,cable,test,camera moved,good/017,0,0.29323,0
+varied,cable,test,camera moved,good/019,0,0.26771,0
+varied,cable,test,camera moved,good/021,0,0.26137,0
+varied,cable,test,camera moved,good/023,0,0.44809,0
+varied,cable,test,camera moved,good/025,0,0.37519,0
+varied,cable,test,camera moved,good/027,0,0.28544,0
+varied,cable,test,camera moved,good/029,0,0.22474,0
+varied,cable,test,camera moved,good/031,0,0.48892,0
+varied,cable,test,camera moved,good/033,0,0.31211,0
+varied,cable,test,camera moved,good/035,0,0.41162,0
+varied,cable,test,camera moved,good/037,0,0.24625,0
+varied,cable,test,camera moved,good/039,0,0.44013,0
+varied,cable,test,camera moved,good/041,0,0.45025,0
+varied,cable,test,camera moved,good/043,0,0.23935,0
+varied,cable,test,camera moved,good/045,0,0.31008,0
+varied,cable,test,camera moved,good/047,0,0.29049,0
+varied,cable,test,camera moved,good/049,0,0.24709,0
+varied,cable,test,camera moved,good/051,0,0.27965,0
+varied,cable,test,camera moved,good/053,0,0.2531,0
+varied,cable,test,camera moved,good/055,0,0.38758,0
+varied,cable,test,camera moved,good/057,0,0.45104,0
+varied,cable,test,camera moved,bent_wire/000,1,0.35186,0
+varied,cable,test,camera moved,bent_wire/003,1,0.44398,0
+varied,cable,test,camera moved,bent_wire/006,1,0.42456,0
+varied,cable,test,camera moved,bent_wire/009,1,0.48211,0
+varied,cable,test,camera moved,bent_wire/012,1,0.46633,0
+varied,cable,test,camera moved,cable_swap/002,1,0.30336,0
+varied,cable,test,camera moved,cable_swap/005,1,0.42585,0
+varied,cable,test,camera moved,cable_swap/008,1,0.32817,0
+varied,cable,test,camera moved,combined/000,1,0.46205,0
+varied,cable,test,camera moved,combined/003,1,0.3512,0
+varied,cable,test,camera moved,combined/006,1,0.4926,0
+varied,cable,test,camera moved,combined/009,1,0.33853,0
+varied,cable,test,camera moved,cut_inner_insulation/001,1,0.3246,0
+varied,cable,test,camera moved,cut_inner_insulation/004,1,0.40084,0
+varied,cable,test,camera moved,cut_inner_insulation/007,1,0.30288,0
+varied,cable,test,camera moved,cut_inner_insulation/011,1,0.41432,0
+varied,cable,test,camera moved,cut_outer_insulation/000,1,0.40985,0
+varied,cable,test,camera moved,cut_outer_insulation/003,1,0.39169,0
+varied,cable,test,camera moved,cut_outer_insulation/006,1,0.43537,0
+varied,cable,test,camera moved,cut_outer_insulation/009,1,0.45189,0
+varied,cable,test,camera moved,missing_cable/002,1,0.46505,0
+varied,cable,test,camera moved,missing_cable/005,1,0.49867,0
+varied,cable,test,camera moved,missing_cable/009,1,0.48953,0
+varied,cable,test,camera moved,missing_wire/000,1,0.24005,0
+varied,cable,test,camera moved,missing_wire/003,1,0.38172,0
+varied,cable,test,camera moved,missing_wire/006,1,0.39741,0
+varied,cable,test,camera moved,missing_wire/009,1,0.42846,0
+varied,cable,test,camera moved,poke_insulation/002,1,0.3721,0
+varied,cable,test,camera moved,poke_insulation/005,1,0.34979,0
+varied,cable,test,camera moved,poke_insulation/009,1,0.40856,0

@@ -1,0 +1,641 @@
+setup,part,role,condition,image,defect,score,refused
+plain,transistor,calibration,clean,good/128,0,0.16476,0
+plain,transistor,calibration,clean,good/058,0,0.13725,0
+plain,transistor,calibration,clean,good/068,0,0.12572,0
+plain,transistor,calibration,clean,good/161,0,0.18713,0
+plain,transistor,calibration,clean,good/093,0,0.13884,0
+plain,transistor,calibration,clean,good/094,0,0.15244,0
+plain,transistor,calibration,clean,good/205,0,0.14957,0
+plain,transistor,calibration,clean,good/109,0,0.15762,0
+plain,transistor,calibration,clean,good/088,0,0.15378,0
+plain,transistor,calibration,clean,good/146,0,0.12129,0
+plain,transistor,calibration,clean,good/017,0,0.13191,0
+plain,transistor,calibration,clean,good/162,0,0.15212,0
+plain,transistor,calibration,clean,good/199,0,0.13315,0
+plain,transistor,calibration,clean,good/201,0,0.11903,0
+plain,transistor,calibration,clean,good/152,0,0.13051,0
+plain,transistor,calibration,clean,good/026,0,0.12194,0
+plain,transistor,calibration,clean,good/097,0,0.14725,0
+plain,transistor,calibration,clean,good/046,0,0.11564,0
+plain,transistor,calibration,clean,good/191,0,0.13499,0
+plain,transistor,calibration,clean,good/049,0,0.16015,0
+plain,transistor,calibration,clean,good/121,0,0.12716,0
+plain,transistor,calibration,clean,good/137,0,0.19633,0
+plain,transistor,calibration,clean,good/135,0,0.11765,0
+plain,transistor,calibration,clean,good/032,0,0.12153,0
+plain,transistor,calibration,clean,good/044,0,0.12446,0
+plain,transistor,calibration,clean,good/123,0,0.1434,0
+plain,transistor,calibration,clean,good/029,0,0.14479,0
+plain,transistor,calibration,clean,good/118,0,0.12714,0
+plain,transistor,calibration,clean,good/187,0,0.12199,0
+plain,transistor,calibration,clean,good/190,0,0.11559,0
+plain,transistor,calibration,clean,good/095,0,0.16245,0
+plain,transistor,calibration,clean,good/040,0,0.15135,0
+plain,transistor,calibration,clean,good/022,0,0.1251,0
+plain,transistor,calibration,clean,good/115,0,0.13903,0
+plain,transistor,calibration,clean,good/171,0,0.15646,0
+plain,transistor,calibration,clean,good/172,0,0.1247,0
+plain,transistor,calibration,clean,good/148,0,0.14791,0
+plain,transistor,calibration,clean,good/117,0,0.14361,0
+plain,transistor,calibration,clean,good/006,0,0.13343,0
+plain,transistor,calibration,clean,good/039,0,0.1395,0
+varied,transistor,calibration,clean,good/128,0,0.16221,0
+varied,transistor,calibration,clean,good/058,0,0.13688,0
+varied,transistor,calibration,clean,good/068,0,0.13157,0
+varied,transistor,calibration,clean,good/161,0,0.19032,0
+varied,transistor,calibration,clean,good/093,0,0.14004,0
+varied,transistor,calibration,clean,good/094,0,0.15673,0
+varied,transistor,calibration,clean,good/205,0,0.14924,0
+varied,transistor,calibration,clean,good/109,0,0.1575,0
+varied,transistor,calibration,clean,good/088,0,0.15305,0
+varied,transistor,calibration,clean,good/146,0,0.12515,0
+varied,transistor,calibration,clean,good/017,0,0.13982,0
+varied,transistor,calibration,clean,good/162,0,0.16512,0
+varied,transistor,calibration,clean,good/199,0,0.13856,0
+varied,transistor,calibration,clean,good/201,0,0.12276,0
+varied,transistor,calibration,clean,good/152,0,0.13527,0
+varied,transistor,calibration,clean,good/026,0,0.12673,0
+varied,transistor,calibration,clean,good/097,0,0.15533,0
+varied,transistor,calibration,clean,good/046,0,0.12406,0
+varied,transistor,calibration,clean,good/191,0,0.13398,0
+varied,transistor,calibration,clean,good/049,0,0.16487,0
+varied,transistor,calibration,clean,good/121,0,0.13027,0
+varied,transistor,calibration,clean,good/137,0,0.19792,0
+varied,transistor,calibration,clean,good/135,0,0.12058,0
+varied,transistor,calibration,clean,good/032,0,0.12113,0
+varied,transistor,calibration,clean,good/044,0,0.13236,0
+varied,transistor,calibration,clean,good/123,0,0.1455,0
+varied,transistor,calibration,clean,good/029,0,0.15467,0
+varied,transistor,calibration,clean,good/118,0,0.13424,0
+varied,transistor,calibration,clean,good/187,0,0.13294,0
+varied,transistor,calibration,clean,good/190,0,0.12026,0
+varied,transistor,calibration,clean,good/095,0,0.16714,0
+varied,transistor,calibration,clean,good/040,0,0.14755,0
+varied,transistor,calibration,clean,good/022,0,0.13303,0
+varied,transistor,calibration,clean,good/115,0,0.14,0
+varied,transistor,calibration,clean,good/171,0,0.16349,0
+varied,transistor,calibration,clean,good/172,0,0.12303,0
+varied,transistor,calibration,clean,good/148,0,0.14917,0
+varied,transistor,calibration,clean,good/117,0,0.13972,0
+varied,transistor,calibration,clean,good/006,0,0.1366,0
+varied,transistor,calibration,clean,good/039,0,0.13678,0
+varied,transistor,calibration,setup darker,good/128,0,0.16054,0
+varied,transistor,calibration,setup darker,good/058,0,0.13844,0
+varied,transistor,calibration,setup darker,good/068,0,0.13039,0
+varied,transistor,calibration,setup darker,good/161,0,0.19249,0
+varied,transistor,calibration,setup darker,good/093,0,0.13784,0
+varied,transistor,calibration,setup darker,good/094,0,0.15679,0
+varied,transistor,calibration,setup darker,good/205,0,0.14898,0
+varied,transistor,calibration,setup darker,good/109,0,0.15774,0
+varied,transistor,calibration,setup darker,good/088,0,0.15344,0
+varied,transistor,calibration,setup darker,good/146,0,0.12721,0
+varied,transistor,calibration,setup darker,good/017,0,0.14016,0
+varied,transistor,calibration,setup darker,good/162,0,0.16648,0
+varied,transistor,calibration,setup darker,good/199,0,0.13841,0
+varied,transistor,calibration,setup darker,good/201,0,0.12401,0
+varied,transistor,calibration,setup darker,good/152,0,0.13218,0
+varied,transistor,calibration,setup darker,good/026,0,0.12832,0
+varied,transistor,calibration,setup darker,good/097,0,0.16569,0
+varied,transistor,calibration,setup darker,good/046,0,0.12692,0
+varied,transistor,calibration,setup darker,good/191,0,0.13424,0
+varied,transistor,calibration,setup darker,good/049,0,0.16329,0
+varied,transistor,calibration,setup darker,good/121,0,0.12958,0
+varied,transistor,calibration,setup darker,good/137,0,0.19637,0
+varied,transistor,calibration,setup darker,good/135,0,0.12261,0
+varied,transistor,calibration,setup darker,good/032,0,0.1225,0
+varied,transistor,calibration,setup darker,good/044,0,0.13256,0
+varied,transistor,calibration,setup darker,good/123,0,0.14571,0
+varied,transistor,calibration,setup darker,good/029,0,0.15536,0
+varied,transistor,calibration,setup darker,good/118,0,0.13316,0
+varied,transistor,calibration,setup darker,good/187,0,0.13176,0
+varied,transistor,calibration,setup darker,good/190,0,0.12347,0
+varied,transistor,calibration,setup darker,good/095,0,0.24568,0
+varied,transistor,calibration,setup darker,good/040,0,0.14603,0
+varied,transistor,calibration,setup darker,good/022,0,0.13089,0
+varied,transistor,calibration,setup darker,good/115,0,0.13787,0
+varied,transistor,calibration,setup darker,good/171,0,0.16391,0
+varied,transistor,calibration,setup darker,good/172,0,0.12693,0
+varied,transistor,calibration,setup darker,good/148,0,0.17524,0
+varied,transistor,calibration,setup darker,good/117,0,0.14051,0
+varied,transistor,calibration,setup darker,good/006,0,0.13517,0
+varied,transistor,calibration,setup darker,good/039,0,0.13705,0
+varied,transistor,calibration,setup brighter,good/128,0,0.16484,0
+varied,transistor,calibration,setup brighter,good/058,0,0.13587,0
+varied,transistor,calibration,setup brighter,good/068,0,0.13256,0
+varied,transistor,calibration,setup brighter,good/161,0,0.1929,0
+varied,transistor,calibration,setup brighter,good/093,0,0.1416,0
+varied,transistor,calibration,setup brighter,good/094,0,0.15736,0
+varied,transistor,calibration,setup brighter,good/205,0,0.14588,0
+varied,transistor,calibration,setup brighter,good/109,0,0.16015,0
+varied,transistor,calibration,setup brighter,good/088,0,0.15402,0
+varied,transistor,calibration,setup brighter,good/146,0,0.1337,0
+varied,transistor,calibration,setup brighter,good/017,0,0.13962,0
+varied,transistor,calibration,setup brighter,good/162,0,0.16938,0
+varied,transistor,calibration,setup brighter,good/199,0,0.14353,0
+varied,transistor,calibration,setup brighter,good/201,0,0.12623,0
+varied,transistor,calibration,setup brighter,good/152,0,0.13329,0
+varied,transistor,calibration,setup brighter,good/026,0,0.12736,0
+varied,transistor,calibration,setup brighter,good/097,0,0.15937,0
+varied,transistor,calibration,setup brighter,good/046,0,0.12098,0
+varied,transistor,calibration,setup brighter,good/191,0,0.13908,0
+varied,transistor,calibration,setup brighter,good/049,0,0.16621,0
+varied,transistor,calibration,setup brighter,good/121,0,0.13155,0
+varied,transistor,calibration,setup brighter,good/137,0,0.19779,0
+varied,transistor,calibration,setup brighter,good/135,0,0.11894,0
+varied,transistor,calibration,setup brighter,good/032,0,0.12207,0
+varied,transistor,calibration,setup brighter,good/044,0,0.13219,0
+varied,transistor,calibration,setup brighter,good/123,0,0.14735,0
+varied,transistor,calibration,setup brighter,good/029,0,0.15457,0
+varied,transistor,calibration,setup brighter,good/118,0,0.13453,0
+varied,transistor,calibration,setup brighter,good/187,0,0.13298,0
+varied,transistor,calibration,setup brighter,good/190,0,0.12087,0
+varied,transistor,calibration,setup brighter,good/095,0,0.24683,0
+varied,transistor,calibration,setup brighter,good/040,0,0.14847,0
+varied,transistor,calibration,setup brighter,good/022,0,0.1277,0
+varied,transistor,calibration,setup brighter,good/115,0,0.14132,0
+varied,transistor,calibration,setup brighter,good/171,0,0.16383,0
+varied,transistor,calibration,setup brighter,good/172,0,0.12322,0
+varied,transistor,calibration,setup brighter,good/148,0,0.17117,0
+varied,transistor,calibration,setup brighter,good/117,0,0.14244,0
+varied,transistor,calibration,setup brighter,good/006,0,0.13561,0
+varied,transistor,calibration,setup brighter,good/039,0,0.13748,0
+varied,transistor,calibration,setup defocus,good/128,0,0.15792,1
+varied,transistor,calibration,setup defocus,good/058,0,0.13012,1
+varied,transistor,calibration,setup defocus,good/068,0,0.13357,1
+varied,transistor,calibration,setup defocus,good/161,0,0.19349,1
+varied,transistor,calibration,setup defocus,good/093,0,0.14214,1
+varied,transistor,calibration,setup defocus,good/094,0,0.15532,1
+varied,transistor,calibration,setup defocus,good/205,0,0.14808,1
+varied,transistor,calibration,setup defocus,good/109,0,0.15424,1
+varied,transistor,calibration,setup defocus,good/088,0,0.1478,1
+varied,transistor,calibration,setup defocus,good/146,0,0.12459,1
+varied,transistor,calibration,setup defocus,good/017,0,0.13599,1
+varied,transistor,calibration,setup defocus,good/162,0,0.16427,1
+varied,transistor,calibration,setup defocus,good/199,0,0.14083,1
+varied,transistor,calibration,setup defocus,good/201,0,0.1252,1
+varied,transistor,calibration,setup defocus,good/152,0,0.13157,1
+varied,transistor,calibration,setup defocus,good/026,0,0.12712,1
+varied,transistor,calibration,setup defocus,good/097,0,0.15475,1
+varied,transistor,calibration,setup defocus,good/046,0,0.1221,1
+varied,transistor,calibration,setup defocus,good/191,0,0.12875,1
+varied,transistor,calibration,setup defocus,good/049,0,0.14938,1
+varied,transistor,calibration,setup defocus,good/121,0,0.13348,1
+varied,transistor,calibration,setup defocus,good/137,0,0.18299,1
+varied,transistor,calibration,setup defocus,good/135,0,0.12301,1
+varied,transistor,calibration,setup defocus,good/032,0,0.12469,1
+varied,transistor,calibration,setup defocus,good/044,0,0.1308,1
+varied,transistor,calibration,setup defocus,good/123,0,0.14371,1
+varied,transistor,calibration,setup defocus,good/029,0,0.15304,1
+varied,transistor,calibration,setup defocus,good/118,0,0.13497,1
+varied,transistor,calibration,setup defocus,good/187,0,0.12867,1
+varied,transistor,calibration,setup defocus,good/190,0,0.12669,1
+varied,transistor,calibration,setup defocus,good/095,0,0.16476,1
+varied,transistor,calibration,setup defocus,good/040,0,0.14448,1
+varied,transistor,calibration,setup defocus,good/022,0,0.12746,1
+varied,transistor,calibration,setup defocus,good/115,0,0.1387,1
+varied,transistor,calibration,setup defocus,good/171,0,0.16103,1
+varied,transistor,calibration,setup defocus,good/172,0,0.12496,1
+varied,transistor,calibration,setup defocus,good/148,0,0.1469,1
+varied,transistor,calibration,setup defocus,good/117,0,0.14171,1
+varied,transistor,calibration,setup defocus,good/006,0,0.13201,1
+varied,transistor,calibration,setup defocus,good/039,0,0.13579,1
+plain,transistor,test,clean,good/000,0,0.13485,0
+plain,transistor,test,clean,good/001,0,0.16422,0
+plain,transistor,test,clean,good/002,0,0.1375,0
+plain,transistor,test,clean,good/003,0,0.14978,0
+plain,transistor,test,clean,good/004,0,0.12695,0
+plain,transistor,test,clean,good/005,0,0.14395,0
+plain,transistor,test,clean,good/006,0,0.12814,0
+plain,transistor,test,clean,good/007,0,0.13096,0
+plain,transistor,test,clean,good/008,0,0.14735,0
+plain,transistor,test,clean,good/009,0,0.13203,0
+plain,transistor,test,clean,good/010,0,0.14767,0
+plain,transistor,test,clean,good/011,0,0.13463,0
+plain,transistor,test,clean,good/012,0,0.1397,0
+plain,transistor,test,clean,good/013,0,0.13414,0
+plain,transistor,test,clean,good/014,0,0.14112,0
+plain,transistor,test,clean,good/015,0,0.14656,0
+plain,transistor,test,clean,good/016,0,0.13484,0
+plain,transistor,test,clean,good/017,0,0.12067,0
+plain,transistor,test,clean,good/018,0,0.13723,0
+plain,transistor,test,clean,good/019,0,0.1239,0
+plain,transistor,test,clean,good/020,0,0.13253,0
+plain,transistor,test,clean,good/021,0,0.13129,0
+plain,transistor,test,clean,good/022,0,0.11832,0
+plain,transistor,test,clean,good/023,0,0.13108,0
+plain,transistor,test,clean,good/024,0,0.13693,0
+plain,transistor,test,clean,good/025,0,0.12829,0
+plain,transistor,test,clean,good/026,0,0.13829,0
+plain,transistor,test,clean,good/027,0,0.1158,0
+plain,transistor,test,clean,good/028,0,0.14674,0
+plain,transistor,test,clean,good/029,0,0.15501,0
+plain,transistor,test,clean,good/030,0,0.11242,0
+plain,transistor,test,clean,good/031,0,0.16793,0
+plain,transistor,test,clean,good/032,0,0.13705,0
+plain,transistor,test,clean,good/033,0,0.12896,0
+plain,transistor,test,clean,good/034,0,0.11889,0
+plain,transistor,test,clean,good/035,0,0.12567,0
+plain,transistor,test,clean,good/036,0,0.14318,0
+plain,transistor,test,clean,good/037,0,0.16652,0
+plain,transistor,test,clean,good/038,0,0.14048,0
+plain,transistor,test,clean,good/039,0,0.13718,0
+plain,transistor,test,clean,good/040,0,0.13837,0
+plain,transistor,test,clean,good/041,0,0.15147,0
+plain,transistor,test,clean,good/042,0,0.12965,0
+plain,transistor,test,clean,good/043,0,0.12274,0
+plain,transistor,test,clean,good/044,0,0.1551,0
+plain,transistor,test,clean,good/045,0,0.15871,0
+plain,transistor,test,clean,good/046,0,0.12584,0
+plain,transistor,test,clean,good/047,0,0.13337,0
+plain,transistor,test,clean,good/048,0,0.11686,0
+plain,transistor,test,clean,good/049,0,0.12442,0
+plain,transistor,test,clean,good/050,0,0.12701,0
+plain,transistor,test,clean,good/051,0,0.14609,0
+plain,transistor,test,clean,good/052,0,0.13918,0
+plain,transistor,test,clean,good/053,0,0.1308,0
+plain,transistor,test,clean,good/054,0,0.1404,0
+plain,transistor,test,clean,good/055,0,0.14223,0
+plain,transistor,test,clean,good/056,0,0.13446,0
+plain,transistor,test,clean,good/057,0,0.1314,0
+plain,transistor,test,clean,good/058,0,0.15469,0
+plain,transistor,test,clean,good/059,0,0.16414,0
+plain,transistor,test,clean,bent_lead/000,1,0.13344,0
+plain,transistor,test,clean,bent_lead/001,1,0.14769,0
+plain,transistor,test,clean,bent_lead/002,1,0.15329,0
+plain,transistor,test,clean,bent_lead/003,1,0.13933,0
+plain,transistor,test,clean,bent_lead/004,1,0.16471,0
+plain,transistor,test,clean,bent_lead/005,1,0.16846,0
+plain,transistor,test,clean,bent_lead/006,1,0.31795,0
+plain,transistor,test,clean,bent_lead/007,1,0.19242,0
+plain,transistor,test,clean,bent_lead/008,1,0.19108,0
+plain,transistor,test,clean,bent_lead/009,1,0.14072,0
+plain,transistor,test,clean,cut_lead/000,1,0.17157,0
+plain,transistor,test,clean,cut_lead/001,1,0.15496,0
+plain,transistor,test,clean,cut_lead/002,1,0.16352,0
+plain,transistor,test,clean,cut_lead/003,1,0.18939,0
+plain,transistor,test,clean,cut_lead/004,1,0.17762,0
+plain,transistor,test,clean,cut_lead/005,1,0.15602,0
+plain,transistor,test,clean,cut_lead/006,1,0.17105,0
+plain,transistor,test,clean,cut_lead/007,1,0.16144,0
+plain,transistor,test,clean,cut_lead/008,1,0.17316,0
+plain,transistor,test,clean,cut_lead/009,1,0.16728,0
+plain,transistor,test,clean,damaged_case/000,1,0.19906,0
+plain,transistor,test,clean,damaged_case/001,1,0.27519,0
+plain,transistor,test,clean,damaged_case/002,1,0.18882,0
+plain,transistor,test,clean,damaged_case/003,1,0.20166,0
+plain,transistor,test,clean,damaged_case/004,1,0.25245,0
+plain,transistor,test,clean,damaged_case/005,1,0.21262,0
+plain,transistor,test,clean,damaged_case/006,1,0.20738,0
+plain,transistor,test,clean,damaged_case/007,1,0.20288,0
+plain,transistor,test,clean,damaged_case/008,1,0.27374,0
+plain,transistor,test,clean,damaged_case/009,1,0.26742,0
+plain,transistor,test,clean,misplaced/000,1,0.21738,0
+plain,transistor,test,clean,misplaced/001,1,0.21744,0
+plain,transistor,test,clean,misplaced/002,1,0.32454,1
+plain,transistor,test,clean,misplaced/003,1,0.3223,1
+plain,transistor,test,clean,misplaced/004,1,0.34066,0
+plain,transistor,test,clean,misplaced/005,1,0.33735,0
+plain,transistor,test,clean,misplaced/006,1,0.26992,0
+plain,transistor,test,clean,misplaced/007,1,0.31981,0
+plain,transistor,test,clean,misplaced/008,1,0.40309,0
+plain,transistor,test,clean,misplaced/009,1,0.2205,0
+varied,transistor,test,clean,good/000,0,0.13951,0
+varied,transistor,test,clean,good/001,0,0.17085,0
+varied,transistor,test,clean,good/002,0,0.13852,0
+varied,transistor,test,clean,good/003,0,0.14996,0
+varied,transistor,test,clean,good/004,0,0.13684,0
+varied,transistor,test,clean,good/005,0,0.13987,0
+varied,transistor,test,clean,good/006,0,0.13632,0
+varied,transistor,test,clean,good/007,0,0.13276,0
+varied,transistor,test,clean,good/008,0,0.14988,0
+varied,transistor,test,clean,good/009,0,0.13921,0
+varied,transistor,test,clean,good/010,0,0.1574,0
+varied,transistor,test,clean,good/011,0,0.1375,0
+varied,transistor,test,clean,good/012,0,0.1463,0
+varied,transistor,test,clean,good/013,0,0.14143,0
+varied,transistor,test,clean,good/014,0,0.13819,0
+varied,transistor,test,clean,good/015,0,0.14238,0
+varied,transistor,test,clean,good/016,0,0.14288,0
+varied,transistor,test,clean,good/017,0,0.12359,0
+varied,transistor,test,clean,good/018,0,0.14055,0
+varied,transistor,test,clean,good/019,0,0.13329,0
+varied,transistor,test,clean,good/020,0,0.13431,0
+varied,transistor,test,clean,good/021,0,0.13601,0
+varied,transistor,test,clean,good/022,0,0.12667,0
+varied,transistor,test,clean,good/023,0,0.12911,0
+varied,transistor,test,clean,good/024,0,0.14374,0
+varied,transistor,test,clean,good/025,0,0.13347,0
+varied,transistor,test,clean,good/026,0,0.14323,0
+varied,transistor,test,clean,good/027,0,0.11731,0
+varied,transistor,test,clean,good/028,0,0.15137,0
+varied,transistor,test,clean,good/029,0,0.16233,0
+varied,transistor,test,clean,good/030,0,0.11153,0
+varied,transistor,test,clean,good/031,0,0.16689,0
+varied,transistor,test,clean,good/032,0,0.13892,0
+varied,transistor,test,clean,good/033,0,0.13912,0
+varied,transistor,test,clean,good/034,0,0.1218,0
+varied,transistor,test,clean,good/035,0,0.12426,0
+varied,transistor,test,clean,good/036,0,0.14626,0
+varied,transistor,test,clean,good/037,0,0.17535,0
+varied,transistor,test,clean,good/038,0,0.1406,0
+varied,transistor,test,clean,good/039,0,0.14511,0
+varied,transistor,test,clean,good/040,0,0.13927,0
+varied,transistor,test,clean,good/041,0,0.15008,0
+varied,transistor,test,clean,good/042,0,0.1344,0
+varied,transistor,test,clean,good/043,0,0.12983,0
+varied,transistor,test,clean,good/044,0,0.16025,0
+varied,transistor,test,clean,good/045,0,0.16697,0
+varied,transistor,test,clean,good/046,0,0.13689,0
+varied,transistor,test,clean,good/047,0,0.13231,0
+varied,transistor,test,clean,good/048,0,0.12249,0
+varied,transistor,test,clean,good/049,0,0.1254,0
+varied,transistor,test,clean,good/050,0,0.13256,0
+varied,transistor,test,clean,good/051,0,0.14736,0
+varied,transistor,test,clean,good/052,0,0.1439,0
+varied,transistor,test,clean,good/053,0,0.13487,0
+varied,transistor,test,clean,good/054,0,0.14143,0
+varied,transistor,test,clean,good/055,0,0.15281,0
+varied,transistor,test,clean,good/056,0,0.13623,0
+varied,transistor,test,clean,good/057,0,0.12414,0
+varied,transistor,test,clean,good/058,0,0.15517,0
+varied,transistor,test,clean,good/059,0,0.16741,0
+varied,transistor,test,clean,bent_lead/000,1,0.13526,0
+varied,transistor,test,clean,bent_lead/001,1,0.1523,0
+varied,transistor,test,clean,bent_lead/002,1,0.15952,0
+varied,transistor,test,clean,bent_lead/003,1,0.14134,0
+varied,transistor,test,clean,bent_lead/004,1,0.16647,0
+varied,transistor,test,clean,bent_lead/005,1,0.16814,0
+varied,transistor,test,clean,bent_lead/006,1,0.31577,0
+varied,transistor,test,clean,bent_lead/007,1,0.19307,0
+varied,transistor,test,clean,bent_lead/008,1,0.19655,0
+varied,transistor,test,clean,bent_lead/009,1,0.14029,0
+varied,transistor,test,clean,cut_lead/000,1,0.17522,0
+varied,transistor,test,clean,cut_lead/001,1,0.15953,0
+varied,transistor,test,clean,cut_lead/002,1,0.16733,0
+varied,transistor,test,clean,cut_lead/003,1,0.19439,0
+varied,transistor,test,clean,cut_lead/004,1,0.18649,0
+varied,transistor,test,clean,cut_lead/005,1,0.15495,0
+varied,transistor,test,clean,cut_lead/006,1,0.17652,0
+varied,transistor,test,clean,cut_lead/007,1,0.1635,0
+varied,transistor,test,clean,cut_lead/008,1,0.17471,0
+varied,transistor,test,clean,cut_lead/009,1,0.17132,0
+varied,transistor,test,clean,damaged_case/000,1,0.19571,0
+varied,transistor,test,clean,damaged_case/001,1,0.27792,0
+varied,transistor,test,clean,damaged_case/002,1,0.18352,0
+varied,transistor,test,clean,damaged_case/003,1,0.20543,0
+varied,transistor,test,clean,damaged_case/004,1,0.25155,0
+varied,transistor,test,clean,damaged_case/005,1,0.20867,0
+varied,transistor,test,clean,damaged_case/006,1,0.21102,0
+varied,transistor,test,clean,damaged_case/007,1,0.20611,0
+varied,transistor,test,clean,damaged_case/008,1,0.27588,0
+varied,transistor,test,clean,damaged_case/009,1,0.27194,0
+varied,transistor,test,clean,misplaced/000,1,0.21727,0
+varied,transistor,test,clean,misplaced/001,1,0.21899,0
+varied,transistor,test,clean,misplaced/002,1,0.32671,1
+varied,transistor,test,clean,misplaced/003,1,0.32139,1
+varied,transistor,test,clean,misplaced/004,1,0.3378,0
+varied,transistor,test,clean,misplaced/005,1,0.33519,0
+varied,transistor,test,clean,misplaced/006,1,0.27021,0
+varied,transistor,test,clean,misplaced/007,1,0.31447,0
+varied,transistor,test,clean,misplaced/008,1,0.40589,0
+varied,transistor,test,clean,misplaced/009,1,0.22364,0
+plain,transistor,test,brighter,good/000,0,0.13422,0
+plain,transistor,test,brighter,good/002,0,0.13595,0
+plain,transistor,test,brighter,good/004,0,0.12936,0
+plain,transistor,test,brighter,good/006,0,0.13122,0
+plain,transistor,test,brighter,good/008,0,0.14864,0
+plain,transistor,test,brighter,good/010,0,0.14895,0
+plain,transistor,test,brighter,good/012,0,0.14169,0
+plain,transistor,test,brighter,good/014,0,0.13891,0
+plain,transistor,test,brighter,good/016,0,0.13776,0
+plain,transistor,test,brighter,good/018,0,0.1364,0
+plain,transistor,test,brighter,good/020,0,0.13356,0
+plain,transistor,test,brighter,good/022,0,0.11793,0
+plain,transistor,test,brighter,good/024,0,0.14023,0
+plain,transistor,test,brighter,good/026,0,0.13721,0
+plain,transistor,test,brighter,good/028,0,0.14833,0
+plain,transistor,test,brighter,good/030,0,0.11533,0
+plain,transistor,test,brighter,good/032,0,0.14118,0
+plain,transistor,test,brighter,good/034,0,0.1182,0
+plain,transistor,test,brighter,good/036,0,0.14417,0
+plain,transistor,test,brighter,good/038,0,0.13597,0
+plain,transistor,test,brighter,good/040,0,0.13951,0
+plain,transistor,test,brighter,good/042,0,0.13432,0
+plain,transistor,test,brighter,good/044,0,0.1543,0
+plain,transistor,test,brighter,good/046,0,0.12569,0
+plain,transistor,test,brighter,good/048,0,0.12175,0
+plain,transistor,test,brighter,good/050,0,0.12454,0
+plain,transistor,test,brighter,good/052,0,0.14137,0
+plain,transistor,test,brighter,good/054,0,0.14132,0
+plain,transistor,test,brighter,good/056,0,0.14246,0
+plain,transistor,test,brighter,good/059,0,0.19378,0
+plain,transistor,test,brighter,bent_lead/000,1,0.14878,0
+plain,transistor,test,brighter,bent_lead/001,1,0.14797,0
+plain,transistor,test,brighter,bent_lead/002,1,0.15615,0
+plain,transistor,test,brighter,bent_lead/004,1,0.16824,0
+plain,transistor,test,brighter,bent_lead/005,1,0.1739,0
+plain,transistor,test,brighter,bent_lead/006,1,0.32001,0
+plain,transistor,test,brighter,bent_lead/008,1,0.19363,0
+plain,transistor,test,brighter,bent_lead/009,1,0.14324,0
+plain,transistor,test,brighter,cut_lead/000,1,0.17861,0
+plain,transistor,test,brighter,cut_lead/002,1,0.16505,0
+plain,transistor,test,brighter,cut_lead/003,1,0.19578,0
+plain,transistor,test,brighter,cut_lead/004,1,0.17948,0
+plain,transistor,test,brighter,cut_lead/006,1,0.17807,0
+plain,transistor,test,brighter,cut_lead/007,1,0.16128,0
+plain,transistor,test,brighter,cut_lead/008,1,0.17398,0
+plain,transistor,test,brighter,damaged_case/000,1,0.20055,0
+plain,transistor,test,brighter,damaged_case/001,1,0.28375,0
+plain,transistor,test,brighter,damaged_case/002,1,0.19405,0
+plain,transistor,test,brighter,damaged_case/004,1,0.25433,0
+plain,transistor,test,brighter,damaged_case/005,1,0.21772,0
+plain,transistor,test,brighter,damaged_case/006,1,0.20938,0
+plain,transistor,test,brighter,damaged_case/008,1,0.27179,0
+plain,transistor,test,brighter,damaged_case/009,1,0.26903,0
+plain,transistor,test,brighter,misplaced/000,1,0.22103,0
+plain,transistor,test,brighter,misplaced/002,1,0.33541,1
+plain,transistor,test,brighter,misplaced/003,1,0.33386,1
+plain,transistor,test,brighter,misplaced/004,1,0.34786,0
+plain,transistor,test,brighter,misplaced/006,1,0.26687,0
+plain,transistor,test,brighter,misplaced/007,1,0.31993,0
+plain,transistor,test,brighter,misplaced/009,1,0.22403,0
+varied,transistor,test,brighter,good/000,0,0.13896,0
+varied,transistor,test,brighter,good/002,0,0.13508,0
+varied,transistor,test,brighter,good/004,0,0.13848,0
+varied,transistor,test,brighter,good/006,0,0.1373,0
+varied,transistor,test,brighter,good/008,0,0.15122,0
+varied,transistor,test,brighter,good/010,0,0.15932,0
+varied,transistor,test,brighter,good/012,0,0.14919,0
+varied,transistor,test,brighter,good/014,0,0.13742,0
+varied,transistor,test,brighter,good/016,0,0.1419,0
+varied,transistor,test,brighter,good/018,0,0.13656,0
+varied,transistor,test,brighter,good/020,0,0.13111,0
+varied,transistor,test,brighter,good/022,0,0.12699,0
+varied,transistor,test,brighter,good/024,0,0.14235,0
+varied,transistor,test,brighter,good/026,0,0.14343,0
+varied,transistor,test,brighter,good/028,0,0.15403,0
+varied,transistor,test,brighter,good/030,0,0.11497,0
+varied,transistor,test,brighter,good/032,0,0.14466,0
+varied,transistor,test,brighter,good/034,0,0.12191,0
+varied,transistor,test,brighter,good/036,0,0.14931,0
+varied,transistor,test,brighter,good/038,0,0.13745,0
+varied,transistor,test,brighter,good/040,0,0.14042,0
+varied,transistor,test,brighter,good/042,0,0.13669,0
+varied,transistor,test,brighter,good/044,0,0.16045,0
+varied,transistor,test,brighter,good/046,0,0.13735,0
+varied,transistor,test,brighter,good/048,0,0.1228,0
+varied,transistor,test,brighter,good/050,0,0.12578,0
+varied,transistor,test,brighter,good/052,0,0.14006,0
+varied,transistor,test,brighter,good/054,0,0.14372,0
+varied,transistor,test,brighter,good/056,0,0.14358,0
+varied,transistor,test,brighter,good/059,0,0.19844,0
+varied,transistor,test,brighter,bent_lead/000,1,0.14887,0
+varied,transistor,test,brighter,bent_lead/001,1,0.15387,0
+varied,transistor,test,brighter,bent_lead/002,1,0.16329,0
+varied,transistor,test,brighter,bent_lead/004,1,0.17084,0
+varied,transistor,test,brighter,bent_lead/005,1,0.17279,0
+varied,transistor,test,brighter,bent_lead/006,1,0.31797,0
+varied,transistor,test,brighter,bent_lead/008,1,0.19865,0
+varied,transistor,test,brighter,bent_lead/009,1,0.1449,0
+varied,transistor,test,brighter,cut_lead/000,1,0.18339,0
+varied,transistor,test,brighter,cut_lead/002,1,0.16948,0
+varied,transistor,test,brighter,cut_lead/003,1,0.20331,0
+varied,transistor,test,brighter,cut_lead/004,1,0.18708,0
+varied,transistor,test,brighter,cut_lead/006,1,0.18397,0
+varied,transistor,test,brighter,cut_lead/007,1,0.16204,0
+varied,transistor,test,brighter,cut_lead/008,1,0.17595,0
+varied,transistor,test,brighter,damaged_case/000,1,0.19861,0
+varied,transistor,test,brighter,damaged_case/001,1,0.28696,0
+varied,transistor,test,brighter,damaged_case/002,1,0.18905,0
+varied,transistor,test,brighter,damaged_case/004,1,0.25264,0
+varied,transistor,test,brighter,damaged_case/005,1,0.21275,0
+varied,transistor,test,brighter,damaged_case/006,1,0.21267,0
+varied,transistor,test,brighter,damaged_case/008,1,0.27409,0
+varied,transistor,test,brighter,damaged_case/009,1,0.27191,0
+varied,transistor,test,brighter,misplaced/000,1,0.21934,0
+varied,transistor,test,brighter,misplaced/002,1,0.33631,1
+varied,transistor,test,brighter,misplaced/003,1,0.33192,1
+varied,transistor,test,brighter,misplaced/004,1,0.34717,0
+varied,transistor,test,brighter,misplaced/006,1,0.26187,0
+varied,transistor,test,brighter,misplaced/007,1,0.3152,0
+varied,transistor,test,brighter,misplaced/009,1,0.22584,0
+plain,transistor,test,camera moved,good/000,0,0.13328,0
+plain,transistor,test,camera moved,good/002,0,0.13522,0
+plain,transistor,test,camera moved,good/004,0,0.13049,0
+plain,transistor,test,camera moved,good/006,0,0.13394,0
+plain,transistor,test,camera moved,good/008,0,0.14839,0
+plain,transistor,test,camera moved,good/010,0,0.14793,0
+plain,transistor,test,camera moved,good/012,0,0.13524,0
+plain,transistor,test,camera moved,good/014,0,0.14117,0
+plain,transistor,test,camera moved,good/016,0,0.13233,0
+plain,transistor,test,camera moved,good/018,0,0.13589,0
+plain,transistor,test,camera moved,good/020,0,0.13165,0
+plain,transistor,test,camera moved,good/022,0,0.11719,0
+plain,transistor,test,camera moved,good/024,0,0.1379,0
+plain,transistor,test,camera moved,good/026,0,0.14045,0
+plain,transistor,test,camera moved,good/028,0,0.14937,0
+plain,transistor,test,camera moved,good/030,0,0.11252,0
+plain,transistor,test,camera moved,good/032,0,0.1428,0
+plain,transistor,test,camera moved,good/034,0,0.11558,0
+plain,transistor,test,camera moved,good/036,0,0.13796,0
+plain,transistor,test,camera moved,good/038,0,0.13699,0
+plain,transistor,test,camera moved,good/040,0,0.13936,0
+plain,transistor,test,camera moved,good/042,0,0.13177,0
+plain,transistor,test,camera moved,good/044,0,0.15273,0
+plain,transistor,test,camera moved,good/046,0,0.12545,0
+plain,transistor,test,camera moved,good/048,0,0.11824,0
+plain,transistor,test,camera moved,good/050,0,0.1213,0
+plain,transistor,test,camera moved,good/052,0,0.17033,0
+plain,transistor,test,camera moved,good/054,0,0.13781,0
+plain,transistor,test,camera moved,good/056,0,0.14176,0
+plain,transistor,test,camera moved,good/059,0,0.19086,0
+plain,transistor,test,camera moved,bent_lead/000,1,0.14465,0
+plain,transistor,test,camera moved,bent_lead/001,1,0.14278,0
+plain,transistor,test,camera moved,bent_lead/002,1,0.15137,0
+plain,transistor,test,camera moved,bent_lead/004,1,0.16581,0
+plain,transistor,test,camera moved,bent_lead/005,1,0.17261,0
+plain,transistor,test,camera moved,bent_lead/006,1,0.31605,0
+plain,transistor,test,camera moved,bent_lead/008,1,0.19403,0
+plain,transistor,test,camera moved,bent_lead/009,1,0.14174,0
+plain,transistor,test,camera moved,cut_lead/000,1,0.17492,0
+plain,transistor,test,camera moved,cut_lead/002,1,0.16509,0
+plain,transistor,test,camera moved,cut_lead/003,1,0.18769,0
+plain,transistor,test,camera moved,cut_lead/004,1,0.17818,0
+plain,transistor,test,camera moved,cut_lead/006,1,0.17251,0
+plain,transistor,test,camera moved,cut_lead/007,1,0.15883,0
+plain,transistor,test,camera moved,cut_lead/008,1,0.16998,0
+plain,transistor,test,camera moved,damaged_case/000,1,0.19869,0
+plain,transistor,test,camera moved,damaged_case/001,1,0.27666,0
+plain,transistor,test,camera moved,damaged_case/002,1,0.18644,0
+plain,transistor,test,camera moved,damaged_case/004,1,0.2552,0
+plain,transistor,test,camera moved,damaged_case/005,1,0.21418,0
+plain,transistor,test,camera moved,damaged_case/006,1,0.20444,0
+plain,transistor,test,camera moved,damaged_case/008,1,0.27481,0
+plain,transistor,test,camera moved,damaged_case/009,1,0.26543,0
+plain,transistor,test,camera moved,misplaced/000,1,0.21883,0
+plain,transistor,test,camera moved,misplaced/002,1,0.33888,1
+plain,transistor,test,camera moved,misplaced/003,1,0.33798,1
+plain,transistor,test,camera moved,misplaced/004,1,0.33867,0
+plain,transistor,test,camera moved,misplaced/006,1,0.30333,0
+plain,transistor,test,camera moved,misplaced/007,1,0.32337,0
+plain,transistor,test,camera moved,misplaced/009,1,0.24503,0
+varied,transistor,test,camera moved,good/000,0,0.1384,0
+varied,transistor,test,camera moved,good/002,0,0.13385,0
+varied,transistor,test,camera moved,good/004,0,0.13992,0
+varied,transistor,test,camera moved,good/006,0,0.13957,0
+varied,transistor,test,camera moved,good/008,0,0.14804,0
+varied,transistor,test,camera moved,good/010,0,0.15757,0
+varied,transistor,test,camera moved,good/012,0,0.14473,0
+varied,transistor,test,camera moved,good/014,0,0.13693,0
+varied,transistor,test,camera moved,good/016,0,0.13852,0
+varied,transistor,test,camera moved,good/018,0,0.13539,0
+varied,transistor,test,camera moved,good/020,0,0.1318,0
+varied,transistor,test,camera moved,good/022,0,0.12397,0
+varied,transistor,test,camera moved,good/024,0,0.14077,0
+varied,transistor,test,camera moved,good/026,0,0.143,0
+varied,transistor,test,camera moved,good/028,0,0.15065,0
+varied,transistor,test,camera moved,good/030,0,0.1148,0
+varied,transistor,test,camera moved,good/032,0,0.14421,0
+varied,transistor,test,camera moved,good/034,0,0.11897,0
+varied,transistor,test,camera moved,good/036,0,0.14412,0
+varied,transistor,test,camera moved,good/038,0,0.13958,0
+varied,transistor,test,camera moved,good/040,0,0.14012,0
+varied,transistor,test,camera moved,good/042,0,0.13396,0
+varied,transistor,test,camera moved,good/044,0,0.15998,0
+varied,transistor,test,camera moved,good/046,0,0.13689,0
+varied,transistor,test,camera moved,good/048,0,0.12322,0
+varied,transistor,test,camera moved,good/050,0,0.1234,0
+varied,transistor,test,camera moved,good/052,0,0.17522,0
+varied,transistor,test,camera moved,good/054,0,0.1398,0
+varied,transistor,test,camera moved,good/056,0,0.14602,0
+varied,transistor,test,camera moved,good/059,0,0.19372,0
+varied,transistor,test,camera moved,bent_lead/000,1,0.14594,0
+varied,transistor,test,camera moved,bent_lead/001,1,0.15075,0
+varied,transistor,test,camera moved,bent_lead/002,1,0.15902,0
+varied,transistor,test,camera moved,bent_lead/004,1,0.17032,0
+varied,transistor,test,camera moved,bent_lead/005,1,0.1758,0
+varied,transistor,test,camera moved,bent_lead/006,1,0.31313,0
+varied,transistor,test,camera moved,bent_lead/008,1,0.19605,0
+varied,transistor,test,camera moved,bent_lead/009,1,0.1416,0
+varied,transistor,test,camera moved,cut_lead/000,1,0.18055,0
+varied,transistor,test,camera moved,cut_lead/002,1,0.16917,0
+varied,transistor,test,camera moved,cut_lead/003,1,0.19418,0
+varied,transistor,test,camera moved,cut_lead/004,1,0.18465,0
+varied,transistor,test,camera moved,cut_lead/006,1,0.17838,0
+varied,transistor,test,camera moved,cut_lead/007,1,0.1579,0
+varied,transistor,test,camera moved,cut_lead/008,1,0.17549,0
+varied,transistor,test,camera moved,damaged_case/000,1,0.1957,0
+varied,transistor,test,camera moved,damaged_case/001,1,0.27991,0
+varied,transistor,test,camera moved,damaged_case/002,1,0.1862,0
+varied,transistor,test,camera moved,damaged_case/004,1,0.25465,0
+varied,transistor,test,camera moved,damaged_case/005,1,0.20853,0
+varied,transistor,test,camera moved,damaged_case/006,1,0.20854,0
+varied,transistor,test,camera moved,damaged_case/008,1,0.275,0
+varied,transistor,test,camera moved,damaged_case/009,1,0.26768,0
+varied,transistor,test,camera moved,misplaced/000,1,0.22085,0
+varied,transistor,test,camera moved,misplaced/002,1,0.33881,1
+varied,transistor,test,camera moved,misplaced/003,1,0.33642,1
+varied,transistor,test,camera moved,misplaced/004,1,0.33851,0
+varied,transistor,test,camera moved,misplaced/006,1,0.30156,0
+varied,transistor,test,camera moved,misplaced/007,1,0.3185,0
+varied,transistor,test,camera moved,misplaced/009,1,0.24678,0

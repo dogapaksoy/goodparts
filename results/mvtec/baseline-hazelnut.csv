@@ -1,0 +1,661 @@
+setup,part,role,condition,image,defect,score,refused
+plain,hazelnut,calibration,clean,good/028,0,0.25405,0
+plain,hazelnut,calibration,clean,good/216,0,0.22359,0
+plain,hazelnut,calibration,clean,good/287,0,0.17468,0
+plain,hazelnut,calibration,clean,good/273,0,0.23628,0
+plain,hazelnut,calibration,clean,good/306,0,0.14156,0
+plain,hazelnut,calibration,clean,good/271,0,0.22923,0
+plain,hazelnut,calibration,clean,good/160,0,0.19026,0
+plain,hazelnut,calibration,clean,good/036,0,0.17943,0
+plain,hazelnut,calibration,clean,good/022,0,0.16043,0
+plain,hazelnut,calibration,clean,good/150,0,0.18482,0
+plain,hazelnut,calibration,clean,good/157,0,0.19435,0
+plain,hazelnut,calibration,clean,good/159,0,0.17817,0
+plain,hazelnut,calibration,clean,good/188,0,0.2084,0
+plain,hazelnut,calibration,clean,good/328,0,0.15188,0
+plain,hazelnut,calibration,clean,good/235,0,0.1592,0
+plain,hazelnut,calibration,clean,good/329,0,0.18476,0
+plain,hazelnut,calibration,clean,good/084,0,0.173,0
+plain,hazelnut,calibration,clean,good/319,0,0.23377,0
+plain,hazelnut,calibration,clean,good/198,0,0.20375,0
+plain,hazelnut,calibration,clean,good/208,0,0.22409,0
+plain,hazelnut,calibration,clean,good/164,0,0.17679,0
+plain,hazelnut,calibration,clean,good/345,0,0.18835,0
+plain,hazelnut,calibration,clean,good/093,0,0.18103,0
+plain,hazelnut,calibration,clean,good/362,0,0.21267,0
+plain,hazelnut,calibration,clean,good/062,0,0.18375,0
+plain,hazelnut,calibration,clean,good/004,0,0.18902,0
+plain,hazelnut,calibration,clean,good/367,0,0.1903,0
+plain,hazelnut,calibration,clean,good/098,0,0.15644,0
+plain,hazelnut,calibration,clean,good/301,0,0.18367,0
+plain,hazelnut,calibration,clean,good/153,0,0.17521,0
+plain,hazelnut,calibration,clean,good/221,0,0.159,0
+plain,hazelnut,calibration,clean,good/136,0,0.19051,0
+plain,hazelnut,calibration,clean,good/082,0,0.22188,0
+plain,hazelnut,calibration,clean,good/321,0,0.18318,0
+plain,hazelnut,calibration,clean,good/324,0,0.21679,0
+plain,hazelnut,calibration,clean,good/115,0,0.19121,0
+plain,hazelnut,calibration,clean,good/125,0,0.19462,0
+plain,hazelnut,calibration,clean,good/317,0,0.18573,0
+plain,hazelnut,calibration,clean,good/355,0,0.26567,0
+plain,hazelnut,calibration,clean,good/285,0,0.33322,0
+varied,hazelnut,calibration,clean,good/028,0,0.25466,0
+varied,hazelnut,calibration,clean,good/216,0,0.22644,0
+varied,hazelnut,calibration,clean,good/287,0,0.17457,0
+varied,hazelnut,calibration,clean,good/273,0,0.22916,0
+varied,hazelnut,calibration,clean,good/306,0,0.14999,0
+varied,hazelnut,calibration,clean,good/271,0,0.21723,0
+varied,hazelnut,calibration,clean,good/160,0,0.18775,0
+varied,hazelnut,calibration,clean,good/036,0,0.17816,0
+varied,hazelnut,calibration,clean,good/022,0,0.17609,0
+varied,hazelnut,calibration,clean,good/150,0,0.18881,0
+varied,hazelnut,calibration,clean,good/157,0,0.19362,0
+varied,hazelnut,calibration,clean,good/159,0,0.19271,0
+varied,hazelnut,calibration,clean,good/188,0,0.2041,0
+varied,hazelnut,calibration,clean,good/328,0,0.14944,0
+varied,hazelnut,calibration,clean,good/235,0,0.16234,0
+varied,hazelnut,calibration,clean,good/329,0,0.18784,0
+varied,hazelnut,calibration,clean,good/084,0,0.17776,0
+varied,hazelnut,calibration,clean,good/319,0,0.23253,0
+varied,hazelnut,calibration,clean,good/198,0,0.22363,0
+varied,hazelnut,calibration,clean,good/208,0,0.22464,0
+varied,hazelnut,calibration,clean,good/164,0,0.1759,0
+varied,hazelnut,calibration,clean,good/345,0,0.2041,0
+varied,hazelnut,calibration,clean,good/093,0,0.17817,0
+varied,hazelnut,calibration,clean,good/362,0,0.19797,0
+varied,hazelnut,calibration,clean,good/062,0,0.1836,0
+varied,hazelnut,calibration,clean,good/004,0,0.19396,0
+varied,hazelnut,calibration,clean,good/367,0,0.1931,0
+varied,hazelnut,calibration,clean,good/098,0,0.15259,0
+varied,hazelnut,calibration,clean,good/301,0,0.19543,0
+varied,hazelnut,calibration,clean,good/153,0,0.17881,0
+varied,hazelnut,calibration,clean,good/221,0,0.18296,0
+varied,hazelnut,calibration,clean,good/136,0,0.18654,0
+varied,hazelnut,calibration,clean,good/082,0,0.23504,0
+varied,hazelnut,calibration,clean,good/321,0,0.18997,0
+varied,hazelnut,calibration,clean,good/324,0,0.20568,0
+varied,hazelnut,calibration,clean,good/115,0,0.21016,0
+varied,hazelnut,calibration,clean,good/125,0,0.20301,0
+varied,hazelnut,calibration,clean,good/317,0,0.1881,0
+varied,hazelnut,calibration,clean,good/355,0,0.28163,0
+varied,hazelnut,calibration,clean,good/285,0,0.26347,0
+varied,hazelnut,calibration,setup darker,good/028,0,0.25621,0
+varied,hazelnut,calibration,setup darker,good/216,0,0.22575,0
+varied,hazelnut,calibration,setup darker,good/287,0,0.19689,0
+varied,hazelnut,calibration,setup darker,good/273,0,0.23026,0
+varied,hazelnut,calibration,setup darker,good/306,0,0.14896,0
+varied,hazelnut,calibration,setup darker,good/271,0,0.21972,0
+varied,hazelnut,calibration,setup darker,good/160,0,0.19113,0
+varied,hazelnut,calibration,setup darker,good/036,0,0.18063,0
+varied,hazelnut,calibration,setup darker,good/022,0,0.17582,0
+varied,hazelnut,calibration,setup darker,good/150,0,0.1833,0
+varied,hazelnut,calibration,setup darker,good/157,0,0.18846,0
+varied,hazelnut,calibration,setup darker,good/159,0,0.19188,0
+varied,hazelnut,calibration,setup darker,good/188,0,0.20544,0
+varied,hazelnut,calibration,setup darker,good/328,0,0.15099,0
+varied,hazelnut,calibration,setup darker,good/235,0,0.15964,0
+varied,hazelnut,calibration,setup darker,good/329,0,0.18586,0
+varied,hazelnut,calibration,setup darker,good/084,0,0.18196,0
+varied,hazelnut,calibration,setup darker,good/319,0,0.23371,0
+varied,hazelnut,calibration,setup darker,good/198,0,0.22362,0
+varied,hazelnut,calibration,setup darker,good/208,0,0.22459,0
+varied,hazelnut,calibration,setup darker,good/164,0,0.1782,0
+varied,hazelnut,calibration,setup darker,good/345,0,0.20286,0
+varied,hazelnut,calibration,setup darker,good/093,0,0.18381,0
+varied,hazelnut,calibration,setup darker,good/362,0,0.2023,0
+varied,hazelnut,calibration,setup darker,good/062,0,0.18249,0
+varied,hazelnut,calibration,setup darker,good/004,0,0.19565,0
+varied,hazelnut,calibration,setup darker,good/367,0,0.19107,0
+varied,hazelnut,calibration,setup darker,good/098,0,0.15278,0
+varied,hazelnut,calibration,setup darker,good/301,0,0.19518,0
+varied,hazelnut,calibration,setup darker,good/153,0,0.1776,0
+varied,hazelnut,calibration,setup darker,good/221,0,0.18066,0
+varied,hazelnut,calibration,setup darker,good/136,0,0.18929,0
+varied,hazelnut,calibration,setup darker,good/082,0,0.23251,0
+varied,hazelnut,calibration,setup darker,good/321,0,0.18854,0
+varied,hazelnut,calibration,setup darker,good/324,0,0.20273,0
+varied,hazelnut,calibration,setup darker,good/115,0,0.2051,0
+varied,hazelnut,calibration,setup darker,good/125,0,0.19859,0
+varied,hazelnut,calibration,setup darker,good/317,0,0.1866,0
+varied,hazelnut,calibration,setup darker,good/355,0,0.28136,0
+varied,hazelnut,calibration,setup darker,good/285,0,0.25753,0
+varied,hazelnut,calibration,setup brighter,good/028,0,0.25327,0
+varied,hazelnut,calibration,setup brighter,good/216,0,0.22695,0
+varied,hazelnut,calibration,setup brighter,good/287,0,0.17487,0
+varied,hazelnut,calibration,setup brighter,good/273,0,0.23237,0
+varied,hazelnut,calibration,setup brighter,good/306,0,0.15188,0
+varied,hazelnut,calibration,setup brighter,good/271,0,0.21688,0
+varied,hazelnut,calibration,setup brighter,good/160,0,0.18742,0
+varied,hazelnut,calibration,setup brighter,good/036,0,0.1783,0
+varied,hazelnut,calibration,setup brighter,good/022,0,0.17622,0
+varied,hazelnut,calibration,setup brighter,good/150,0,0.18838,0
+varied,hazelnut,calibration,setup brighter,good/157,0,0.19549,0
+varied,hazelnut,calibration,setup brighter,good/159,0,0.19527,0
+varied,hazelnut,calibration,setup brighter,good/188,0,0.20117,0
+varied,hazelnut,calibration,setup brighter,good/328,0,0.15147,0
+varied,hazelnut,calibration,setup brighter,good/235,0,0.16488,0
+varied,hazelnut,calibration,setup brighter,good/329,0,0.18633,0
+varied,hazelnut,calibration,setup brighter,good/084,0,0.17667,0
+varied,hazelnut,calibration,setup brighter,good/319,0,0.22669,0
+varied,hazelnut,calibration,setup brighter,good/198,0,0.22741,0
+varied,hazelnut,calibration,setup brighter,good/208,0,0.22645,0
+varied,hazelnut,calibration,setup brighter,good/164,0,0.17576,0
+varied,hazelnut,calibration,setup brighter,good/345,0,0.20458,0
+varied,hazelnut,calibration,setup brighter,good/093,0,0.1828,0
+varied,hazelnut,calibration,setup brighter,good/362,0,0.20065,0
+varied,hazelnut,calibration,setup brighter,good/062,0,0.19128,0
+varied,hazelnut,calibration,setup brighter,good/004,0,0.19205,0
+varied,hazelnut,calibration,setup brighter,good/367,0,0.19539,0
+varied,hazelnut,calibration,setup brighter,good/098,0,0.152,0
+varied,hazelnut,calibration,setup brighter,good/301,0,0.19703,0
+varied,hazelnut,calibration,setup brighter,good/153,0,0.18367,0
+varied,hazelnut,calibration,setup brighter,good/221,0,0.18084,0
+varied,hazelnut,calibration,setup brighter,good/136,0,0.18719,0
+varied,hazelnut,calibration,setup brighter,good/082,0,0.23837,0
+varied,hazelnut,calibration,setup brighter,good/321,0,0.19268,0
+varied,hazelnut,calibration,setup brighter,good/324,0,0.2031,0
+varied,hazelnut,calibration,setup brighter,good/115,0,0.20658,0
+varied,hazelnut,calibration,setup brighter,good/125,0,0.20287,0
+varied,hazelnut,calibration,setup brighter,good/317,0,0.19033,0
+varied,hazelnut,calibration,setup brighter,good/355,0,0.28167,0
+varied,hazelnut,calibration,setup brighter,good/285,0,0.26308,0
+varied,hazelnut,calibration,setup defocus,good/028,0,0.25457,0
+varied,hazelnut,calibration,setup defocus,good/216,0,0.22553,0
+varied,hazelnut,calibration,setup defocus,good/287,0,0.18446,0
+varied,hazelnut,calibration,setup defocus,good/273,0,0.22267,0
+varied,hazelnut,calibration,setup defocus,good/306,0,0.15196,0
+varied,hazelnut,calibration,setup defocus,good/271,0,0.22089,0
+varied,hazelnut,calibration,setup defocus,good/160,0,0.19188,0
+varied,hazelnut,calibration,setup defocus,good/036,0,0.18001,0
+varied,hazelnut,calibration,setup defocus,good/022,0,0.17184,0
+varied,hazelnut,calibration,setup defocus,good/150,0,0.18515,0
+varied,hazelnut,calibration,setup defocus,good/157,0,0.18354,0
+varied,hazelnut,calibration,setup defocus,good/159,0,0.19517,0
+varied,hazelnut,calibration,setup defocus,good/188,0,0.21155,0
+varied,hazelnut,calibration,setup defocus,good/328,0,0.15339,0
+varied,hazelnut,calibration,setup defocus,good/235,0,0.15561,0
+varied,hazelnut,calibration,setup defocus,good/329,0,0.18882,0
+varied,hazelnut,calibration,setup defocus,good/084,0,0.17753,0
+varied,hazelnut,calibration,setup defocus,good/319,0,0.24294,0
+varied,hazelnut,calibration,setup defocus,good/198,0,0.21913,0
+varied,hazelnut,calibration,setup defocus,good/208,0,0.22918,0
+varied,hazelnut,calibration,setup defocus,good/164,0,0.173,0
+varied,hazelnut,calibration,setup defocus,good/345,0,0.19688,0
+varied,hazelnut,calibration,setup defocus,good/093,0,0.17692,0
+varied,hazelnut,calibration,setup defocus,good/362,0,0.20287,0
+varied,hazelnut,calibration,setup defocus,good/062,0,0.18964,0
+varied,hazelnut,calibration,setup defocus,good/004,0,0.22458,0
+varied,hazelnut,calibration,setup defocus,good/367,0,0.18429,0
+varied,hazelnut,calibration,setup defocus,good/098,0,0.14963,0
+varied,hazelnut,calibration,setup defocus,good/301,0,0.2038,0
+varied,hazelnut,calibration,setup defocus,good/153,0,0.17526,0
+varied,hazelnut,calibration,setup defocus,good/221,0,0.18114,0
+varied,hazelnut,calibration,setup defocus,good/136,0,0.18856,0
+varied,hazelnut,calibration,setup defocus,good/082,0,0.23338,0
+varied,hazelnut,calibration,setup defocus,good/321,0,0.18786,0
+varied,hazelnut,calibration,setup defocus,good/324,0,0.21439,0
+varied,hazelnut,calibration,setup defocus,good/115,0,0.20589,0
+varied,hazelnut,calibration,setup defocus,good/125,0,0.1983,0
+varied,hazelnut,calibration,setup defocus,good/317,0,0.1925,0
+varied,hazelnut,calibration,setup defocus,good/355,0,0.2815,0
+varied,hazelnut,calibration,setup defocus,good/285,0,0.27474,0
+plain,hazelnut,test,clean,good/000,0,0.18035,0
+plain,hazelnut,test,clean,good/001,0,0.21853,0
+plain,hazelnut,test,clean,good/002,0,0.20787,0
+plain,hazelnut,test,clean,good/003,0,0.16934,0
+plain,hazelnut,test,clean,good/004,0,0.18756,0
+plain,hazelnut,test,clean,good/005,0,0.19983,0
+plain,hazelnut,test,clean,good/006,0,0.16045,0
+plain,hazelnut,test,clean,good/007,0,0.22059,0
+plain,hazelnut,test,clean,good/008,0,0.20809,0
+plain,hazelnut,test,clean,good/009,0,0.17326,0
+plain,hazelnut,test,clean,good/010,0,0.17005,0
+plain,hazelnut,test,clean,good/011,0,0.24025,0
+plain,hazelnut,test,clean,good/012,0,0.22487,0
+plain,hazelnut,test,clean,good/013,0,0.20504,0
+plain,hazelnut,test,clean,good/014,0,0.2176,0
+plain,hazelnut,test,clean,good/015,0,0.19807,0
+plain,hazelnut,test,clean,good/016,0,0.19543,0
+plain,hazelnut,test,clean,good/017,0,0.18728,0
+plain,hazelnut,test,clean,good/018,0,0.19731,0
+plain,hazelnut,test,clean,good/019,0,0.21538,0
+plain,hazelnut,test,clean,good/020,0,0.19027,0
+plain,hazelnut,test,clean,good/021,0,0.16899,0
+plain,hazelnut,test,clean,good/022,0,0.20667,0
+plain,hazelnut,test,clean,good/023,0,0.21868,0
+plain,hazelnut,test,clean,good/024,0,0.17157,0
+plain,hazelnut,test,clean,good/025,0,0.19615,0
+plain,hazelnut,test,clean,good/026,0,0.16096,0
+plain,hazelnut,test,clean,good/027,0,0.22159,0
+plain,hazelnut,test,clean,good/028,0,0.19252,0
+plain,hazelnut,test,clean,good/029,0,0.15086,0
+plain,hazelnut,test,clean,good/030,0,0.19187,0
+plain,hazelnut,test,clean,good/031,0,0.20421,0
+plain,hazelnut,test,clean,good/032,0,0.18325,0
+plain,hazelnut,test,clean,good/033,0,0.18243,0
+plain,hazelnut,test,clean,good/034,0,0.16466,0
+plain,hazelnut,test,clean,good/035,0,0.18561,0
+plain,hazelnut,test,clean,good/036,0,0.19575,0
+plain,hazelnut,test,clean,good/037,0,0.1733,0
+plain,hazelnut,test,clean,good/038,0,0.2051,0
+plain,hazelnut,test,clean,good/039,0,0.21899,0
+plain,hazelnut,test,clean,crack/000,1,0.44398,0
+plain,hazelnut,test,clean,crack/001,1,0.44484,0
+plain,hazelnut,test,clean,crack/002,1,0.40257,0
+plain,hazelnut,test,clean,crack/003,1,0.3445,0
+plain,hazelnut,test,clean,crack/004,1,0.4078,0
+plain,hazelnut,test,clean,crack/005,1,0.34987,0
+plain,hazelnut,test,clean,crack/006,1,0.37738,0
+plain,hazelnut,test,clean,crack/007,1,0.52103,0
+plain,hazelnut,test,clean,crack/008,1,0.49857,0
+plain,hazelnut,test,clean,crack/009,1,0.49342,0
+plain,hazelnut,test,clean,crack/010,1,0.47447,0
+plain,hazelnut,test,clean,crack/011,1,0.47727,0
+plain,hazelnut,test,clean,crack/012,1,0.33714,0
+plain,hazelnut,test,clean,crack/013,1,0.34985,0
+plain,hazelnut,test,clean,crack/014,1,0.39864,0
+plain,hazelnut,test,clean,crack/015,1,0.44273,0
+plain,hazelnut,test,clean,crack/016,1,0.35469,0
+plain,hazelnut,test,clean,crack/017,1,0.43448,0
+plain,hazelnut,test,clean,cut/000,1,0.24528,0
+plain,hazelnut,test,clean,cut/001,1,0.35701,0
+plain,hazelnut,test,clean,cut/002,1,0.3577,0
+plain,hazelnut,test,clean,cut/003,1,0.40787,0
+plain,hazelnut,test,clean,cut/004,1,0.37792,0
+plain,hazelnut,test,clean,cut/005,1,0.33099,0
+plain,hazelnut,test,clean,cut/006,1,0.29687,0
+plain,hazelnut,test,clean,cut/007,1,0.35433,0
+plain,hazelnut,test,clean,cut/008,1,0.3304,0
+plain,hazelnut,test,clean,cut/009,1,0.32904,0
+plain,hazelnut,test,clean,cut/010,1,0.3361,0
+plain,hazelnut,test,clean,cut/011,1,0.29309,0
+plain,hazelnut,test,clean,cut/012,1,0.3246,0
+plain,hazelnut,test,clean,cut/013,1,0.28242,0
+plain,hazelnut,test,clean,cut/014,1,0.37488,0
+plain,hazelnut,test,clean,cut/015,1,0.36244,0
+plain,hazelnut,test,clean,cut/016,1,0.36475,0
+plain,hazelnut,test,clean,hole/000,1,0.42038,0
+plain,hazelnut,test,clean,hole/001,1,0.37637,0
+plain,hazelnut,test,clean,hole/002,1,0.36919,0
+plain,hazelnut,test,clean,hole/003,1,0.42066,0
+plain,hazelnut,test,clean,hole/004,1,0.41403,0
+plain,hazelnut,test,clean,hole/005,1,0.39276,0
+plain,hazelnut,test,clean,hole/006,1,0.40087,0
+plain,hazelnut,test,clean,hole/007,1,0.44138,0
+plain,hazelnut,test,clean,hole/008,1,0.29747,0
+plain,hazelnut,test,clean,hole/009,1,0.3732,0
+plain,hazelnut,test,clean,hole/010,1,0.46616,0
+plain,hazelnut,test,clean,hole/011,1,0.37308,0
+plain,hazelnut,test,clean,hole/012,1,0.43154,0
+plain,hazelnut,test,clean,hole/013,1,0.40793,0
+plain,hazelnut,test,clean,hole/014,1,0.42402,0
+plain,hazelnut,test,clean,hole/015,1,0.31391,0
+plain,hazelnut,test,clean,hole/016,1,0.37273,0
+plain,hazelnut,test,clean,hole/017,1,0.38769,0
+plain,hazelnut,test,clean,print/000,1,0.35862,0
+plain,hazelnut,test,clean,print/001,1,0.45315,0
+plain,hazelnut,test,clean,print/002,1,0.49583,0
+plain,hazelnut,test,clean,print/003,1,0.3076,0
+plain,hazelnut,test,clean,print/004,1,0.43324,0
+plain,hazelnut,test,clean,print/005,1,0.41481,0
+plain,hazelnut,test,clean,print/006,1,0.39464,0
+plain,hazelnut,test,clean,print/007,1,0.39675,0
+plain,hazelnut,test,clean,print/008,1,0.66393,0
+plain,hazelnut,test,clean,print/009,1,0.26367,0
+plain,hazelnut,test,clean,print/010,1,0.42157,0
+plain,hazelnut,test,clean,print/011,1,0.42836,0
+plain,hazelnut,test,clean,print/012,1,0.45837,0
+plain,hazelnut,test,clean,print/013,1,0.27098,0
+plain,hazelnut,test,clean,print/014,1,0.34354,0
+plain,hazelnut,test,clean,print/015,1,0.35168,0
+plain,hazelnut,test,clean,print/016,1,0.38212,0
+varied,hazelnut,test,clean,good/000,0,0.18477,0
+varied,hazelnut,test,clean,good/001,0,0.22298,0
+varied,hazelnut,test,clean,good/002,0,0.23483,0
+varied,hazelnut,test,clean,good/003,0,0.18176,0
+varied,hazelnut,test,clean,good/004,0,0.19365,0
+varied,hazelnut,test,clean,good/005,0,0.21376,0
+varied,hazelnut,test,clean,good/006,0,0.17254,0
+varied,hazelnut,test,clean,good/007,0,0.20249,0
+varied,hazelnut,test,clean,good/008,0,0.21568,0
+varied,hazelnut,test,clean,good/009,0,0.17827,0
+varied,hazelnut,test,clean,good/010,0,0.16256,0
+varied,hazelnut,test,clean,good/011,0,0.23174,0
+varied,hazelnut,test,clean,good/012,0,0.22896,0
+varied,hazelnut,test,clean,good/013,0,0.2081,0
+varied,hazelnut,test,clean,good/014,0,0.2354,0
+varied,hazelnut,test,clean,good/015,0,0.19475,0
+varied,hazelnut,test,clean,good/016,0,0.21566,0
+varied,hazelnut,test,clean,good/017,0,0.2135,0
+varied,hazelnut,test,clean,good/018,0,0.19744,0
+varied,hazelnut,test,clean,good/019,0,0.21317,0
+varied,hazelnut,test,clean,good/020,0,0.18552,0
+varied,hazelnut,test,clean,good/021,0,0.1602,0
+varied,hazelnut,test,clean,good/022,0,0.22439,0
+varied,hazelnut,test,clean,good/023,0,0.21037,0
+varied,hazelnut,test,clean,good/024,0,0.181,0
+varied,hazelnut,test,clean,good/025,0,0.20104,0
+varied,hazelnut,test,clean,good/026,0,0.15387,0
+varied,hazelnut,test,clean,good/027,0,0.22786,0
+varied,hazelnut,test,clean,good/028,0,0.19315,0
+varied,hazelnut,test,clean,good/029,0,0.14817,0
+varied,hazelnut,test,clean,good/030,0,0.18132,0
+varied,hazelnut,test,clean,good/031,0,0.21155,0
+varied,hazelnut,test,clean,good/032,0,0.18501,0
+varied,hazelnut,test,clean,good/033,0,0.18691,0
+varied,hazelnut,test,clean,good/034,0,0.16337,0
+varied,hazelnut,test,clean,good/035,0,0.18954,0
+varied,hazelnut,test,clean,good/036,0,0.19318,0
+varied,hazelnut,test,clean,good/037,0,0.15875,0
+varied,hazelnut,test,clean,good/038,0,0.2061,0
+varied,hazelnut,test,clean,good/039,0,0.22442,0
+varied,hazelnut,test,clean,crack/000,1,0.44578,0
+varied,hazelnut,test,clean,crack/001,1,0.44819,0
+varied,hazelnut,test,clean,crack/002,1,0.41033,0
+varied,hazelnut,test,clean,crack/003,1,0.36659,0
+varied,hazelnut,test,clean,crack/004,1,0.40316,0
+varied,hazelnut,test,clean,crack/005,1,0.39193,0
+varied,hazelnut,test,clean,crack/006,1,0.38695,0
+varied,hazelnut,test,clean,crack/007,1,0.52529,0
+varied,hazelnut,test,clean,crack/008,1,0.49187,0
+varied,hazelnut,test,clean,crack/009,1,0.49423,0
+varied,hazelnut,test,clean,crack/010,1,0.4843,0
+varied,hazelnut,test,clean,crack/011,1,0.48101,0
+varied,hazelnut,test,clean,crack/012,1,0.33834,0
+varied,hazelnut,test,clean,crack/013,1,0.36639,0
+varied,hazelnut,test,clean,crack/014,1,0.3954,0
+varied,hazelnut,test,clean,crack/015,1,0.45229,0
+varied,hazelnut,test,clean,crack/016,1,0.34618,0
+varied,hazelnut,test,clean,crack/017,1,0.44447,0
+varied,hazelnut,test,clean,cut/000,1,0.24763,0
+varied,hazelnut,test,clean,cut/001,1,0.3477,0
+varied,hazelnut,test,clean,cut/002,1,0.35067,0
+varied,hazelnut,test,clean,cut/003,1,0.41346,0
+varied,hazelnut,test,clean,cut/004,1,0.37849,0
+varied,hazelnut,test,clean,cut/005,1,0.33535,0
+varied,hazelnut,test,clean,cut/006,1,0.30827,0
+varied,hazelnut,test,clean,cut/007,1,0.34752,0
+varied,hazelnut,test,clean,cut/008,1,0.36672,0
+varied,hazelnut,test,clean,cut/009,1,0.31047,0
+varied,hazelnut,test,clean,cut/010,1,0.32737,0
+varied,hazelnut,test,clean,cut/011,1,0.29547,0
+varied,hazelnut,test,clean,cut/012,1,0.29849,0
+varied,hazelnut,test,clean,cut/013,1,0.29528,0
+varied,hazelnut,test,clean,cut/014,1,0.37003,0
+varied,hazelnut,test,clean,cut/015,1,0.36518,0
+varied,hazelnut,test,clean,cut/016,1,0.36915,0
+varied,hazelnut,test,clean,hole/000,1,0.423,0
+varied,hazelnut,test,clean,hole/001,1,0.41359,0
+varied,hazelnut,test,clean,hole/002,1,0.37838,0
+varied,hazelnut,test,clean,hole/003,1,0.4808,0
+varied,hazelnut,test,clean,hole/004,1,0.46194,0
+varied,hazelnut,test,clean,hole/005,1,0.43703,0
+varied,hazelnut,test,clean,hole/006,1,0.4197,0
+varied,hazelnut,test,clean,hole/007,1,0.42548,0
+varied,hazelnut,test,clean,hole/008,1,0.31012,0
+varied,hazelnut,test,clean,hole/009,1,0.37817,0
+varied,hazelnut,test,clean,hole/010,1,0.50223,0
+varied,hazelnut,test,clean,hole/011,1,0.37954,0
+varied,hazelnut,test,clean,hole/012,1,0.46504,0
+varied,hazelnut,test,clean,hole/013,1,0.42879,0
+varied,hazelnut,test,clean,hole/014,1,0.47477,0
+varied,hazelnut,test,clean,hole/015,1,0.39736,0
+varied,hazelnut,test,clean,hole/016,1,0.38294,0
+varied,hazelnut,test,clean,hole/017,1,0.41698,0
+varied,hazelnut,test,clean,print/000,1,0.35346,0
+varied,hazelnut,test,clean,print/001,1,0.43004,0
+varied,hazelnut,test,clean,print/002,1,0.4989,0
+varied,hazelnut,test,clean,print/003,1,0.30045,0
+varied,hazelnut,test,clean,print/004,1,0.40732,0
+varied,hazelnut,test,clean,print/005,1,0.32662,0
+varied,hazelnut,test,clean,print/006,1,0.40072,0
+varied,hazelnut,test,clean,print/007,1,0.40514,0
+varied,hazelnut,test,clean,print/008,1,0.67254,0
+varied,hazelnut,test,clean,print/009,1,0.28365,0
+varied,hazelnut,test,clean,print/010,1,0.42187,0
+varied,hazelnut,test,clean,print/011,1,0.3994,0
+varied,hazelnut,test,clean,print/012,1,0.46511,0
+varied,hazelnut,test,clean,print/013,1,0.27226,0
+varied,hazelnut,test,clean,print/014,1,0.27736,0
+varied,hazelnut,test,clean,print/015,1,0.34191,0
+varied,hazelnut,test,clean,print/016,1,0.37057,0
+plain,hazelnut,test,brighter,good/000,0,0.17951,0
+plain,hazelnut,test,brighter,good/001,0,0.22217,0
+plain,hazelnut,test,brighter,good/002,0,0.2099,0
+plain,hazelnut,test,brighter,good/004,0,0.18633,0
+plain,hazelnut,test,brighter,good/005,0,0.20237,0
+plain,hazelnut,test,brighter,good/006,0,0.16351,0
+plain,hazelnut,test,brighter,good/008,0,0.20866,0
+plain,hazelnut,test,brighter,good/009,0,0.16818,0
+plain,hazelnut,test,brighter,good/010,0,0.1677,0
+plain,hazelnut,test,brighter,good/012,0,0.2263,0
+plain,hazelnut,test,brighter,good/013,0,0.20597,0
+plain,hazelnut,test,brighter,good/014,0,0.21836,0
+plain,hazelnut,test,brighter,good/016,0,0.19409,0
+plain,hazelnut,test,brighter,good/017,0,0.18834,0
+plain,hazelnut,test,brighter,good/018,0,0.20326,0
+plain,hazelnut,test,brighter,good/020,0,0.18315,0
+plain,hazelnut,test,brighter,good/021,0,0.17221,0
+plain,hazelnut,test,brighter,good/022,0,0.20925,0
+plain,hazelnut,test,brighter,good/024,0,0.17243,0
+plain,hazelnut,test,brighter,good/025,0,0.20051,0
+plain,hazelnut,test,brighter,good/026,0,0.15755,0
+plain,hazelnut,test,brighter,good/028,0,0.19365,0
+plain,hazelnut,test,brighter,good/029,0,0.14882,0
+plain,hazelnut,test,brighter,good/030,0,0.19616,0
+plain,hazelnut,test,brighter,good/032,0,0.18849,0
+plain,hazelnut,test,brighter,good/033,0,0.18388,0
+plain,hazelnut,test,brighter,good/034,0,0.16294,0
+plain,hazelnut,test,brighter,good/036,0,0.19683,0
+plain,hazelnut,test,brighter,good/037,0,0.16995,0
+plain,hazelnut,test,brighter,good/039,0,0.21771,0
+plain,hazelnut,test,brighter,crack/000,1,0.4461,0
+plain,hazelnut,test,brighter,crack/002,1,0.40611,0
+plain,hazelnut,test,brighter,crack/004,1,0.40454,0
+plain,hazelnut,test,brighter,crack/007,1,0.51683,0
+plain,hazelnut,test,brighter,crack/009,1,0.4909,0
+plain,hazelnut,test,brighter,crack/011,1,0.47277,0
+plain,hazelnut,test,brighter,crack/014,1,0.4029,0
+plain,hazelnut,test,brighter,crack/016,1,0.35608,0
+plain,hazelnut,test,brighter,cut/001,1,0.34947,0
+plain,hazelnut,test,brighter,cut/003,1,0.40593,0
+plain,hazelnut,test,brighter,cut/005,1,0.31483,0
+plain,hazelnut,test,brighter,cut/008,1,0.32885,0
+plain,hazelnut,test,brighter,cut/010,1,0.3359,0
+plain,hazelnut,test,brighter,cut/012,1,0.32483,0
+plain,hazelnut,test,brighter,cut/015,1,0.37294,0
+plain,hazelnut,test,brighter,hole/000,1,0.41481,0
+plain,hazelnut,test,brighter,hole/003,1,0.41813,0
+plain,hazelnut,test,brighter,hole/005,1,0.39334,0
+plain,hazelnut,test,brighter,hole/007,1,0.44427,0
+plain,hazelnut,test,brighter,hole/010,1,0.46558,0
+plain,hazelnut,test,brighter,hole/012,1,0.43184,0
+plain,hazelnut,test,brighter,hole/014,1,0.4231,0
+plain,hazelnut,test,brighter,hole/017,1,0.38905,0
+plain,hazelnut,test,brighter,print/001,1,0.45429,0
+plain,hazelnut,test,brighter,print/004,1,0.45371,0
+plain,hazelnut,test,brighter,print/006,1,0.41793,0
+plain,hazelnut,test,brighter,print/008,1,0.70621,0
+plain,hazelnut,test,brighter,print/011,1,0.40406,0
+plain,hazelnut,test,brighter,print/013,1,0.28292,0
+plain,hazelnut,test,brighter,print/016,1,0.41197,0
+varied,hazelnut,test,brighter,good/000,0,0.18527,0
+varied,hazelnut,test,brighter,good/001,0,0.22565,0
+varied,hazelnut,test,brighter,good/002,0,0.2392,0
+varied,hazelnut,test,brighter,good/004,0,0.19033,0
+varied,hazelnut,test,brighter,good/005,0,0.2157,0
+varied,hazelnut,test,brighter,good/006,0,0.17567,0
+varied,hazelnut,test,brighter,good/008,0,0.21625,0
+varied,hazelnut,test,brighter,good/009,0,0.17109,0
+varied,hazelnut,test,brighter,good/010,0,0.16198,0
+varied,hazelnut,test,brighter,good/012,0,0.22957,0
+varied,hazelnut,test,brighter,good/013,0,0.20883,0
+varied,hazelnut,test,brighter,good/014,0,0.23457,0
+varied,hazelnut,test,brighter,good/016,0,0.21627,0
+varied,hazelnut,test,brighter,good/017,0,0.21391,0
+varied,hazelnut,test,brighter,good/018,0,0.20112,0
+varied,hazelnut,test,brighter,good/020,0,0.1767,0
+varied,hazelnut,test,brighter,good/021,0,0.16341,0
+varied,hazelnut,test,brighter,good/022,0,0.22622,0
+varied,hazelnut,test,brighter,good/024,0,0.18063,0
+varied,hazelnut,test,brighter,good/025,0,0.20781,0
+varied,hazelnut,test,brighter,good/026,0,0.15355,0
+varied,hazelnut,test,brighter,good/028,0,0.1962,0
+varied,hazelnut,test,brighter,good/029,0,0.14935,0
+varied,hazelnut,test,brighter,good/030,0,0.18227,0
+varied,hazelnut,test,brighter,good/032,0,0.18861,0
+varied,hazelnut,test,brighter,good/033,0,0.18896,0
+varied,hazelnut,test,brighter,good/034,0,0.16338,0
+varied,hazelnut,test,brighter,good/036,0,0.19397,0
+varied,hazelnut,test,brighter,good/037,0,0.16041,0
+varied,hazelnut,test,brighter,good/039,0,0.22283,0
+varied,hazelnut,test,brighter,crack/000,1,0.44345,0
+varied,hazelnut,test,brighter,crack/002,1,0.41405,0
+varied,hazelnut,test,brighter,crack/004,1,0.39852,0
+varied,hazelnut,test,brighter,crack/007,1,0.52207,0
+varied,hazelnut,test,brighter,crack/009,1,0.49396,0
+varied,hazelnut,test,brighter,crack/011,1,0.47511,0
+varied,hazelnut,test,brighter,crack/014,1,0.4016,0
+varied,hazelnut,test,brighter,crack/016,1,0.34241,0
+varied,hazelnut,test,brighter,cut/001,1,0.34001,0
+varied,hazelnut,test,brighter,cut/003,1,0.40807,0
+varied,hazelnut,test,brighter,cut/005,1,0.317,0
+varied,hazelnut,test,brighter,cut/008,1,0.36708,0
+varied,hazelnut,test,brighter,cut/010,1,0.3248,0
+varied,hazelnut,test,brighter,cut/012,1,0.2988,0
+varied,hazelnut,test,brighter,cut/015,1,0.37349,0
+varied,hazelnut,test,brighter,hole/000,1,0.42316,0
+varied,hazelnut,test,brighter,hole/003,1,0.47721,0
+varied,hazelnut,test,brighter,hole/005,1,0.43972,0
+varied,hazelnut,test,brighter,hole/007,1,0.42503,0
+varied,hazelnut,test,brighter,hole/010,1,0.50607,0
+varied,hazelnut,test,brighter,hole/012,1,0.4638,0
+varied,hazelnut,test,brighter,hole/014,1,0.47217,0
+varied,hazelnut,test,brighter,hole/017,1,0.41748,0
+varied,hazelnut,test,brighter,print/001,1,0.45041,0
+varied,hazelnut,test,brighter,print/004,1,0.44382,0
+varied,hazelnut,test,brighter,print/006,1,0.42197,0
+varied,hazelnut,test,brighter,print/008,1,0.71141,0
+varied,hazelnut,test,brighter,print/011,1,0.36558,0
+varied,hazelnut,test,brighter,print/013,1,0.28472,0
+varied,hazelnut,test,brighter,print/016,1,0.40583,0
+plain,hazelnut,test,camera moved,good/000,0,0.18505,0
+plain,hazelnut,test,camera moved,good/001,0,0.23367,0
+plain,hazelnut,test,camera moved,good/002,0,0.22761,0
+plain,hazelnut,test,camera moved,good/004,0,0.18943,0
+plain,hazelnut,test,camera moved,good/005,0,0.19189,0
+plain,hazelnut,test,camera moved,good/006,0,0.17046,0
+plain,hazelnut,test,camera moved,good/008,0,0.19535,0
+plain,hazelnut,test,camera moved,good/009,0,0.17408,0
+plain,hazelnut,test,camera moved,good/010,0,0.17045,0
+plain,hazelnut,test,camera moved,good/012,0,0.22438,0
+plain,hazelnut,test,camera moved,good/013,0,0.20641,0
+plain,hazelnut,test,camera moved,good/014,0,0.22657,0
+plain,hazelnut,test,camera moved,good/016,0,0.19202,0
+plain,hazelnut,test,camera moved,good/017,0,0.1821,0
+plain,hazelnut,test,camera moved,good/018,0,0.20081,0
+plain,hazelnut,test,camera moved,good/020,0,0.18949,0
+plain,hazelnut,test,camera moved,good/021,0,0.16048,0
+plain,hazelnut,test,camera moved,good/022,0,0.19339,0
+plain,hazelnut,test,camera moved,good/024,0,0.17338,0
+plain,hazelnut,test,camera moved,good/025,0,0.19257,0
+plain,hazelnut,test,camera moved,good/026,0,0.16532,0
+plain,hazelnut,test,camera moved,good/028,0,0.18255,0
+plain,hazelnut,test,camera moved,good/029,0,0.14436,0
+plain,hazelnut,test,camera moved,good/030,0,0.18254,0
+plain,hazelnut,test,camera moved,good/032,0,0.18283,0
+plain,hazelnut,test,camera moved,good/033,0,0.17806,0
+plain,hazelnut,test,camera moved,good/034,0,0.17412,0
+plain,hazelnut,test,camera moved,good/036,0,0.20331,0
+plain,hazelnut,test,camera moved,good/037,0,0.15952,0
+plain,hazelnut,test,camera moved,good/039,0,0.23596,0
+plain,hazelnut,test,camera moved,crack/000,1,0.46037,0
+plain,hazelnut,test,camera moved,crack/002,1,0.40486,0
+plain,hazelnut,test,camera moved,crack/004,1,0.42036,0
+plain,hazelnut,test,camera moved,crack/007,1,0.51665,0
+plain,hazelnut,test,camera moved,crack/009,1,0.48077,0
+plain,hazelnut,test,camera moved,crack/011,1,0.45025,0
+plain,hazelnut,test,camera moved,crack/014,1,0.42132,0
+plain,hazelnut,test,camera moved,crack/016,1,0.37339,0
+plain,hazelnut,test,camera moved,cut/001,1,0.37702,0
+plain,hazelnut,test,camera moved,cut/003,1,0.42149,0
+plain,hazelnut,test,camera moved,cut/005,1,0.32097,0
+plain,hazelnut,test,camera moved,cut/008,1,0.32904,0
+plain,hazelnut,test,camera moved,cut/010,1,0.32895,0
+plain,hazelnut,test,camera moved,cut/012,1,0.32638,0
+plain,hazelnut,test,camera moved,cut/015,1,0.37209,0
+plain,hazelnut,test,camera moved,hole/000,1,0.40041,0
+plain,hazelnut,test,camera moved,hole/003,1,0.3973,0
+plain,hazelnut,test,camera moved,hole/005,1,0.39013,0
+plain,hazelnut,test,camera moved,hole/007,1,0.44012,0
+plain,hazelnut,test,camera moved,hole/010,1,0.46332,0
+plain,hazelnut,test,camera moved,hole/012,1,0.42996,0
+plain,hazelnut,test,camera moved,hole/014,1,0.44251,0
+plain,hazelnut,test,camera moved,hole/017,1,0.4133,0
+plain,hazelnut,test,camera moved,print/001,1,0.46821,0
+plain,hazelnut,test,camera moved,print/004,1,0.40854,0
+plain,hazelnut,test,camera moved,print/006,1,0.46797,0
+plain,hazelnut,test,camera moved,print/008,1,0.68356,0
+plain,hazelnut,test,camera moved,print/011,1,0.41,0
+plain,hazelnut,test,camera moved,print/013,1,0.29894,0
+plain,hazelnut,test,camera moved,print/016,1,0.38649,0
+varied,hazelnut,test,camera moved,good/000,0,0.19078,0
+varied,hazelnut,test,camera moved,good/001,0,0.24261,0
+varied,hazelnut,test,camera moved,good/002,0,0.23511,0
+varied,hazelnut,test,camera moved,good/004,0,0.19993,0
+varied,hazelnut,test,camera moved,good/005,0,0.19904,0
+varied,hazelnut,test,camera moved,good/006,0,0.16761,0
+varied,hazelnut,test,camera moved,good/008,0,0.20092,0
+varied,hazelnut,test,camera moved,good/009,0,0.18783,0
+varied,hazelnut,test,camera moved,good/010,0,0.16962,0
+varied,hazelnut,test,camera moved,good/012,0,0.22608,0
+varied,hazelnut,test,camera moved,good/013,0,0.21116,0
+varied,hazelnut,test,camera moved,good/014,0,0.23471,0
+varied,hazelnut,test,camera moved,good/016,0,0.21094,0
+varied,hazelnut,test,camera moved,good/017,0,0.20456,0
+varied,hazelnut,test,camera moved,good/018,0,0.19951,0
+varied,hazelnut,test,camera moved,good/020,0,0.19632,0
+varied,hazelnut,test,camera moved,good/021,0,0.15332,0
+varied,hazelnut,test,camera moved,good/022,0,0.21714,0
+varied,hazelnut,test,camera moved,good/024,0,0.16762,0
+varied,hazelnut,test,camera moved,good/025,0,0.1955,0
+varied,hazelnut,test,camera moved,good/026,0,0.16326,0
+varied,hazelnut,test,camera moved,good/028,0,0.18546,0
+varied,hazelnut,test,camera moved,good/029,0,0.15209,0
+varied,hazelnut,test,camera moved,good/030,0,0.18511,0
+varied,hazelnut,test,camera moved,good/032,0,0.19263,0
+varied,hazelnut,test,camera moved,good/033,0,0.18775,0
+varied,hazelnut,test,camera moved,good/034,0,0.17024,0
+varied,hazelnut,test,camera moved,good/036,0,0.20168,0
+varied,hazelnut,test,camera moved,good/037,0,0.14992,0
+varied,hazelnut,test,camera moved,good/039,0,0.2314,0
+varied,hazelnut,test,camera moved,crack/000,1,0.46845,0
+varied,hazelnut,test,camera moved,crack/002,1,0.4079,0
+varied,hazelnut,test,camera moved,crack/004,1,0.40925,0
+varied,hazelnut,test,camera moved,crack/007,1,0.5168,0
+varied,hazelnut,test,camera moved,crack/009,1,0.47949,0
+varied,hazelnut,test,camera moved,crack/011,1,0.47071,0
+varied,hazelnut,test,camera moved,crack/014,1,0.43324,0
+varied,hazelnut,test,camera moved,crack/016,1,0.36293,0
+varied,hazelnut,test,camera moved,cut/001,1,0.36169,0
+varied,hazelnut,test,camera moved,cut/003,1,0.42142,0
+varied,hazelnut,test,camera moved,cut/005,1,0.32943,0
+varied,hazelnut,test,camera moved,cut/008,1,0.37383,0
+varied,hazelnut,test,camera moved,cut/010,1,0.31833,0
+varied,hazelnut,test,camera moved,cut/012,1,0.29986,0
+varied,hazelnut,test,camera moved,cut/015,1,0.37334,0
+varied,hazelnut,test,camera moved,hole/000,1,0.41559,0
+varied,hazelnut,test,camera moved,hole/003,1,0.46146,0
+varied,hazelnut,test,camera moved,hole/005,1,0.42808,0
+varied,hazelnut,test,camera moved,hole/007,1,0.42945,0
+varied,hazelnut,test,camera moved,hole/010,1,0.51143,0
+varied,hazelnut,test,camera moved,hole/012,1,0.4697,0
+varied,hazelnut,test,camera moved,hole/014,1,0.48239,0
+varied,hazelnut,test,camera moved,hole/017,1,0.44899,0
+varied,hazelnut,test,camera moved,print/001,1,0.44399,0
+varied,hazelnut,test,camera moved,print/004,1,0.35376,0
+varied,hazelnut,test,camera moved,print/006,1,0.47167,0
+varied,hazelnut,test,camera moved,print/008,1,0.69609,0
+varied,hazelnut,test,camera moved,print/011,1,0.36475,0
+varied,hazelnut,test,camera moved,print/013,1,0.30014,0
+varied,hazelnut,test,camera moved,print/016,1,0.37063,0

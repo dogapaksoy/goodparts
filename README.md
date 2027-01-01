@@ -4,7 +4,19 @@
 focus or camera position changes after setup.** Photos too blurred to judge are refused.
 
 Work in progress. Four circuit boards from [VisA](https://github.com/amazon-science/spot-diff)
-(CC BY 4.0) were used for development, the other eight products once, for the final test.
+(CC BY 4.0) were used for development, VisA's other eight products for a first test and the 15
+products of MVTec AD for a second one.
+
+## Short version
+
+| unseen products | as set up: AUROC | after a camera shift: AUROC | after a camera shift: false alarms |
+|---|---|---|---|
+| VisA, 8 products | **0.93** → 0.89 | 0.88 → 0.87 | 27% → 12% |
+| MVTec AD, 15 products | **0.98** → 0.98 | 0.91 → **0.96** | 50% → 38% |
+
+Plain PatchCore → this system. **Under the conditions it was set up for, plain PatchCore is the
+better choice on both.** When the camera moves, this system raises fewer false alarms on both,
+though 38% is still far too many for a real line.
 
 ## Final test: eight products never looked at before
 
@@ -29,13 +41,31 @@ loosely, and the fryum fills the photo and touches its border, so the crop cuts 
 
 **This could have been known at setup, without a single defect.** On those three products
 94–100% of the *good* photos have a part of "unusual" size; on the five others 0–2%
-([diagnosis](results/final/diagnosis.md)). The next step is a setup check that falls back to
-whole photos and says so. It was found by looking at this test, so it has to prove itself on
-other data.
+([diagnosis](results/final/diagnosis.md)). That led to a setup check, tested next.
 
 Under changed conditions (means over the eight products): after a camera shift false alarms
 are 27% → 12%, in brighter light 16% → 11%; 88% of out-of-focus and 83% of motion-blurred
 photos are refused, against 1% of normal ones. [All tables](results/final/report.md).
+
+## Second test: does a setup check repair it?
+
+If more than half of the good photos have an unusual part size, the system now inspects whole
+photos and says so. The [protocol](results/mvtec/PROTOCOL.md) was again committed first.
+
+| mean over 15 products | baseline | without check | with check |
+|---|---|---|---|
+| AUROC | **0.984** [0.979, 0.989] | 0.973 [0.965, 0.980] | 0.976 [0.969, 0.982] |
+| false alarms | 10% | 8% | 7% |
+| defects caught | **93%** | 86% | 83% |
+
+**Mostly no.** The check refused one product of 15 (screw: AUROC 0.86 → 0.90). The losses are
+elsewhere, on products where the size is stable: transistor 0.99 → 0.94, grid 1.00 → 0.96,
+metal_nut 1.00 → 0.97. So the check catches the failure it was built for, but that failure was
+only part of the problem.
+
+A likely cause, not yet tested here: the middle layers were chosen on four circuit boards, where
+they won clearly. On the three VisA products inspected as whole photos the last block was much
+better ([numbers](results/dev-check/fallback.csv)). [All tables](results/mvtec/report.md).
 
 ## Development boards
 

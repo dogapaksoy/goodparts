@@ -1,0 +1,313 @@
+setup,part,role,condition,image,defect,score,refused
+plain,toothbrush,calibration,clean,good/012,0,0.09653,0
+plain,toothbrush,calibration,clean,good/033,0,0.10703,0
+plain,toothbrush,calibration,clean,good/029,0,0.08427,0
+plain,toothbrush,calibration,clean,good/036,0,0.08878,0
+plain,toothbrush,calibration,clean,good/044,0,0.12298,0
+plain,toothbrush,calibration,clean,good/042,0,0.07687,0
+plain,toothbrush,calibration,clean,good/047,0,0.0781,0
+plain,toothbrush,calibration,clean,good/005,0,0.09406,0
+plain,toothbrush,calibration,clean,good/007,0,0.10375,0
+plain,toothbrush,calibration,clean,good/050,0,0.09043,0
+plain,toothbrush,calibration,clean,good/055,0,0.0985,0
+plain,toothbrush,calibration,clean,good/058,0,0.07935,0
+varied,toothbrush,calibration,clean,good/012,0,0.10557,0
+varied,toothbrush,calibration,clean,good/033,0,0.10932,0
+varied,toothbrush,calibration,clean,good/029,0,0.09082,0
+varied,toothbrush,calibration,clean,good/036,0,0.10047,0
+varied,toothbrush,calibration,clean,good/044,0,0.13703,0
+varied,toothbrush,calibration,clean,good/042,0,0.0814,0
+varied,toothbrush,calibration,clean,good/047,0,0.08241,0
+varied,toothbrush,calibration,clean,good/005,0,0.10009,0
+varied,toothbrush,calibration,clean,good/007,0,0.11332,0
+varied,toothbrush,calibration,clean,good/050,0,0.09577,0
+varied,toothbrush,calibration,clean,good/055,0,0.10969,0
+varied,toothbrush,calibration,clean,good/058,0,0.08341,0
+varied,toothbrush,calibration,setup darker,good/012,0,0.10282,0
+varied,toothbrush,calibration,setup darker,good/033,0,0.10859,0
+varied,toothbrush,calibration,setup darker,good/029,0,0.09207,0
+varied,toothbrush,calibration,setup darker,good/036,0,0.10212,0
+varied,toothbrush,calibration,setup darker,good/044,0,0.13852,0
+varied,toothbrush,calibration,setup darker,good/042,0,0.08256,0
+varied,toothbrush,calibration,setup darker,good/047,0,0.0826,0
+varied,toothbrush,calibration,setup darker,good/005,0,0.10126,0
+varied,toothbrush,calibration,setup darker,good/007,0,0.11123,0
+varied,toothbrush,calibration,setup darker,good/050,0,0.09537,0
+varied,toothbrush,calibration,setup darker,good/055,0,0.11014,0
+varied,toothbrush,calibration,setup darker,good/058,0,0.08308,0
+varied,toothbrush,calibration,setup brighter,good/012,0,0.10653,0
+varied,toothbrush,calibration,setup brighter,good/033,0,0.10875,0
+varied,toothbrush,calibration,setup brighter,good/029,0,0.09131,0
+varied,toothbrush,calibration,setup brighter,good/036,0,0.10029,0
+varied,toothbrush,calibration,setup brighter,good/044,0,0.13687,0
+varied,toothbrush,calibration,setup brighter,good/042,0,0.08242,0
+varied,toothbrush,calibration,setup brighter,good/047,0,0.08113,0
+varied,toothbrush,calibration,setup brighter,good/005,0,0.09979,0
+varied,toothbrush,calibration,setup brighter,good/007,0,0.10845,0
+varied,toothbrush,calibration,setup brighter,good/050,0,0.09668,0
+varied,toothbrush,calibration,setup brighter,good/055,0,0.11237,0
+varied,toothbrush,calibration,setup brighter,good/058,0,0.08343,0
+varied,toothbrush,calibration,setup defocus,good/012,0,0.1042,1
+varied,toothbrush,calibration,setup defocus,good/033,0,0.11354,1
+varied,toothbrush,calibration,setup defocus,good/029,0,0.09268,1
+varied,toothbrush,calibration,setup defocus,good/036,0,0.0956,1
+varied,toothbrush,calibration,setup defocus,good/044,0,0.13424,1
+varied,toothbrush,calibration,setup defocus,good/042,0,0.08073,1
+varied,toothbrush,calibration,setup defocus,good/047,0,0.08076,1
+varied,toothbrush,calibration,setup defocus,good/005,0,0.10424,1
+varied,toothbrush,calibration,setup defocus,good/007,0,0.10784,1
+varied,toothbrush,calibration,setup defocus,good/050,0,0.09286,1
+varied,toothbrush,calibration,setup defocus,good/055,0,0.10573,1
+varied,toothbrush,calibration,setup defocus,good/058,0,0.08046,1
+plain,toothbrush,test,clean,good/000,0,0.08997,0
+plain,toothbrush,test,clean,good/001,0,0.09175,0
+plain,toothbrush,test,clean,good/002,0,0.08576,0
+plain,toothbrush,test,clean,good/003,0,0.10622,0
+plain,toothbrush,test,clean,good/004,0,0.09381,0
+plain,toothbrush,test,clean,good/005,0,0.06711,0
+plain,toothbrush,test,clean,good/006,0,0.09983,0
+plain,toothbrush,test,clean,good/007,0,0.09214,0
+plain,toothbrush,test,clean,good/008,0,0.0848,0
+plain,toothbrush,test,clean,good/009,0,0.09818,0
+plain,toothbrush,test,clean,good/010,0,0.08223,0
+plain,toothbrush,test,clean,good/011,0,0.0995,0
+plain,toothbrush,test,clean,defective/000,1,0.28582,0
+plain,toothbrush,test,clean,defective/001,1,0.14838,0
+plain,toothbrush,test,clean,defective/002,1,0.19824,0
+plain,toothbrush,test,clean,defective/003,1,0.18619,0
+plain,toothbrush,test,clean,defective/004,1,0.18227,0
+plain,toothbrush,test,clean,defective/005,1,0.24292,0
+plain,toothbrush,test,clean,defective/006,1,0.1833,0
+plain,toothbrush,test,clean,defective/007,1,0.16436,0
+plain,toothbrush,test,clean,defective/008,1,0.24163,0
+plain,toothbrush,test,clean,defective/009,1,0.21587,0
+plain,toothbrush,test,clean,defective/010,1,0.26393,0
+plain,toothbrush,test,clean,defective/011,1,0.16581,0
+plain,toothbrush,test,clean,defective/012,1,0.24594,0
+plain,toothbrush,test,clean,defective/013,1,0.16811,0
+plain,toothbrush,test,clean,defective/014,1,0.26734,0
+plain,toothbrush,test,clean,defective/015,1,0.27818,0
+plain,toothbrush,test,clean,defective/016,1,0.22907,0
+plain,toothbrush,test,clean,defective/017,1,0.39916,0
+plain,toothbrush,test,clean,defective/018,1,0.14175,0
+plain,toothbrush,test,clean,defective/019,1,0.2546,0
+plain,toothbrush,test,clean,defective/020,1,0.21535,0
+plain,toothbrush,test,clean,defective/021,1,0.14502,0
+plain,toothbrush,test,clean,defective/022,1,0.28137,0
+plain,toothbrush,test,clean,defective/023,1,0.28484,0
+plain,toothbrush,test,clean,defective/024,1,0.19485,0
+plain,toothbrush,test,clean,defective/025,1,0.26007,0
+plain,toothbrush,test,clean,defective/026,1,0.28311,0
+plain,toothbrush,test,clean,defective/027,1,0.13771,0
+plain,toothbrush,test,clean,defective/028,1,0.1938,0
+plain,toothbrush,test,clean,defective/029,1,0.28053,0
+varied,toothbrush,test,clean,good/000,0,0.09174,0
+varied,toothbrush,test,clean,good/001,0,0.09756,0
+varied,toothbrush,test,clean,good/002,0,0.08833,0
+varied,toothbrush,test,clean,good/003,0,0.11207,0
+varied,toothbrush,test,clean,good/004,0,0.09877,0
+varied,toothbrush,test,clean,good/005,0,0.07882,0
+varied,toothbrush,test,clean,good/006,0,0.10754,0
+varied,toothbrush,test,clean,good/007,0,0.09713,0
+varied,toothbrush,test,clean,good/008,0,0.08922,0
+varied,toothbrush,test,clean,good/009,0,0.1068,0
+varied,toothbrush,test,clean,good/010,0,0.08959,0
+varied,toothbrush,test,clean,good/011,0,0.1012,0
+varied,toothbrush,test,clean,defective/000,1,0.28816,0
+varied,toothbrush,test,clean,defective/001,1,0.14982,0
+varied,toothbrush,test,clean,defective/002,1,0.20298,0
+varied,toothbrush,test,clean,defective/003,1,0.19217,0
+varied,toothbrush,test,clean,defective/004,1,0.18275,0
+varied,toothbrush,test,clean,defective/005,1,0.24984,0
+varied,toothbrush,test,clean,defective/006,1,0.19165,0
+varied,toothbrush,test,clean,defective/007,1,0.17216,0
+varied,toothbrush,test,clean,defective/008,1,0.25231,0
+varied,toothbrush,test,clean,defective/009,1,0.21945,0
+varied,toothbrush,test,clean,defective/010,1,0.26744,0
+varied,toothbrush,test,clean,defective/011,1,0.16772,0
+varied,toothbrush,test,clean,defective/012,1,0.24654,0
+varied,toothbrush,test,clean,defective/013,1,0.17785,0
+varied,toothbrush,test,clean,defective/014,1,0.26761,0
+varied,toothbrush,test,clean,defective/015,1,0.28688,0
+varied,toothbrush,test,clean,defective/016,1,0.23189,0
+varied,toothbrush,test,clean,defective/017,1,0.3999,0
+varied,toothbrush,test,clean,defective/018,1,0.15093,0
+varied,toothbrush,test,clean,defective/019,1,0.26005,0
+varied,toothbrush,test,clean,defective/020,1,0.21682,0
+varied,toothbrush,test,clean,defective/021,1,0.14964,0
+varied,toothbrush,test,clean,defective/022,1,0.28362,0
+varied,toothbrush,test,clean,defective/023,1,0.28502,0
+varied,toothbrush,test,clean,defective/024,1,0.19598,0
+varied,toothbrush,test,clean,defective/025,1,0.26661,0
+varied,toothbrush,test,clean,defective/026,1,0.28641,0
+varied,toothbrush,test,clean,defective/027,1,0.14708,0
+varied,toothbrush,test,clean,defective/028,1,0.19992,0
+varied,toothbrush,test,clean,defective/029,1,0.28413,0
+plain,toothbrush,test,brighter,good/000,0,0.09192,0
+plain,toothbrush,test,brighter,good/001,0,0.09719,0
+plain,toothbrush,test,brighter,good/002,0,0.08832,0
+plain,toothbrush,test,brighter,good/003,0,0.11331,0
+plain,toothbrush,test,brighter,good/004,0,0.10036,0
+plain,toothbrush,test,brighter,good/005,0,0.07355,0
+plain,toothbrush,test,brighter,good/006,0,0.10577,0
+plain,toothbrush,test,brighter,good/007,0,0.09053,0
+plain,toothbrush,test,brighter,good/008,0,0.08862,0
+plain,toothbrush,test,brighter,good/009,0,0.09662,0
+plain,toothbrush,test,brighter,good/010,0,0.08177,0
+plain,toothbrush,test,brighter,good/011,0,0.09987,0
+plain,toothbrush,test,brighter,defective/000,1,0.28284,0
+plain,toothbrush,test,brighter,defective/001,1,0.14699,0
+plain,toothbrush,test,brighter,defective/002,1,0.19953,0
+plain,toothbrush,test,brighter,defective/003,1,0.18793,0
+plain,toothbrush,test,brighter,defective/004,1,0.18256,0
+plain,toothbrush,test,brighter,defective/005,1,0.24256,0
+plain,toothbrush,test,brighter,defective/006,1,0.18117,0
+plain,toothbrush,test,brighter,defective/007,1,0.16302,0
+plain,toothbrush,test,brighter,defective/008,1,0.24162,0
+plain,toothbrush,test,brighter,defective/009,1,0.21594,0
+plain,toothbrush,test,brighter,defective/010,1,0.26454,0
+plain,toothbrush,test,brighter,defective/011,1,0.16596,0
+plain,toothbrush,test,brighter,defective/012,1,0.25011,0
+plain,toothbrush,test,brighter,defective/013,1,0.17193,0
+plain,toothbrush,test,brighter,defective/014,1,0.26597,0
+plain,toothbrush,test,brighter,defective/015,1,0.27784,0
+plain,toothbrush,test,brighter,defective/016,1,0.22941,0
+plain,toothbrush,test,brighter,defective/017,1,0.39756,0
+plain,toothbrush,test,brighter,defective/018,1,0.14238,0
+plain,toothbrush,test,brighter,defective/019,1,0.25663,0
+plain,toothbrush,test,brighter,defective/020,1,0.21484,0
+plain,toothbrush,test,brighter,defective/021,1,0.15267,0
+plain,toothbrush,test,brighter,defective/022,1,0.27541,0
+plain,toothbrush,test,brighter,defective/023,1,0.28524,0
+plain,toothbrush,test,brighter,defective/024,1,0.19217,0
+plain,toothbrush,test,brighter,defective/025,1,0.25818,0
+plain,toothbrush,test,brighter,defective/026,1,0.2772,0
+plain,toothbrush,test,brighter,defective/027,1,0.13924,0
+plain,toothbrush,test,brighter,defective/028,1,0.19284,0
+plain,toothbrush,test,brighter,defective/029,1,0.28141,0
+varied,toothbrush,test,brighter,good/000,0,0.09478,0
+varied,toothbrush,test,brighter,good/001,0,0.10299,0
+varied,toothbrush,test,brighter,good/002,0,0.08895,0
+varied,toothbrush,test,brighter,good/003,0,0.11882,0
+varied,toothbrush,test,brighter,good/004,0,0.10505,0
+varied,toothbrush,test,brighter,good/005,0,0.08041,0
+varied,toothbrush,test,brighter,good/006,0,0.10927,0
+varied,toothbrush,test,brighter,good/007,0,0.09555,0
+varied,toothbrush,test,brighter,good/008,0,0.09101,0
+varied,toothbrush,test,brighter,good/009,0,0.1068,0
+varied,toothbrush,test,brighter,good/010,0,0.08797,0
+varied,toothbrush,test,brighter,good/011,0,0.10375,0
+varied,toothbrush,test,brighter,defective/000,1,0.28389,0
+varied,toothbrush,test,brighter,defective/001,1,0.14895,0
+varied,toothbrush,test,brighter,defective/002,1,0.20494,0
+varied,toothbrush,test,brighter,defective/003,1,0.19395,0
+varied,toothbrush,test,brighter,defective/004,1,0.18289,0
+varied,toothbrush,test,brighter,defective/005,1,0.24812,0
+varied,toothbrush,test,brighter,defective/006,1,0.18951,0
+varied,toothbrush,test,brighter,defective/007,1,0.1714,0
+varied,toothbrush,test,brighter,defective/008,1,0.25166,0
+varied,toothbrush,test,brighter,defective/009,1,0.21978,0
+varied,toothbrush,test,brighter,defective/010,1,0.26712,0
+varied,toothbrush,test,brighter,defective/011,1,0.16954,0
+varied,toothbrush,test,brighter,defective/012,1,0.25004,0
+varied,toothbrush,test,brighter,defective/013,1,0.18213,0
+varied,toothbrush,test,brighter,defective/014,1,0.26735,0
+varied,toothbrush,test,brighter,defective/015,1,0.28659,0
+varied,toothbrush,test,brighter,defective/016,1,0.23292,0
+varied,toothbrush,test,brighter,defective/017,1,0.39872,0
+varied,toothbrush,test,brighter,defective/018,1,0.15118,0
+varied,toothbrush,test,brighter,defective/019,1,0.26188,0
+varied,toothbrush,test,brighter,defective/020,1,0.21831,0
+varied,toothbrush,test,brighter,defective/021,1,0.15783,0
+varied,toothbrush,test,brighter,defective/022,1,0.28022,0
+varied,toothbrush,test,brighter,defective/023,1,0.28586,0
+varied,toothbrush,test,brighter,defective/024,1,0.19479,0
+varied,toothbrush,test,brighter,defective/025,1,0.2643,0
+varied,toothbrush,test,brighter,defective/026,1,0.28019,0
+varied,toothbrush,test,brighter,defective/027,1,0.14803,0
+varied,toothbrush,test,brighter,defective/028,1,0.20081,0
+varied,toothbrush,test,brighter,defective/029,1,0.28466,0
+plain,toothbrush,test,camera moved,good/000,0,0.14187,0
+plain,toothbrush,test,camera moved,good/001,0,0.13826,0
+plain,toothbrush,test,camera moved,good/002,0,0.13589,0
+plain,toothbrush,test,camera moved,good/003,0,0.13897,0
+plain,toothbrush,test,camera moved,good/004,0,0.12755,0
+plain,toothbrush,test,camera moved,good/005,0,0.12447,0
+plain,toothbrush,test,camera moved,good/006,0,0.13351,0
+plain,toothbrush,test,camera moved,good/007,0,0.14642,0
+plain,toothbrush,test,camera moved,good/008,0,0.12456,0
+plain,toothbrush,test,camera moved,good/009,0,0.13289,0
+plain,toothbrush,test,camera moved,good/010,0,0.13699,0
+plain,toothbrush,test,camera moved,good/011,0,0.14949,0
+plain,toothbrush,test,camera moved,defective/000,1,0.28513,0
+plain,toothbrush,test,camera moved,defective/001,1,0.18103,0
+plain,toothbrush,test,camera moved,defective/002,1,0.203,0
+plain,toothbrush,test,camera moved,defective/003,1,0.2012,0
+plain,toothbrush,test,camera moved,defective/004,1,0.209,0
+plain,toothbrush,test,camera moved,defective/005,1,0.24451,0
+plain,toothbrush,test,camera moved,defective/006,1,0.19862,0
+plain,toothbrush,test,camera moved,defective/007,1,0.1823,0
+plain,toothbrush,test,camera moved,defective/008,1,0.25533,0
+plain,toothbrush,test,camera moved,defective/009,1,0.22056,0
+plain,toothbrush,test,camera moved,defective/010,1,0.2696,0
+plain,toothbrush,test,camera moved,defective/011,1,0.18875,0
+plain,toothbrush,test,camera moved,defective/012,1,0.25857,0
+plain,toothbrush,test,camera moved,defective/013,1,0.18838,0
+plain,toothbrush,test,camera moved,defective/014,1,0.26666,0
+plain,toothbrush,test,camera moved,defective/015,1,0.28978,0
+plain,toothbrush,test,camera moved,defective/016,1,0.2589,0
+plain,toothbrush,test,camera moved,defective/017,1,0.42811,0
+plain,toothbrush,test,camera moved,defective/018,1,0.16977,0
+plain,toothbrush,test,camera moved,defective/019,1,0.25626,0
+plain,toothbrush,test,camera moved,defective/020,1,0.21801,0
+plain,toothbrush,test,camera moved,defective/021,1,0.17374,0
+plain,toothbrush,test,camera moved,defective/022,1,0.32105,0
+plain,toothbrush,test,camera moved,defective/023,1,0.31409,0
+plain,toothbrush,test,camera moved,defective/024,1,0.21365,0
+plain,toothbrush,test,camera moved,defective/025,1,0.26495,0
+plain,toothbrush,test,camera moved,defective/026,1,0.33434,0
+plain,toothbrush,test,camera moved,defective/027,1,0.18206,0
+plain,toothbrush,test,camera moved,defective/028,1,0.20809,0
+plain,toothbrush,test,camera moved,defective/029,1,0.26471,0
+varied,toothbrush,test,camera moved,good/000,0,0.1459,0
+varied,toothbrush,test,camera moved,good/001,0,0.13982,0
+varied,toothbrush,test,camera moved,good/002,0,0.14179,0
+varied,toothbrush,test,camera moved,good/003,0,0.14379,0
+varied,toothbrush,test,camera moved,good/004,0,0.13226,0
+varied,toothbrush,test,camera moved,good/005,0,0.12893,0
+varied,toothbrush,test,camera moved,good/006,0,0.14109,0
+varied,toothbrush,test,camera moved,good/007,0,0.15003,0
+varied,toothbrush,test,camera moved,good/008,0,0.13396,0
+varied,toothbrush,test,camera moved,good/009,0,0.14147,0
+varied,toothbrush,test,camera moved,good/010,0,0.14421,0
+varied,toothbrush,test,camera moved,good/011,0,0.15049,0
+varied,toothbrush,test,camera moved,defective/000,1,0.28767,0
+varied,toothbrush,test,camera moved,defective/001,1,0.18041,0
+varied,toothbrush,test,camera moved,defective/002,1,0.20908,0
+varied,toothbrush,test,camera moved,defective/003,1,0.20963,0
+varied,toothbrush,test,camera moved,defective/004,1,0.21417,0
+varied,toothbrush,test,camera moved,defective/005,1,0.24662,0
+varied,toothbrush,test,camera moved,defective/006,1,0.20959,0
+varied,toothbrush,test,camera moved,defective/007,1,0.18554,0
+varied,toothbrush,test,camera moved,defective/008,1,0.26977,0
+varied,toothbrush,test,camera moved,defective/009,1,0.22453,0
+varied,toothbrush,test,camera moved,defective/010,1,0.27284,0
+varied,toothbrush,test,camera moved,defective/011,1,0.19484,0
+varied,toothbrush,test,camera moved,defective/012,1,0.25848,0
+varied,toothbrush,test,camera moved,defective/013,1,0.19593,0
+varied,toothbrush,test,camera moved,defective/014,1,0.27111,0
+varied,toothbrush,test,camera moved,defective/015,1,0.29829,0
+varied,toothbrush,test,camera moved,defective/016,1,0.26012,0
+varied,toothbrush,test,camera moved,defective/017,1,0.42902,0
+varied,toothbrush,test,camera moved,defective/018,1,0.17568,0
+varied,toothbrush,test,camera moved,defective/019,1,0.26066,0
+varied,toothbrush,test,camera moved,defective/020,1,0.22825,0
+varied,toothbrush,test,camera moved,defective/021,1,0.17392,0
+varied,toothbrush,test,camera moved,defective/022,1,0.32729,0
+varied,toothbrush,test,camera moved,defective/023,1,0.31359,0
+varied,toothbrush,test,camera moved,defective/024,1,0.21765,0
+varied,toothbrush,test,camera moved,defective/025,1,0.2688,0
+varied,toothbrush,test,camera moved,defective/026,1,0.33641,0
+varied,toothbrush,test,camera moved,defective/027,1,0.18846,0
+varied,toothbrush,test,camera moved,defective/028,1,0.21282,0
+varied,toothbrush,test,camera moved,defective/029,1,0.2663,0

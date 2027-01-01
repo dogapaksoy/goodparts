@@ -1,0 +1,759 @@
+setup,part,role,condition,image,defect,score,refused
+plain,pill,calibration,clean,good/129,0,0.18946,0
+plain,pill,calibration,clean,good/110,0,0.14753,0
+plain,pill,calibration,clean,good/099,0,0.1275,0
+plain,pill,calibration,clean,good/202,0,0.13901,0
+plain,pill,calibration,clean,good/067,0,0.1183,0
+plain,pill,calibration,clean,good/254,0,0.12469,0
+plain,pill,calibration,clean,good/169,0,0.1701,0
+plain,pill,calibration,clean,good/040,0,0.13424,0
+plain,pill,calibration,clean,good/058,0,0.11871,0
+plain,pill,calibration,clean,good/041,0,0.12191,0
+plain,pill,calibration,clean,good/034,0,0.12188,0
+plain,pill,calibration,clean,good/051,0,0.10591,0
+plain,pill,calibration,clean,good/053,0,0.12823,0
+plain,pill,calibration,clean,good/006,0,0.15025,0
+plain,pill,calibration,clean,good/211,0,0.12664,0
+plain,pill,calibration,clean,good/135,0,0.22675,0
+plain,pill,calibration,clean,good/170,0,0.11963,0
+plain,pill,calibration,clean,good/046,0,0.16494,0
+plain,pill,calibration,clean,good/247,0,0.15522,0
+plain,pill,calibration,clean,good/149,0,0.11755,0
+plain,pill,calibration,clean,good/253,0,0.10608,0
+plain,pill,calibration,clean,good/039,0,0.11051,0
+plain,pill,calibration,clean,good/065,0,0.16386,0
+plain,pill,calibration,clean,good/092,0,0.13378,0
+plain,pill,calibration,clean,good/241,0,0.14905,0
+plain,pill,calibration,clean,good/255,0,0.12837,0
+plain,pill,calibration,clean,good/097,0,0.19511,0
+plain,pill,calibration,clean,good/227,0,0.1673,0
+plain,pill,calibration,clean,good/157,0,0.16715,0
+plain,pill,calibration,clean,good/001,0,0.16018,0
+plain,pill,calibration,clean,good/165,0,0.12425,0
+plain,pill,calibration,clean,good/177,0,0.12219,0
+plain,pill,calibration,clean,good/231,0,0.15662,0
+plain,pill,calibration,clean,good/188,0,0.1172,0
+plain,pill,calibration,clean,good/167,0,0.13722,0
+plain,pill,calibration,clean,good/078,0,0.12822,0
+plain,pill,calibration,clean,good/057,0,0.17106,0
+plain,pill,calibration,clean,good/094,0,0.12267,0
+plain,pill,calibration,clean,good/208,0,0.16602,0
+plain,pill,calibration,clean,good/019,0,0.11423,0
+varied,pill,calibration,clean,good/129,0,0.16333,0
+varied,pill,calibration,clean,good/110,0,0.15945,0
+varied,pill,calibration,clean,good/099,0,0.13613,0
+varied,pill,calibration,clean,good/202,0,0.14376,0
+varied,pill,calibration,clean,good/067,0,0.12273,0
+varied,pill,calibration,clean,good/254,0,0.125,0
+varied,pill,calibration,clean,good/169,0,0.16049,0
+varied,pill,calibration,clean,good/040,0,0.1358,0
+varied,pill,calibration,clean,good/058,0,0.11812,0
+varied,pill,calibration,clean,good/041,0,0.1244,0
+varied,pill,calibration,clean,good/034,0,0.1327,0
+varied,pill,calibration,clean,good/051,0,0.11347,0
+varied,pill,calibration,clean,good/053,0,0.12508,0
+varied,pill,calibration,clean,good/006,0,0.1374,0
+varied,pill,calibration,clean,good/211,0,0.12462,0
+varied,pill,calibration,clean,good/135,0,0.21413,0
+varied,pill,calibration,clean,good/170,0,0.12437,0
+varied,pill,calibration,clean,good/046,0,0.14475,0
+varied,pill,calibration,clean,good/247,0,0.14445,0
+varied,pill,calibration,clean,good/149,0,0.12887,0
+varied,pill,calibration,clean,good/253,0,0.10736,0
+varied,pill,calibration,clean,good/039,0,0.10495,0
+varied,pill,calibration,clean,good/065,0,0.16072,0
+varied,pill,calibration,clean,good/092,0,0.13919,0
+varied,pill,calibration,clean,good/241,0,0.14972,0
+varied,pill,calibration,clean,good/255,0,0.12193,0
+varied,pill,calibration,clean,good/097,0,0.2281,0
+varied,pill,calibration,clean,good/227,0,0.1635,0
+varied,pill,calibration,clean,good/157,0,0.16802,0
+varied,pill,calibration,clean,good/001,0,0.15747,0
+varied,pill,calibration,clean,good/165,0,0.12263,0
+varied,pill,calibration,clean,good/177,0,0.12268,0
+varied,pill,calibration,clean,good/231,0,0.13874,0
+varied,pill,calibration,clean,good/188,0,0.1167,0
+varied,pill,calibration,clean,good/167,0,0.127,0
+varied,pill,calibration,clean,good/078,0,0.13182,0
+varied,pill,calibration,clean,good/057,0,0.184,0
+varied,pill,calibration,clean,good/094,0,0.12006,0
+varied,pill,calibration,clean,good/208,0,0.16771,0
+varied,pill,calibration,clean,good/019,0,0.11269,0
+varied,pill,calibration,setup darker,good/129,0,0.1629,0
+varied,pill,calibration,setup darker,good/110,0,0.16161,0
+varied,pill,calibration,setup darker,good/099,0,0.13097,0
+varied,pill,calibration,setup darker,good/202,0,0.13406,0
+varied,pill,calibration,setup darker,good/067,0,0.12556,0
+varied,pill,calibration,setup darker,good/254,0,0.12352,0
+varied,pill,calibration,setup darker,good/169,0,0.16235,0
+varied,pill,calibration,setup darker,good/040,0,0.13881,0
+varied,pill,calibration,setup darker,good/058,0,0.12887,0
+varied,pill,calibration,setup darker,good/041,0,0.1221,0
+varied,pill,calibration,setup darker,good/034,0,0.1347,0
+varied,pill,calibration,setup darker,good/051,0,0.11468,0
+varied,pill,calibration,setup darker,good/053,0,0.12835,0
+varied,pill,calibration,setup darker,good/006,0,0.13991,0
+varied,pill,calibration,setup darker,good/211,0,0.12682,0
+varied,pill,calibration,setup darker,good/135,0,0.20371,0
+varied,pill,calibration,setup darker,good/170,0,0.12516,0
+varied,pill,calibration,setup darker,good/046,0,0.13987,0
+varied,pill,calibration,setup darker,good/247,0,0.14649,0
+varied,pill,calibration,setup darker,good/149,0,0.13827,0
+varied,pill,calibration,setup darker,good/253,0,0.10408,0
+varied,pill,calibration,setup darker,good/039,0,0.10781,0
+varied,pill,calibration,setup darker,good/065,0,0.1702,0
+varied,pill,calibration,setup darker,good/092,0,0.13719,0
+varied,pill,calibration,setup darker,good/241,0,0.15197,0
+varied,pill,calibration,setup darker,good/255,0,0.1239,0
+varied,pill,calibration,setup darker,good/097,0,0.23655,0
+varied,pill,calibration,setup darker,good/227,0,0.16378,0
+varied,pill,calibration,setup darker,good/157,0,0.16671,0
+varied,pill,calibration,setup darker,good/001,0,0.16391,0
+varied,pill,calibration,setup darker,good/165,0,0.1188,0
+varied,pill,calibration,setup darker,good/177,0,0.11873,0
+varied,pill,calibration,setup darker,good/231,0,0.13323,0
+varied,pill,calibration,setup darker,good/188,0,0.11844,0
+varied,pill,calibration,setup darker,good/167,0,0.1286,0
+varied,pill,calibration,setup darker,good/078,0,0.1256,0
+varied,pill,calibration,setup darker,good/057,0,0.18555,0
+varied,pill,calibration,setup darker,good/094,0,0.12226,0
+varied,pill,calibration,setup darker,good/208,0,0.15366,0
+varied,pill,calibration,setup darker,good/019,0,0.11804,0
+varied,pill,calibration,setup brighter,good/129,0,0.16417,0
+varied,pill,calibration,setup brighter,good/110,0,0.16631,0
+varied,pill,calibration,setup brighter,good/099,0,0.14103,0
+varied,pill,calibration,setup brighter,good/202,0,0.14872,0
+varied,pill,calibration,setup brighter,good/067,0,0.12292,0
+varied,pill,calibration,setup brighter,good/254,0,0.12039,0
+varied,pill,calibration,setup brighter,good/169,0,0.15879,0
+varied,pill,calibration,setup brighter,good/040,0,0.13397,0
+varied,pill,calibration,setup brighter,good/058,0,0.12258,0
+varied,pill,calibration,setup brighter,good/041,0,0.12837,0
+varied,pill,calibration,setup brighter,good/034,0,0.13449,0
+varied,pill,calibration,setup brighter,good/051,0,0.11519,0
+varied,pill,calibration,setup brighter,good/053,0,0.12983,0
+varied,pill,calibration,setup brighter,good/006,0,0.13878,0
+varied,pill,calibration,setup brighter,good/211,0,0.1286,0
+varied,pill,calibration,setup brighter,good/135,0,0.22005,0
+varied,pill,calibration,setup brighter,good/170,0,0.12731,0
+varied,pill,calibration,setup brighter,good/046,0,0.1408,0
+varied,pill,calibration,setup brighter,good/247,0,0.14914,0
+varied,pill,calibration,setup brighter,good/149,0,0.13004,0
+varied,pill,calibration,setup brighter,good/253,0,0.1066,0
+varied,pill,calibration,setup brighter,good/039,0,0.10645,0
+varied,pill,calibration,setup brighter,good/065,0,0.15907,0
+varied,pill,calibration,setup brighter,good/092,0,0.13808,0
+varied,pill,calibration,setup brighter,good/241,0,0.14776,0
+varied,pill,calibration,setup brighter,good/255,0,0.11837,0
+varied,pill,calibration,setup brighter,good/097,0,0.22603,0
+varied,pill,calibration,setup brighter,good/227,0,0.16298,0
+varied,pill,calibration,setup brighter,good/157,0,0.17278,0
+varied,pill,calibration,setup brighter,good/001,0,0.1516,0
+varied,pill,calibration,setup brighter,good/165,0,0.12178,0
+varied,pill,calibration,setup brighter,good/177,0,0.12385,0
+varied,pill,calibration,setup brighter,good/231,0,0.13635,0
+varied,pill,calibration,setup brighter,good/188,0,0.1172,0
+varied,pill,calibration,setup brighter,good/167,0,0.13151,0
+varied,pill,calibration,setup brighter,good/078,0,0.12921,0
+varied,pill,calibration,setup brighter,good/057,0,0.18069,0
+varied,pill,calibration,setup brighter,good/094,0,0.11877,0
+varied,pill,calibration,setup brighter,good/208,0,0.16625,0
+varied,pill,calibration,setup brighter,good/019,0,0.1126,0
+varied,pill,calibration,setup defocus,good/129,0,0.1649,0
+varied,pill,calibration,setup defocus,good/110,0,0.1681,0
+varied,pill,calibration,setup defocus,good/099,0,0.13256,0
+varied,pill,calibration,setup defocus,good/202,0,0.14221,0
+varied,pill,calibration,setup defocus,good/067,0,0.12239,0
+varied,pill,calibration,setup defocus,good/254,0,0.1239,0
+varied,pill,calibration,setup defocus,good/169,0,0.16246,0
+varied,pill,calibration,setup defocus,good/040,0,0.13162,0
+varied,pill,calibration,setup defocus,good/058,0,0.11894,0
+varied,pill,calibration,setup defocus,good/041,0,0.11181,0
+varied,pill,calibration,setup defocus,good/034,0,0.13733,0
+varied,pill,calibration,setup defocus,good/051,0,0.11128,0
+varied,pill,calibration,setup defocus,good/053,0,0.1252,0
+varied,pill,calibration,setup defocus,good/006,0,0.14034,0
+varied,pill,calibration,setup defocus,good/211,0,0.13049,0
+varied,pill,calibration,setup defocus,good/135,0,0.21641,0
+varied,pill,calibration,setup defocus,good/170,0,0.12549,0
+varied,pill,calibration,setup defocus,good/046,0,0.15785,0
+varied,pill,calibration,setup defocus,good/247,0,0.14595,0
+varied,pill,calibration,setup defocus,good/149,0,0.12716,0
+varied,pill,calibration,setup defocus,good/253,0,0.11334,0
+varied,pill,calibration,setup defocus,good/039,0,0.11034,0
+varied,pill,calibration,setup defocus,good/065,0,0.16493,0
+varied,pill,calibration,setup defocus,good/092,0,0.13511,0
+varied,pill,calibration,setup defocus,good/241,0,0.15954,0
+varied,pill,calibration,setup defocus,good/255,0,0.12653,0
+varied,pill,calibration,setup defocus,good/097,0,0.23608,0
+varied,pill,calibration,setup defocus,good/227,0,0.16063,0
+varied,pill,calibration,setup defocus,good/157,0,0.17093,0
+varied,pill,calibration,setup defocus,good/001,0,0.14992,0
+varied,pill,calibration,setup defocus,good/165,0,0.12174,0
+varied,pill,calibration,setup defocus,good/177,0,0.12365,0
+varied,pill,calibration,setup defocus,good/231,0,0.12944,0
+varied,pill,calibration,setup defocus,good/188,0,0.12612,0
+varied,pill,calibration,setup defocus,good/167,0,0.12831,0
+varied,pill,calibration,setup defocus,good/078,0,0.1316,0
+varied,pill,calibration,setup defocus,good/057,0,0.18219,0
+varied,pill,calibration,setup defocus,good/094,0,0.1221,0
+varied,pill,calibration,setup defocus,good/208,0,0.15843,0
+varied,pill,calibration,setup defocus,good/019,0,0.11157,0
+plain,pill,test,clean,good/000,0,0.13339,0
+plain,pill,test,clean,good/001,0,0.1138,0
+plain,pill,test,clean,good/002,0,0.13826,0
+plain,pill,test,clean,good/003,0,0.0975,0
+plain,pill,test,clean,good/004,0,0.1545,0
+plain,pill,test,clean,good/005,0,0.1435,0
+plain,pill,test,clean,good/006,0,0.12919,0
+plain,pill,test,clean,good/007,0,0.14895,0
+plain,pill,test,clean,good/008,0,0.11199,0
+plain,pill,test,clean,good/009,0,0.11445,0
+plain,pill,test,clean,good/010,0,0.13064,0
+plain,pill,test,clean,good/011,0,0.1136,0
+plain,pill,test,clean,good/012,0,0.13333,0
+plain,pill,test,clean,good/013,0,0.1485,0
+plain,pill,test,clean,good/014,0,0.1849,0
+plain,pill,test,clean,good/015,0,0.13545,0
+plain,pill,test,clean,good/016,0,0.15136,0
+plain,pill,test,clean,good/017,0,0.13639,0
+plain,pill,test,clean,good/018,0,0.13843,0
+plain,pill,test,clean,good/019,0,0.13722,0
+plain,pill,test,clean,good/020,0,0.11968,0
+plain,pill,test,clean,good/021,0,0.12596,0
+plain,pill,test,clean,good/022,0,0.12489,0
+plain,pill,test,clean,good/023,0,0.14043,0
+plain,pill,test,clean,good/024,0,0.21028,0
+plain,pill,test,clean,good/025,0,0.11554,0
+plain,pill,test,clean,color/000,1,0.12862,0
+plain,pill,test,clean,color/001,1,0.40171,0
+plain,pill,test,clean,color/002,1,0.3101,0
+plain,pill,test,clean,color/003,1,0.41318,0
+plain,pill,test,clean,color/004,1,0.31347,0
+plain,pill,test,clean,color/005,1,0.25057,0
+plain,pill,test,clean,color/006,1,0.31286,0
+plain,pill,test,clean,color/007,1,0.15975,0
+plain,pill,test,clean,color/008,1,0.22608,0
+plain,pill,test,clean,color/009,1,0.15158,0
+plain,pill,test,clean,color/010,1,0.19437,0
+plain,pill,test,clean,color/011,1,0.20876,0
+plain,pill,test,clean,color/012,1,0.20896,0
+plain,pill,test,clean,color/013,1,0.20696,0
+plain,pill,test,clean,color/014,1,0.18362,0
+plain,pill,test,clean,color/015,1,0.18497,0
+plain,pill,test,clean,color/016,1,0.3015,0
+plain,pill,test,clean,color/017,1,0.17796,0
+plain,pill,test,clean,color/018,1,0.16583,0
+plain,pill,test,clean,color/019,1,0.19481,0
+plain,pill,test,clean,color/020,1,0.25366,0
+plain,pill,test,clean,color/021,1,0.27516,0
+plain,pill,test,clean,color/022,1,0.42161,0
+plain,pill,test,clean,color/023,1,0.44203,0
+plain,pill,test,clean,color/024,1,0.21852,0
+plain,pill,test,clean,combined/000,1,0.30477,0
+plain,pill,test,clean,combined/001,1,0.28654,0
+plain,pill,test,clean,combined/002,1,0.41729,0
+plain,pill,test,clean,combined/003,1,0.38173,0
+plain,pill,test,clean,combined/004,1,0.33557,0
+plain,pill,test,clean,combined/005,1,0.26062,0
+plain,pill,test,clean,combined/006,1,0.2831,0
+plain,pill,test,clean,combined/007,1,0.30344,0
+plain,pill,test,clean,combined/008,1,0.35741,0
+plain,pill,test,clean,combined/009,1,0.49632,0
+plain,pill,test,clean,combined/010,1,0.26016,0
+plain,pill,test,clean,combined/011,1,0.28749,0
+plain,pill,test,clean,combined/012,1,0.26562,0
+plain,pill,test,clean,combined/013,1,0.31413,0
+plain,pill,test,clean,combined/014,1,0.43695,0
+plain,pill,test,clean,combined/015,1,0.37395,0
+plain,pill,test,clean,combined/016,1,0.40517,0
+plain,pill,test,clean,contamination/000,1,0.25902,0
+plain,pill,test,clean,contamination/001,1,0.39679,0
+plain,pill,test,clean,contamination/002,1,0.35723,0
+plain,pill,test,clean,contamination/003,1,0.46438,0
+plain,pill,test,clean,contamination/004,1,0.2931,0
+plain,pill,test,clean,contamination/005,1,0.27433,0
+plain,pill,test,clean,contamination/006,1,0.34936,0
+plain,pill,test,clean,contamination/007,1,0.51549,0
+plain,pill,test,clean,contamination/008,1,0.3989,0
+plain,pill,test,clean,contamination/009,1,0.1996,0
+plain,pill,test,clean,contamination/010,1,0.46264,0
+plain,pill,test,clean,contamination/011,1,0.46352,0
+plain,pill,test,clean,contamination/012,1,0.34169,0
+plain,pill,test,clean,contamination/013,1,0.27518,0
+plain,pill,test,clean,contamination/014,1,0.43252,0
+plain,pill,test,clean,contamination/015,1,0.38229,0
+plain,pill,test,clean,contamination/016,1,0.4681,0
+plain,pill,test,clean,contamination/017,1,0.41685,0
+plain,pill,test,clean,contamination/018,1,0.38766,0
+plain,pill,test,clean,contamination/019,1,0.35983,0
+plain,pill,test,clean,contamination/020,1,0.17107,0
+plain,pill,test,clean,crack/000,1,0.18955,0
+plain,pill,test,clean,crack/001,1,0.15542,0
+plain,pill,test,clean,crack/002,1,0.32808,0
+plain,pill,test,clean,crack/003,1,0.19489,0
+plain,pill,test,clean,crack/004,1,0.26507,0
+plain,pill,test,clean,crack/005,1,0.31332,0
+plain,pill,test,clean,crack/006,1,0.2333,0
+plain,pill,test,clean,crack/007,1,0.20345,0
+plain,pill,test,clean,crack/008,1,0.14925,0
+plain,pill,test,clean,crack/009,1,0.2576,0
+plain,pill,test,clean,crack/010,1,0.29663,0
+plain,pill,test,clean,crack/011,1,0.36494,0
+plain,pill,test,clean,crack/012,1,0.25612,0
+plain,pill,test,clean,crack/013,1,0.17443,0
+plain,pill,test,clean,crack/014,1,0.19361,0
+plain,pill,test,clean,crack/015,1,0.22743,0
+plain,pill,test,clean,crack/016,1,0.2096,0
+plain,pill,test,clean,crack/017,1,0.29524,0
+plain,pill,test,clean,crack/018,1,0.30666,0
+plain,pill,test,clean,crack/019,1,0.31638,0
+plain,pill,test,clean,crack/020,1,0.17892,0
+plain,pill,test,clean,crack/021,1,0.27165,0
+plain,pill,test,clean,crack/022,1,0.27425,0
+plain,pill,test,clean,crack/023,1,0.22306,0
+plain,pill,test,clean,crack/024,1,0.17278,0
+plain,pill,test,clean,crack/025,1,0.26165,0
+plain,pill,test,clean,faulty_imprint/000,1,0.25042,0
+plain,pill,test,clean,faulty_imprint/001,1,0.19309,0
+plain,pill,test,clean,faulty_imprint/002,1,0.24632,0
+plain,pill,test,clean,faulty_imprint/003,1,0.19347,0
+plain,pill,test,clean,faulty_imprint/004,1,0.20095,0
+plain,pill,test,clean,faulty_imprint/005,1,0.33158,0
+plain,pill,test,clean,faulty_imprint/006,1,0.2518,0
+plain,pill,test,clean,faulty_imprint/007,1,0.32153,0
+plain,pill,test,clean,faulty_imprint/008,1,0.33972,0
+plain,pill,test,clean,faulty_imprint/009,1,0.18242,0
+plain,pill,test,clean,faulty_imprint/010,1,0.28838,0
+plain,pill,test,clean,faulty_imprint/011,1,0.28302,0
+plain,pill,test,clean,faulty_imprint/012,1,0.18402,0
+plain,pill,test,clean,faulty_imprint/013,1,0.24742,0
+plain,pill,test,clean,faulty_imprint/014,1,0.26756,0
+plain,pill,test,clean,faulty_imprint/015,1,0.27905,0
+plain,pill,test,clean,faulty_imprint/016,1,0.32076,0
+plain,pill,test,clean,faulty_imprint/017,1,0.26776,0
+plain,pill,test,clean,faulty_imprint/018,1,0.5474,0
+plain,pill,test,clean,pill_type/000,1,0.38975,0
+plain,pill,test,clean,pill_type/001,1,0.35595,0
+plain,pill,test,clean,pill_type/002,1,0.3239,0
+plain,pill,test,clean,pill_type/003,1,0.34979,0
+plain,pill,test,clean,pill_type/004,1,0.31099,0
+plain,pill,test,clean,pill_type/005,1,0.31937,0
+plain,pill,test,clean,pill_type/006,1,0.40091,0
+plain,pill,test,clean,pill_type/007,1,0.26709,0
+plain,pill,test,clean,pill_type/008,1,0.36674,0
+plain,pill,test,clean,scratch/000,1,0.248,0
+plain,pill,test,clean,scratch/001,1,0.24777,0
+plain,pill,test,clean,scratch/002,1,0.37619,0
+plain,pill,test,clean,scratch/003,1,0.26479,0
+plain,pill,test,clean,scratch/004,1,0.32631,0
+plain,pill,test,clean,scratch/005,1,0.19387,0
+plain,pill,test,clean,scratch/006,1,0.21326,0
+plain,pill,test,clean,scratch/007,1,0.31778,0
+plain,pill,test,clean,scratch/008,1,0.36193,0
+plain,pill,test,clean,scratch/009,1,0.34257,0
+plain,pill,test,clean,scratch/010,1,0.2548,0
+plain,pill,test,clean,scratch/011,1,0.26545,0
+plain,pill,test,clean,scratch/012,1,0.37179,0
+plain,pill,test,clean,scratch/013,1,0.41067,0
+plain,pill,test,clean,scratch/014,1,0.32553,0
+plain,pill,test,clean,scratch/015,1,0.36579,0
+plain,pill,test,clean,scratch/016,1,0.28337,0
+plain,pill,test,clean,scratch/017,1,0.29361,0
+plain,pill,test,clean,scratch/018,1,0.54956,0
+plain,pill,test,clean,scratch/019,1,0.24407,0
+plain,pill,test,clean,scratch/020,1,0.29588,0
+plain,pill,test,clean,scratch/021,1,0.38772,0
+plain,pill,test,clean,scratch/022,1,0.21352,0
+plain,pill,test,clean,scratch/023,1,0.3413,0
+varied,pill,test,clean,good/000,0,0.13397,0
+varied,pill,test,clean,good/001,0,0.12114,0
+varied,pill,test,clean,good/002,0,0.13115,0
+varied,pill,test,clean,good/003,0,0.10129,0
+varied,pill,test,clean,good/004,0,0.14338,0
+varied,pill,test,clean,good/005,0,0.1394,0
+varied,pill,test,clean,good/006,0,0.13656,0
+varied,pill,test,clean,good/007,0,0.17028,0
+varied,pill,test,clean,good/008,0,0.09672,0
+varied,pill,test,clean,good/009,0,0.1161,0
+varied,pill,test,clean,good/010,0,0.12812,0
+varied,pill,test,clean,good/011,0,0.11699,0
+varied,pill,test,clean,good/012,0,0.13112,0
+varied,pill,test,clean,good/013,0,0.15156,0
+varied,pill,test,clean,good/014,0,0.18611,0
+varied,pill,test,clean,good/015,0,0.14555,0
+varied,pill,test,clean,good/016,0,0.13914,0
+varied,pill,test,clean,good/017,0,0.12842,0
+varied,pill,test,clean,good/018,0,0.14126,0
+varied,pill,test,clean,good/019,0,0.17231,0
+varied,pill,test,clean,good/020,0,0.11781,0
+varied,pill,test,clean,good/021,0,0.11161,0
+varied,pill,test,clean,good/022,0,0.12873,0
+varied,pill,test,clean,good/023,0,0.1413,0
+varied,pill,test,clean,good/024,0,0.20343,0
+varied,pill,test,clean,good/025,0,0.11287,0
+varied,pill,test,clean,color/000,1,0.12849,0
+varied,pill,test,clean,color/001,1,0.374,0
+varied,pill,test,clean,color/002,1,0.31369,0
+varied,pill,test,clean,color/003,1,0.41945,0
+varied,pill,test,clean,color/004,1,0.31292,0
+varied,pill,test,clean,color/005,1,0.23505,0
+varied,pill,test,clean,color/006,1,0.30133,0
+varied,pill,test,clean,color/007,1,0.1545,0
+varied,pill,test,clean,color/008,1,0.22665,0
+varied,pill,test,clean,color/009,1,0.15384,0
+varied,pill,test,clean,color/010,1,0.20401,0
+varied,pill,test,clean,color/011,1,0.20645,0
+varied,pill,test,clean,color/012,1,0.21109,0
+varied,pill,test,clean,color/013,1,0.20728,0
+varied,pill,test,clean,color/014,1,0.1809,0
+varied,pill,test,clean,color/015,1,0.19491,0
+varied,pill,test,clean,color/016,1,0.316,0
+varied,pill,test,clean,color/017,1,0.17763,0
+varied,pill,test,clean,color/018,1,0.17533,0
+varied,pill,test,clean,color/019,1,0.19623,0
+varied,pill,test,clean,color/020,1,0.2442,0
+varied,pill,test,clean,color/021,1,0.26897,0
+varied,pill,test,clean,color/022,1,0.41618,0
+varied,pill,test,clean,color/023,1,0.42689,0
+varied,pill,test,clean,color/024,1,0.21493,0
+varied,pill,test,clean,combined/000,1,0.31033,0
+varied,pill,test,clean,combined/001,1,0.2993,0
+varied,pill,test,clean,combined/002,1,0.42837,0
+varied,pill,test,clean,combined/003,1,0.37797,0
+varied,pill,test,clean,combined/004,1,0.35715,0
+varied,pill,test,clean,combined/005,1,0.27155,0
+varied,pill,test,clean,combined/006,1,0.2977,0
+varied,pill,test,clean,combined/007,1,0.29887,0
+varied,pill,test,clean,combined/008,1,0.36182,0
+varied,pill,test,clean,combined/009,1,0.48736,0
+varied,pill,test,clean,combined/010,1,0.26425,0
+varied,pill,test,clean,combined/011,1,0.30051,0
+varied,pill,test,clean,combined/012,1,0.25838,0
+varied,pill,test,clean,combined/013,1,0.30374,0
+varied,pill,test,clean,combined/014,1,0.43793,0
+varied,pill,test,clean,combined/015,1,0.37602,0
+varied,pill,test,clean,combined/016,1,0.4107,0
+varied,pill,test,clean,contamination/000,1,0.26,0
+varied,pill,test,clean,contamination/001,1,0.37828,0
+varied,pill,test,clean,contamination/002,1,0.35466,0
+varied,pill,test,clean,contamination/003,1,0.46537,0
+varied,pill,test,clean,contamination/004,1,0.29906,0
+varied,pill,test,clean,contamination/005,1,0.27815,0
+varied,pill,test,clean,contamination/006,1,0.32128,0
+varied,pill,test,clean,contamination/007,1,0.50237,0
+varied,pill,test,clean,contamination/008,1,0.39957,0
+varied,pill,test,clean,contamination/009,1,0.21495,0
+varied,pill,test,clean,contamination/010,1,0.45753,0
+varied,pill,test,clean,contamination/011,1,0.45882,0
+varied,pill,test,clean,contamination/012,1,0.32696,0
+varied,pill,test,clean,contamination/013,1,0.27898,0
+varied,pill,test,clean,contamination/014,1,0.4626,0
+varied,pill,test,clean,contamination/015,1,0.37354,0
+varied,pill,test,clean,contamination/016,1,0.45641,0
+varied,pill,test,clean,contamination/017,1,0.41922,0
+varied,pill,test,clean,contamination/018,1,0.37942,0
+varied,pill,test,clean,contamination/019,1,0.34322,0
+varied,pill,test,clean,contamination/020,1,0.18149,0
+varied,pill,test,clean,crack/000,1,0.1874,0
+varied,pill,test,clean,crack/001,1,0.15262,0
+varied,pill,test,clean,crack/002,1,0.31397,0
+varied,pill,test,clean,crack/003,1,0.19522,0
+varied,pill,test,clean,crack/004,1,0.25418,0
+varied,pill,test,clean,crack/005,1,0.33828,0
+varied,pill,test,clean,crack/006,1,0.24077,0
+varied,pill,test,clean,crack/007,1,0.20033,0
+varied,pill,test,clean,crack/008,1,0.14729,0
+varied,pill,test,clean,crack/009,1,0.23223,0
+varied,pill,test,clean,crack/010,1,0.25598,0
+varied,pill,test,clean,crack/011,1,0.3588,0
+varied,pill,test,clean,crack/012,1,0.25032,0
+varied,pill,test,clean,crack/013,1,0.16718,0
+varied,pill,test,clean,crack/014,1,0.19672,0
+varied,pill,test,clean,crack/015,1,0.21463,0
+varied,pill,test,clean,crack/016,1,0.18457,0
+varied,pill,test,clean,crack/017,1,0.28868,0
+varied,pill,test,clean,crack/018,1,0.33447,0
+varied,pill,test,clean,crack/019,1,0.3189,0
+varied,pill,test,clean,crack/020,1,0.18403,0
+varied,pill,test,clean,crack/021,1,0.27899,0
+varied,pill,test,clean,crack/022,1,0.32463,0
+varied,pill,test,clean,crack/023,1,0.26238,0
+varied,pill,test,clean,crack/024,1,0.16121,0
+varied,pill,test,clean,crack/025,1,0.25285,0
+varied,pill,test,clean,faulty_imprint/000,1,0.25254,0
+varied,pill,test,clean,faulty_imprint/001,1,0.19102,0
+varied,pill,test,clean,faulty_imprint/002,1,0.27739,0
+varied,pill,test,clean,faulty_imprint/003,1,0.22997,0
+varied,pill,test,clean,faulty_imprint/004,1,0.20413,0
+varied,pill,test,clean,faulty_imprint/005,1,0.31724,0
+varied,pill,test,clean,faulty_imprint/006,1,0.27696,0
+varied,pill,test,clean,faulty_imprint/007,1,0.31999,0
+varied,pill,test,clean,faulty_imprint/008,1,0.3415,0
+varied,pill,test,clean,faulty_imprint/009,1,0.18613,0
+varied,pill,test,clean,faulty_imprint/010,1,0.32124,0
+varied,pill,test,clean,faulty_imprint/011,1,0.29165,0
+varied,pill,test,clean,faulty_imprint/012,1,0.19596,0
+varied,pill,test,clean,faulty_imprint/013,1,0.27689,0
+varied,pill,test,clean,faulty_imprint/014,1,0.27929,0
+varied,pill,test,clean,faulty_imprint/015,1,0.3142,0
+varied,pill,test,clean,faulty_imprint/016,1,0.3343,0
+varied,pill,test,clean,faulty_imprint/017,1,0.29308,0
+varied,pill,test,clean,faulty_imprint/018,1,0.55476,0
+varied,pill,test,clean,pill_type/000,1,0.39068,0
+varied,pill,test,clean,pill_type/001,1,0.35057,0
+varied,pill,test,clean,pill_type/002,1,0.32772,0
+varied,pill,test,clean,pill_type/003,1,0.36287,0
+varied,pill,test,clean,pill_type/004,1,0.31172,0
+varied,pill,test,clean,pill_type/005,1,0.30649,0
+varied,pill,test,clean,pill_type/006,1,0.40554,0
+varied,pill,test,clean,pill_type/007,1,0.26841,0
+varied,pill,test,clean,pill_type/008,1,0.37812,0
+varied,pill,test,clean,scratch/000,1,0.26722,0
+varied,pill,test,clean,scratch/001,1,0.23256,0
+varied,pill,test,clean,scratch/002,1,0.38653,0
+varied,pill,test,clean,scratch/003,1,0.27029,0
+varied,pill,test,clean,scratch/004,1,0.29017,0
+varied,pill,test,clean,scratch/005,1,0.18406,0
+varied,pill,test,clean,scratch/006,1,0.23687,0
+varied,pill,test,clean,scratch/007,1,0.29999,0
+varied,pill,test,clean,scratch/008,1,0.34856,0
+varied,pill,test,clean,scratch/009,1,0.33914,0
+varied,pill,test,clean,scratch/010,1,0.26249,0
+varied,pill,test,clean,scratch/011,1,0.26091,0
+varied,pill,test,clean,scratch/012,1,0.3313,0
+varied,pill,test,clean,scratch/013,1,0.42158,0
+varied,pill,test,clean,scratch/014,1,0.33464,0
+varied,pill,test,clean,scratch/015,1,0.36099,0
+varied,pill,test,clean,scratch/016,1,0.29636,0
+varied,pill,test,clean,scratch/017,1,0.25487,0
+varied,pill,test,clean,scratch/018,1,0.5402,0
+varied,pill,test,clean,scratch/019,1,0.25482,0
+varied,pill,test,clean,scratch/020,1,0.24746,0
+varied,pill,test,clean,scratch/021,1,0.38632,0
+varied,pill,test,clean,scratch/022,1,0.21433,0
+varied,pill,test,clean,scratch/023,1,0.34427,0
+plain,pill,test,brighter,good/000,0,0.13629,0
+plain,pill,test,brighter,good/001,0,0.13059,0
+plain,pill,test,brighter,good/002,0,0.16394,0
+plain,pill,test,brighter,good/003,0,0.12413,0
+plain,pill,test,brighter,good/004,0,0.15018,0
+plain,pill,test,brighter,good/005,0,0.16338,0
+plain,pill,test,brighter,good/006,0,0.13645,0
+plain,pill,test,brighter,good/007,0,0.14866,0
+plain,pill,test,brighter,good/008,0,0.12877,0
+plain,pill,test,brighter,good/009,0,0.12861,0
+plain,pill,test,brighter,good/010,0,0.17013,0
+plain,pill,test,brighter,good/011,0,0.14138,0
+plain,pill,test,brighter,good/012,0,0.14347,0
+plain,pill,test,brighter,good/013,0,0.14706,0
+plain,pill,test,brighter,good/014,0,0.20653,0
+plain,pill,test,brighter,good/015,0,0.15255,0
+plain,pill,test,brighter,good/016,0,0.15961,0
+plain,pill,test,brighter,good/017,0,0.13808,0
+plain,pill,test,brighter,good/018,0,0.14398,0
+plain,pill,test,brighter,good/019,0,0.14694,0
+plain,pill,test,brighter,good/020,0,0.12606,0
+plain,pill,test,brighter,good/021,0,0.14718,0
+plain,pill,test,brighter,good/022,0,0.14035,0
+plain,pill,test,brighter,good/023,0,0.16888,0
+plain,pill,test,brighter,good/024,0,0.22816,0
+plain,pill,test,brighter,good/025,0,0.11378,0
+plain,pill,test,brighter,color/000,1,0.16074,0
+plain,pill,test,brighter,color/004,1,0.33006,0
+plain,pill,test,brighter,color/009,1,0.19338,0
+plain,pill,test,brighter,color/014,1,0.18557,0
+plain,pill,test,brighter,color/019,1,0.20541,0
+plain,pill,test,brighter,color/024,1,0.17249,0
+plain,pill,test,brighter,combined/003,1,0.34492,0
+plain,pill,test,brighter,combined/008,1,0.38128,0
+plain,pill,test,brighter,combined/013,1,0.32808,0
+plain,pill,test,brighter,contamination/001,1,0.41899,0
+plain,pill,test,brighter,contamination/006,1,0.37537,0
+plain,pill,test,brighter,contamination/011,1,0.47556,0
+plain,pill,test,brighter,contamination/015,1,0.41847,0
+plain,pill,test,brighter,contamination/020,1,0.19143,0
+plain,pill,test,brighter,crack/004,1,0.26749,0
+plain,pill,test,brighter,crack/009,1,0.27698,0
+plain,pill,test,brighter,crack/014,1,0.20892,0
+plain,pill,test,brighter,crack/019,1,0.34299,0
+plain,pill,test,brighter,crack/023,1,0.29937,0
+plain,pill,test,brighter,faulty_imprint/002,1,0.17673,0
+plain,pill,test,brighter,faulty_imprint/007,1,0.30655,0
+plain,pill,test,brighter,faulty_imprint/012,1,0.21821,0
+plain,pill,test,brighter,faulty_imprint/017,1,0.2935,0
+plain,pill,test,brighter,pill_type/003,1,0.39135,0
+plain,pill,test,brighter,pill_type/007,1,0.28034,0
+plain,pill,test,brighter,scratch/003,1,0.26367,0
+plain,pill,test,brighter,scratch/008,1,0.35444,0
+plain,pill,test,brighter,scratch/013,1,0.40888,0
+plain,pill,test,brighter,scratch/018,1,0.54067,0
+plain,pill,test,brighter,scratch/023,1,0.28801,0
+varied,pill,test,brighter,good/000,0,0.13462,0
+varied,pill,test,brighter,good/001,0,0.13183,0
+varied,pill,test,brighter,good/002,0,0.15991,0
+varied,pill,test,brighter,good/003,0,0.12253,0
+varied,pill,test,brighter,good/004,0,0.14501,0
+varied,pill,test,brighter,good/005,0,0.1615,0
+varied,pill,test,brighter,good/006,0,0.14336,0
+varied,pill,test,brighter,good/007,0,0.15633,0
+varied,pill,test,brighter,good/008,0,0.12355,0
+varied,pill,test,brighter,good/009,0,0.13583,0
+varied,pill,test,brighter,good/010,0,0.15964,0
+varied,pill,test,brighter,good/011,0,0.14053,0
+varied,pill,test,brighter,good/012,0,0.1409,0
+varied,pill,test,brighter,good/013,0,0.15677,0
+varied,pill,test,brighter,good/014,0,0.202,0
+varied,pill,test,brighter,good/015,0,0.15826,0
+varied,pill,test,brighter,good/016,0,0.15425,0
+varied,pill,test,brighter,good/017,0,0.13695,0
+varied,pill,test,brighter,good/018,0,0.14941,0
+varied,pill,test,brighter,good/019,0,0.18941,0
+varied,pill,test,brighter,good/020,0,0.13735,0
+varied,pill,test,brighter,good/021,0,0.14417,0
+varied,pill,test,brighter,good/022,0,0.14084,0
+varied,pill,test,brighter,good/023,0,0.1566,0
+varied,pill,test,brighter,good/024,0,0.22828,0
+varied,pill,test,brighter,good/025,0,0.11767,0
+varied,pill,test,brighter,color/000,1,0.16278,0
+varied,pill,test,brighter,color/004,1,0.33126,0
+varied,pill,test,brighter,color/009,1,0.18963,0
+varied,pill,test,brighter,color/014,1,0.18639,0
+varied,pill,test,brighter,color/019,1,0.20348,0
+varied,pill,test,brighter,color/024,1,0.16031,0
+varied,pill,test,brighter,combined/003,1,0.34266,0
+varied,pill,test,brighter,combined/008,1,0.38204,0
+varied,pill,test,brighter,combined/013,1,0.32159,0
+varied,pill,test,brighter,contamination/001,1,0.40539,0
+varied,pill,test,brighter,contamination/006,1,0.34581,0
+varied,pill,test,brighter,contamination/011,1,0.48136,0
+varied,pill,test,brighter,contamination/015,1,0.41367,0
+varied,pill,test,brighter,contamination/020,1,0.19381,0
+varied,pill,test,brighter,crack/004,1,0.25771,0
+varied,pill,test,brighter,crack/009,1,0.25422,0
+varied,pill,test,brighter,crack/014,1,0.22832,0
+varied,pill,test,brighter,crack/019,1,0.34577,0
+varied,pill,test,brighter,crack/023,1,0.33218,0
+varied,pill,test,brighter,faulty_imprint/002,1,0.21857,0
+varied,pill,test,brighter,faulty_imprint/007,1,0.32537,0
+varied,pill,test,brighter,faulty_imprint/012,1,0.22592,0
+varied,pill,test,brighter,faulty_imprint/017,1,0.312,0
+varied,pill,test,brighter,pill_type/003,1,0.40152,0
+varied,pill,test,brighter,pill_type/007,1,0.28838,0
+varied,pill,test,brighter,scratch/003,1,0.26981,0
+varied,pill,test,brighter,scratch/008,1,0.34959,0
+varied,pill,test,brighter,scratch/013,1,0.42526,0
+varied,pill,test,brighter,scratch/018,1,0.53309,0
+varied,pill,test,brighter,scratch/023,1,0.26819,0
+plain,pill,test,camera moved,good/000,0,0.13203,0
+plain,pill,test,camera moved,good/001,0,0.11771,0
+plain,pill,test,camera moved,good/002,0,0.15148,0
+plain,pill,test,camera moved,good/003,0,0.14184,0
+plain,pill,test,camera moved,good/004,0,0.14101,0
+plain,pill,test,camera moved,good/005,0,0.12607,0
+plain,pill,test,camera moved,good/006,0,0.14387,0
+plain,pill,test,camera moved,good/007,0,0.14787,0
+plain,pill,test,camera moved,good/008,0,0.12199,0
+plain,pill,test,camera moved,good/009,0,0.13689,0
+plain,pill,test,camera moved,good/010,0,0.14161,0
+plain,pill,test,camera moved,good/011,0,0.11918,0
+plain,pill,test,camera moved,good/012,0,0.16133,0
+plain,pill,test,camera moved,good/013,0,0.12463,0
+plain,pill,test,camera moved,good/014,0,0.22045,0
+plain,pill,test,camera moved,good/015,0,0.15437,0
+plain,pill,test,camera moved,good/016,0,0.17107,0
+plain,pill,test,camera moved,good/017,0,0.11923,0
+plain,pill,test,camera moved,good/018,0,0.12895,0
+plain,pill,test,camera moved,good/019,0,0.12246,0
+plain,pill,test,camera moved,good/020,0,0.12544,0
+plain,pill,test,camera moved,good/021,0,0.12773,0
+plain,pill,test,camera moved,good/022,0,0.12597,0
+plain,pill,test,camera moved,good/023,0,0.13942,0
+plain,pill,test,camera moved,good/024,0,0.17197,0
+plain,pill,test,camera moved,good/025,0,0.12745,0
+plain,pill,test,camera moved,color/000,1,0.1231,0
+plain,pill,test,camera moved,color/004,1,0.3023,0
+plain,pill,test,camera moved,color/009,1,0.17107,0
+plain,pill,test,camera moved,color/014,1,0.23226,0
+plain,pill,test,camera moved,color/019,1,0.18675,0
+plain,pill,test,camera moved,color/024,1,0.2063,0
+plain,pill,test,camera moved,combined/003,1,0.36632,0
+plain,pill,test,camera moved,combined/008,1,0.36097,0
+plain,pill,test,camera moved,combined/013,1,0.29139,0
+plain,pill,test,camera moved,contamination/001,1,0.40554,0
+plain,pill,test,camera moved,contamination/006,1,0.41596,0
+plain,pill,test,camera moved,contamination/011,1,0.45589,0
+plain,pill,test,camera moved,contamination/015,1,0.44272,0
+plain,pill,test,camera moved,contamination/020,1,0.21106,0
+plain,pill,test,camera moved,crack/004,1,0.2725,0
+plain,pill,test,camera moved,crack/009,1,0.26904,0
+plain,pill,test,camera moved,crack/014,1,0.2416,0
+plain,pill,test,camera moved,crack/019,1,0.31369,0
+plain,pill,test,camera moved,crack/023,1,0.25565,0
+plain,pill,test,camera moved,faulty_imprint/002,1,0.25147,0
+plain,pill,test,camera moved,faulty_imprint/007,1,0.3389,0
+plain,pill,test,camera moved,faulty_imprint/012,1,0.17281,0
+plain,pill,test,camera moved,faulty_imprint/017,1,0.30363,0
+plain,pill,test,camera moved,pill_type/003,1,0.35247,0
+plain,pill,test,camera moved,pill_type/007,1,0.28404,0
+plain,pill,test,camera moved,scratch/003,1,0.15244,0
+plain,pill,test,camera moved,scratch/008,1,0.36509,0
+plain,pill,test,camera moved,scratch/013,1,0.39156,0
+plain,pill,test,camera moved,scratch/018,1,0.51174,0
+plain,pill,test,camera moved,scratch/023,1,0.36257,0
+varied,pill,test,camera moved,good/000,0,0.13144,0
+varied,pill,test,camera moved,good/001,0,0.11037,0
+varied,pill,test,camera moved,good/002,0,0.14764,0
+varied,pill,test,camera moved,good/003,0,0.14299,0
+varied,pill,test,camera moved,good/004,0,0.14801,0
+varied,pill,test,camera moved,good/005,0,0.13631,0
+varied,pill,test,camera moved,good/006,0,0.14442,0
+varied,pill,test,camera moved,good/007,0,0.15592,0
+varied,pill,test,camera moved,good/008,0,0.11865,0
+varied,pill,test,camera moved,good/009,0,0.14197,0
+varied,pill,test,camera moved,good/010,0,0.14357,0
+varied,pill,test,camera moved,good/011,0,0.11837,0
+varied,pill,test,camera moved,good/012,0,0.16125,0
+varied,pill,test,camera moved,good/013,0,0.12297,0
+varied,pill,test,camera moved,good/014,0,0.21953,0
+varied,pill,test,camera moved,good/015,0,0.17495,0
+varied,pill,test,camera moved,good/016,0,0.14584,0
+varied,pill,test,camera moved,good/017,0,0.12471,0
+varied,pill,test,camera moved,good/018,0,0.1413,0
+varied,pill,test,camera moved,good/019,0,0.13692,0
+varied,pill,test,camera moved,good/020,0,0.11713,0
+varied,pill,test,camera moved,good/021,0,0.1373,0
+varied,pill,test,camera moved,good/022,0,0.1236,0
+varied,pill,test,camera moved,good/023,0,0.14724,0
+varied,pill,test,camera moved,good/024,0,0.1835,0
+varied,pill,test,camera moved,good/025,0,0.13665,0
+varied,pill,test,camera moved,color/000,1,0.12611,0
+varied,pill,test,camera moved,color/004,1,0.30649,0
+varied,pill,test,camera moved,color/009,1,0.17823,0
+varied,pill,test,camera moved,color/014,1,0.22551,0
+varied,pill,test,camera moved,color/019,1,0.18202,0
+varied,pill,test,camera moved,color/024,1,0.20563,0
+varied,pill,test,camera moved,combined/003,1,0.36006,0
+varied,pill,test,camera moved,combined/008,1,0.36185,0
+varied,pill,test,camera moved,combined/013,1,0.30476,0
+varied,pill,test,camera moved,contamination/001,1,0.3867,0
+varied,pill,test,camera moved,contamination/006,1,0.36414,0
+varied,pill,test,camera moved,contamination/011,1,0.46033,0
+varied,pill,test,camera moved,contamination/015,1,0.41954,0
+varied,pill,test,camera moved,contamination/020,1,0.22074,0
+varied,pill,test,camera moved,crack/004,1,0.25919,0
+varied,pill,test,camera moved,crack/009,1,0.24101,0
+varied,pill,test,camera moved,crack/014,1,0.25256,0
+varied,pill,test,camera moved,crack/019,1,0.31886,0
+varied,pill,test,camera moved,crack/023,1,0.27169,0
+varied,pill,test,camera moved,faulty_imprint/002,1,0.2704,0
+varied,pill,test,camera moved,faulty_imprint/007,1,0.31345,0
+varied,pill,test,camera moved,faulty_imprint/012,1,0.17649,0
+varied,pill,test,camera moved,faulty_imprint/017,1,0.31624,0
+varied,pill,test,camera moved,pill_type/003,1,0.3561,0
+varied,pill,test,camera moved,pill_type/007,1,0.28455,0
+varied,pill,test,camera moved,scratch/003,1,0.17354,0
+varied,pill,test,camera moved,scratch/008,1,0.35649,0
+varied,pill,test,camera moved,scratch/013,1,0.4038,0
+varied,pill,test,camera moved,scratch/018,1,0.50891,0
+varied,pill,test,camera moved,scratch/023,1,0.36787,0
