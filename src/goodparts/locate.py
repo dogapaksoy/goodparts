@@ -77,8 +77,17 @@ class PartFinder:
     def __init__(self, good: Sequence[Image.Image]) -> None:
         w, h = np.median([part_box(im)[1] for im in good], axis=0)
         self.size = (float(w), float(h))
+        self.unusual = float(np.mean([self.locate(im)[1] > 0.1 for im in good]))
         masks = [_foreground(self(im), LIGHTNESS[0], blur=3) for im in good]
         self.presence = np.mean(masks, axis=0, dtype=np.float32) / 255
+
+    @property
+    def reliable(self) -> bool:
+        """Whether cropping makes sense for this product, judged from good photos alone.
+
+        Loose items, textures and parts that leave the photo have no stable size.
+        """
+        return self.unusual <= 0.5
 
     def locate(self, image: Image.Image) -> tuple[Box, float]:
         """The box whose size fits best, and by what share its size is off."""

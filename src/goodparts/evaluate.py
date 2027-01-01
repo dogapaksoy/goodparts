@@ -26,6 +26,11 @@ from goodparts.locate import PartFinder
 
 FIELDS = ("setup", "part", "role", "condition", "image", "defect", "score", "refused")
 
+# For products the part finder cannot handle (chosen in experiments/fallback.py): the last block
+# copes better with items lying anywhere, and small defects need a score from few patches.
+WHOLE_PHOTO_BACKBONE = "dinov2-s-last"
+WHOLE_PHOTO_TOP = 0.002
+
 
 def spread(items: Sequence[Item], n: int | None) -> list[Item]:
     """``n`` items evenly spread over the list (defect types are stored in blocks)."""
@@ -45,6 +50,7 @@ def run(
     bank: int = 20_000,
     top: float = 0.05,
     conditions: Sequence[str] = tuple(CONDITIONS),
+    always_find: bool = False,
 ) -> list[dict]:
     """Scores of two detectors with equally large banks: ``plain`` knows the good photos,
     ``varied`` also knows mildly altered copies of them."""
@@ -53,9 +59,19 @@ def run(
     test = spread([i for i in split.test if not i.defect], per_class)
     test += spread([i for i in split.test if i.defect], per_class)
     everything = [i for i in split.test if not i.defect] + [i for i in split.test if i.defect]
-    finder = PartFinder([Image.open(i.image) for i in train]) if find else None
-
-    focus = FocusCheck([finder(Image.open(i.image)) for i in train]) if finder else None
+    finder, focus = None, None
+    if find:
+        photos = [Image.open(i.image).convert("RGB") for i in train]
+        finder = PartFinder(photos)
+        if not (finder.reliable or always_find):
+            print(
+                f"{part}: part not found reliably ({finder.unusual:.0%} of good photos "
+                "have an unusual size), inspecting whole photos",
+                flush=True,
+            )
+            finder, top = None, WHOLE_PHOTO_TOP
+            extractor = Extractor(WHOLE_PHOTO_BACKBONE, keep_shape=True)
+        focus = FocusCheck([finder(im) for im in photos] if finder else photos)
     refused: dict[tuple[str, Path], int] = {}
     region = slice(None)
     if finder:
@@ -115,6 +131,7 @@ def main() -> None:
     ap.add_argument("--conditions", nargs="+", default=list(CONDITIONS))
     ap.add_argument("--top", type=float, default=0.05, help="share of patches in the score")
     ap.add_argument("--find", action="store_true", help="locate and straighten the part first")
+    ap.add_argument("--always-find", action="store_true", help="skip the setup check")
     ap.add_argument("--good", type=int, default=50, help="photos of good parts to compare with")
     ap.add_argument("--per-class", type=int, default=30, help="test images per class; 0 = all")
     ap.add_argument("--out", type=Path, required=True)
@@ -132,6 +149,7 @@ def main() -> None:
             per_class=a.per_class or None,
             conditions=a.conditions,
             top=a.top,
+            always_find=a.always_find,
         )
     ]
     a.out.parent.mkdir(parents=True, exist_ok=True)

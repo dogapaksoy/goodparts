@@ -52,3 +52,17 @@ def load(root: Path, part: str, calibration: float = 0.2, seed: int = 0) -> Spli
     random.Random(seed).shuffle(good)
     n = round(len(good) * calibration)
     return Split(good[n:], good[:n], test)
+
+
+def index_mvtec(root: Path) -> None:
+    """Write the same kind of split file for MVTec AD (folders ``part/train``, ``part/test``)."""
+    rows = []
+    for image in sorted(root.glob("*/t*/*/*.png")):
+        part, split, kind = image.relative_to(root).parts[:3]
+        good = kind == "good"
+        mask = "" if good else f"{part}/ground_truth/{kind}/{image.stem}_mask.png"
+        rows.append((part, split, "normal" if good else "anomaly", image.relative_to(root), mask))
+    with (root / "1cls.csv").open("w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(("object", "split", "label", "image", "mask"))
+        writer.writerows(rows)

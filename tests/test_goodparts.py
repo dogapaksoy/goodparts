@@ -84,3 +84,16 @@ def test_region_covers_the_part_without_holes_and_ignores_the_table():
     region = PartFinder([photo]).region(25, 40)
     assert region[12, 20] and not region[0].any() and not region[:, 0].any()
     assert 0.35 < region.mean() < 0.6
+
+
+def test_setup_check_rejects_products_without_a_stable_size():
+    rng = np.random.default_rng(0)
+    fixed, loose = [], []
+    for _ in range(8):
+        for photos, w, h in ((fixed, 600, 350), (loose, *rng.integers(200, 900, 2))):
+            photo = Image.new("RGB", (1400, 1000), (60, 60, 60))
+            x, y = rng.integers(100, 400), rng.integers(50, 90)
+            photo.paste((20, 80, 200), (int(x), int(y), int(x + w), int(y + h)))
+            photos.append(photo)
+    assert PartFinder(fixed).reliable
+    assert not PartFinder(loose).reliable
